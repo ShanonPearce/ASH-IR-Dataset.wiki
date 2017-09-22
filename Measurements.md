@@ -1,0 +1,212 @@
+# Overview
+This dataset contains BRIRs derived from a range of freely available datasets. The original BRIR measurements were sourced from the datasets referenced below. The licenses of the datasets have been included. Additional information about the licenses or measurements can be found by clicking the links.
+
+The BRIRs were measured using a variety of dummy heads and head and torso simulators (HATS) in 13 rooms each containing unique acoustical properties. A summary of the measurement setups for each of the rooms is provided below. The rooms have been sorted by reverb time in ascending order. 
+
+## ASH Room 1: Listening Room A
+### Digital Object Identifier
+[https://doi.org/10.5281/zenodo.160761](https://doi.org/10.5281/zenodo.160761)
+### License
+Creative Commons (CC BY 4.0)
+### Measurement information
+Property  | Details
+------------- | -------------
+Room dimensions (l x w x h) (m) | 5.00 x 5.50 x 3.00
+RT60 (s)  | 0.170
+Listener | KEMAR 45BA
+Source Distance (m) | 2.00
+Azimuth Resolution | Nearest 5°
+Source Azimuth Range | ±180°
+Source Elevation | 0°
+
+## ASH Room 2: Control Room A
+### Reference
+[http://audiogroup.web.th-koeln.de/wdr_irc.html](http://audiogroup.web.th-koeln.de/wdr_irc.html)
+### License
+Creative Commons  (CC BY-SA 3.0)
+### Measurement information
+Property  | Details
+------------- | -------------
+Room dimensions (l x w x h) (m) | 6.85 x 5.48 X 2.47
+RT60 (s)  | 0.232
+Listener | Neumann KU100
+Source Distance (m) | 2.80
+Azimuth Resolution | Nearest 5°
+Source Azimuth Range | ±180°
+Source Elevation | 0°
+
+## ASH Room 3: Listening Room B
+### Reference
+[http://usir.salford.ac.uk/id/eprint/30868](http://usir.salford.ac.uk/id/eprint/30868)
+### License
+Creative Commons (CC BY-NC-SA 4.0)
+### Measurement information
+Property  | Details
+------------- | -------------
+Room dimensions (l x w x h) (m) | 5.80 x 6.60 X 2.70
+RT60 (s)  | 0.261
+Listener | B&K HATS Type 4100
+Source Distance (m) | 2.10
+Azimuth Resolution | Nearest 5°
+Source Azimuth Range | ±180°
+Source Elevation | 0°
+
+## ASH Room 4: Control Room B
+### Reference
+[http://audiogroup.web.th-koeln.de/wdr_irc.html](http://audiogroup.web.th-koeln.de/wdr_irc.html)
+### License
+Creative Commons  (CC BY-SA 3.0)
+### Measurement information
+Property  | Details
+------------- | -------------
+Room dimensions (l x w x h) (m) | 7.26 x 8.26 X 2.90
+RT60 (s)  | 0.266
+Listener | Neumann KU100
+Source Distance (m) | 3.00
+Azimuth Resolution | Nearest 5°
+Source Azimuth Range | ±180°
+Source Elevation | 0°
+
+## ASH Room 5: Listening Room C (with absorbers)
+### Digital Object Identifier
+[http://dx.doi.org/10.14279/depositonce-87.6](http://dx.doi.org/10.14279/depositonce-87.6)
+### License
+Creative Commons  (CC BY 4.0)
+### Measurement information
+Property  | Details
+------------- | -------------
+Room dimensions (l x w x h) (m) | 4.50 x 5.50
+RT60 (s)  | 0.369
+Listener | KEMAR 45BA
+Source Distance (m) | 2.14
+Azimuth Resolution | Nearest 5°
+Source Azimuth Range | ±180°
+Source Elevation | 0°
+
+## ASH Room 6: Seminar Room A
+### Digital Object Identifier
+[https://doi.org/10.5281/zenodo.206860](https://doi.org/10.5281/zenodo.206860)
+### License
+Creative Commons  (CC BY-NC 4.0)
+### Measurement information
+Property  | Details
+------------- | -------------
+Room dimensions (l x w x h) (m) | 5.00 x 5.00
+RT60 (s)  | 0.474
+Listener | KEMAR
+Source Distance (m) | 3.35
+Azimuth Resolution | Nearest 5°
+Source Azimuth Range | ±180°
+Source Elevation | 0°
+
+## ASH Room 7: Conference Room A
+### Digital Object Identifier
+[https://doi.org/10.5281/zenodo.163617](https://doi.org/10.5281/zenodo.163617)
+### License
+Creative Commons  (CC BY 4.0)
+### Measurement information
+Property  | Details
+------------- | -------------
+Room dimensions (l x w x h) (m) | 10.31 x 5.76 x 3.10
+RT60 (s)  | 0.575
+Listener | KEMAR 45BA
+Source Distance (m) | 2.50
+Azimuth Resolution | Nearest 5°
+Source Azimuth Range | ±180°
+Source Elevation | 0°
+
+## ASH Room 8: Conference Room B
+### Digital Object Identifier
+[https://doi.org/10.5281/zenodo.160751](https://doi.org/10.5281/zenodo.160751)
+### License
+Creative Commons  (CC BY 4.0)
+### Measurement information
+Property  | Details
+------------- | -------------
+Room dimensions (l x w x h) (m) | 5.50 x 4.50
+RT60 (s)  | 0.791
+Listener | KEMAR 45BA
+Source Distance (m) | 2.00
+Azimuth Resolution | Nearest 30°
+Source Azimuth Range | ±120°
+Source Elevation | 0°
+
+## ASH Room 9: Apartment
+### Digital Object Identifier
+[https://doi.org/10.5281/zenodo.49357](https://doi.org/10.5281/zenodo.49357)
+### License
+Creative Commons  (CC BY 4.0)
+### Measurement information
+Property  | Details
+------------- | -------------
+Room dimensions (l x w x h) (m) | 4.00 x 8.00
+RT60 (s)  | 0.815
+Listener | KEMAR 45BB-4
+Source Distance (m) | 2.50
+Azimuth Resolution | Nearest 30°
+Source Azimuth Range | ±180°
+Source Elevation | -20°
+
+## ASH Room 10: Seminar Room B
+### Digital Object Identifier
+[https://doi.org/10.5281/zenodo.160749](https://doi.org/10.5281/zenodo.160749)
+### License
+Creative Commons  (CC BY 4.0)
+### Measurement information
+Property  | Details
+------------- | -------------
+Room dimensions (l x w x h) (m) | 10.00 x 9.00
+RT60 (s)  | 0.823
+Listener | KEMAR
+Source Distance (m) | 4.00
+Azimuth Resolution | Nearest 15°
+Source Azimuth Range | ±180°
+Source Elevation | 0°
+
+## ASH Room 11: Studio
+### Reference
+[http://audiogroup.web.th-koeln.de/wdr_irc.html](http://audiogroup.web.th-koeln.de/wdr_irc.html)
+### License
+Creative Commons  (CC BY-SA 3.0)
+### Measurement information
+Property  | Details
+------------- | -------------
+Room dimensions (l x w x h) (m) | 17.33 x 11.07 x 6.20
+RT60 (s)  | 0.969
+Listener | Neumann KU100
+Source Distance (m) | 6.94
+Azimuth Resolution | Nearest 5°
+Source Azimuth Range | ±180°
+Source Elevation | 0°
+
+## ASH Room 12: Listening Room C (without absorbers)
+### Digital Object Identifier
+[http://dx.doi.org/10.14279/depositonce-87.6](http://dx.doi.org/10.14279/depositonce-87.6)
+### License
+Creative Commons  (CC BY 4.0)
+### Measurement information
+Property  | Details
+------------- | -------------
+Room dimensions (l x w x h) (m) | 4.50 x 5.50
+RT60 (s)  | 1.107
+Listener | KEMAR 45BA
+Source Distance (m) | 2.52
+Azimuth Resolution | Nearest 5°
+Source Azimuth Range | ±180°
+Source Elevation | 0°
+
+## ASH Room 13: Stairway
+### Reference
+[https://www.iks.rwth-aachen.de/en/research/tools-downloads/databases/aachen-impulse-response-database/](https://www.iks.rwth-aachen.de/en/research/tools-downloads/databases/aachen-impulse-response-database/)
+### License
+© 2009 RWTH Aachen University
+### Measurement information
+Property  | Details
+------------- | -------------
+Room dimensions (l x w x h) (m) | N/A
+RT60 (s)  | 1.119
+Listener | Neumann KU100
+Source Distance (m) | 3.00
+Azimuth Resolution | Nearest 15°
+Source Azimuth Range | ±90°
+Source Elevation | 0°
