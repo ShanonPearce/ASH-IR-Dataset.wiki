@@ -1,0 +1,22 @@
+# Overview
+The dataset can be used with Equalizer APO, an Audio Processing Object (APO) for windows featuring convolution capabilities. 
+BRIR convolution configuration files have been provided for each room in the dataset and for a range of speaker configurations. Configurations for HPCF convolution have also been provided. Simply include these in your ‘config.txt’ configuration file.
+
+# Installation steps
+* Download [Equalizer APO](http://sourceforge.net/projects/equalizerapo). 
+* Follow the [installation tutorial](https://sourceforge.net/p/equalizerapo/wiki/Documentation/#installation-tutorial).
+* Download the [ASH impulse response dataset](https://github.com/ShanonPearce/ASH-BRIRs).
+* Extract the dataset to the location of your choosing. It is recommended to place the ‘ASH-BRIRs’ folder in the following location: C:\Program Files\EqualizerAPO.
+
+# Configuration steps
+* In the configuration editor add a new ‘include’ control to your ‘config.txt’ file.
+* Navigate to the ‘E-APO configs’ folder and select the desired configuration file.
+
+Example config.txt in the configuration editor:
+![Example config.txt in the configuration editor](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Documentation/Images/E-APO%20Example.PNG)
+
+
+# Troubleshooting
+The BRIRs and HPCFs have been sampled at 44100Hz so the sample rate of the playback device must be set to 44100Hz. The sample rate of the file must match the sample rate of the device.
+
+If your audio device does not support a 7.1 surround channel configuration, a virtual audio device such as VB-Audio Virtual Cable or Voicemeeter can be used for audio processing in place of your regular audio playback device.
