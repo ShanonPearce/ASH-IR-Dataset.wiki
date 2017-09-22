@@ -27,4 +27,4 @@ Azimuth | A-180 to A180: Azimuth angle between the source and listener in degree
 
 Azimuth angles between the source and the listener’s head can be found using the diagram below.
 
-![Azimuths](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Documentation/Images/Azimuths.PNG)
+![Azimuths](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Azimuths.PNG)
