@@ -18,7 +18,7 @@ Source Distance (m) | 2.00
 Azimuth Resolution | Nearest 5°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
-### Photo
+### Measurement photo
 ![Listening A](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Listening_A.jpg)
 
 ***
@@ -39,7 +39,7 @@ Source Distance (m) | 2.80
 Azimuth Resolution | Nearest 5°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
-### Photo
+### Room photo
 ![Control A](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Control_A.JPG)
 
 ***
@@ -59,7 +59,7 @@ Source Distance (m) | 2.10
 Azimuth Resolution | Nearest 5°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
-### Photo
+### Measurement photo
 ![Listening B](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Listening_B.jpg)
 
 ***
@@ -79,7 +79,7 @@ Source Distance (m) | 3.00
 Azimuth Resolution | Nearest 5°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
-### Photo
+### Room photo
 ![Control B](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Control_B.JPG)
 
 ***
@@ -99,7 +99,7 @@ Source Distance (m) | 2.14
 Azimuth Resolution | Nearest 5°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
-### Photo
+### Measurement photo
 ![Listening C](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Listening_C.jpg)
 
 ***
@@ -137,7 +137,7 @@ Source Distance (m) | 2.50
 Azimuth Resolution | Nearest 5°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
-### Photo
+### Measurement photo
 ![Conference A](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Conference_A.jpg)
 
 ***
@@ -157,7 +157,7 @@ Source Distance (m) | 2.00
 Azimuth Resolution | Nearest 30°
 Source Azimuth Range | ±120°
 Source Elevation | 0°
-### Photo
+### Measurement photo
 ![Conference B](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Conference_B.jpg)
 
 ***
@@ -177,7 +177,7 @@ Source Distance (m) | 2.50
 Azimuth Resolution | Nearest 30°
 Source Azimuth Range | ±180°
 Source Elevation | -20°
-### Photo
+### Room photo
 ![Apartment](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Apartment.jpg)
 
 ***
@@ -197,7 +197,7 @@ Source Distance (m) | 4.00
 Azimuth Resolution | Nearest 15°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
-### Photo
+### Measurement photo
 ![Seminar B](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Seminar_B.jpg)
 
 ***
@@ -217,7 +217,7 @@ Source Distance (m) | 6.94
 Azimuth Resolution | Nearest 5°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
-### Photo
+### Room photo
 ![Studio](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Studio.JPG)
 
 ***
@@ -255,5 +255,5 @@ Source Distance (m) | 3.00
 Azimuth Resolution | Nearest 15°
 Source Azimuth Range | ±90°
 Source Elevation | 0°
-### Photo
+### Measurement photo
 ![Stairway](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Stairway.jpg)
