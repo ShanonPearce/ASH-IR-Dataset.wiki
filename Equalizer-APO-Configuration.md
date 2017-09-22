@@ -13,7 +13,7 @@ BRIR convolution configuration files have been provided for each room in the dat
 * Navigate to the ‘E-APO configs’ folder and select the desired configuration file.
 
 Example config.txt in the configuration editor:
-![Example config.txt in the configuration editor](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Documentation/Images/E-APO%20Example.PNG)
+![Example config.txt in the configuration editor](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/E-APO%20Example.PNG)
 
 
 # Troubleshooting
