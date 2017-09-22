@@ -18,6 +18,8 @@ Source Distance (m) | 2.00
 Azimuth Resolution | Nearest 5°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
+### Photo
+![Listening A](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Listening_A.jpg)
 
 ## ASH Room 2: Control Room A
 ### Reference
@@ -34,6 +36,8 @@ Source Distance (m) | 2.80
 Azimuth Resolution | Nearest 5°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
+### Photo
+![Control A](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Control_A.JPG)
 
 ## ASH Room 3: Listening Room B
 ### Reference
@@ -50,6 +54,8 @@ Source Distance (m) | 2.10
 Azimuth Resolution | Nearest 5°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
+### Photo
+![Listening B](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Listening_B.jpg)
 
 ## ASH Room 4: Control Room B
 ### Reference
@@ -66,6 +72,8 @@ Source Distance (m) | 3.00
 Azimuth Resolution | Nearest 5°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
+### Photo
+![Control B](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Control_B.JPG)
 
 ## ASH Room 5: Listening Room C (with absorbers)
 ### Digital Object Identifier
@@ -82,6 +90,8 @@ Source Distance (m) | 2.14
 Azimuth Resolution | Nearest 5°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
+### Photo
+![Listening C](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Listening_C.jpg)
 
 ## ASH Room 6: Seminar Room A
 ### Digital Object Identifier
@@ -114,6 +124,8 @@ Source Distance (m) | 2.50
 Azimuth Resolution | Nearest 5°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
+### Photo
+![Conference A](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Conference_A.jpg)
 
 ## ASH Room 8: Conference Room B
 ### Digital Object Identifier
@@ -130,6 +142,8 @@ Source Distance (m) | 2.00
 Azimuth Resolution | Nearest 30°
 Source Azimuth Range | ±120°
 Source Elevation | 0°
+### Photo
+![Conference B](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Conference_B.jpg)
 
 ## ASH Room 9: Apartment
 ### Digital Object Identifier
@@ -146,6 +160,8 @@ Source Distance (m) | 2.50
 Azimuth Resolution | Nearest 30°
 Source Azimuth Range | ±180°
 Source Elevation | -20°
+### Photo
+![Apartment](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Apartment.jpg)
 
 ## ASH Room 10: Seminar Room B
 ### Digital Object Identifier
@@ -162,6 +178,8 @@ Source Distance (m) | 4.00
 Azimuth Resolution | Nearest 15°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
+### Photo
+![Seminar B](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Seminar_B.jpg)
 
 ## ASH Room 11: Studio
 ### Reference
@@ -178,6 +196,8 @@ Source Distance (m) | 6.94
 Azimuth Resolution | Nearest 5°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
+### Photo
+![Studio](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Studio.JPG)
 
 ## ASH Room 12: Listening Room C (without absorbers)
 ### Digital Object Identifier
@@ -210,3 +230,5 @@ Source Distance (m) | 3.00
 Azimuth Resolution | Nearest 15°
 Source Azimuth Range | ±90°
 Source Elevation | 0°
+### Photo
+![Stairway](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Stairway.jpg)
