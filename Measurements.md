@@ -8,11 +8,14 @@ The BRIRs were measured using a variety of dummy heads and head and torso simula
 [https://doi.org/10.5281/zenodo.160761](https://doi.org/10.5281/zenodo.160761)
 ### License
 Creative Commons (CC BY 4.0)
-### Measurement information
-Property  | Details
+### Room information
+Property  | Description
 ------------- | -------------
-Room dimensions (l x w x h) (m) | 5.00 x 5.50 x 3.00
+Dimensions (l x w x h) (m) | 5.00 x 5.50 x 3.00
 RT60 (s)  | 0.170
+### Measurement setup
+Property  | Description
+------------- | -------------
 Listener | KEMAR 45BA
 Source Distance (m) | 2.00
 Azimuth Resolution | Nearest 5°
@@ -29,11 +32,14 @@ Source Elevation | 0°
 [http://audiogroup.web.th-koeln.de/wdr_irc.html](http://audiogroup.web.th-koeln.de/wdr_irc.html)
 ### License
 Creative Commons  (CC BY-SA 3.0)
-### Measurement information
-Property  | Details
+### Room information
+Property  | Description
 ------------- | -------------
-Room dimensions (l x w x h) (m) | 6.85 x 5.48 X 2.47
+Dimensions (l x w x h) (m) | 6.85 x 5.48 X 2.47
 RT60 (s)  | 0.232
+### Measurement setup
+Property  | Description
+------------- | -------------
 Listener | Neumann KU100
 Source Distance (m) | 2.80
 Azimuth Resolution | Nearest 5°
@@ -49,11 +55,14 @@ Source Elevation | 0°
 [http://usir.salford.ac.uk/id/eprint/30868](http://usir.salford.ac.uk/id/eprint/30868)
 ### License
 Creative Commons (CC BY-NC-SA 4.0)
-### Measurement information
-Property  | Details
+### Room information
+Property  | Description
 ------------- | -------------
-Room dimensions (l x w x h) (m) | 5.80 x 6.60 X 2.70
+Dimensions (l x w x h) (m) | 5.80 x 6.60 X 2.70
 RT60 (s)  | 0.261
+### Measurement setup
+Property  | Description
+------------- | -------------
 Listener | B&K HATS Type 4100
 Source Distance (m) | 2.10
 Azimuth Resolution | Nearest 5°
@@ -69,11 +78,14 @@ Source Elevation | 0°
 [http://audiogroup.web.th-koeln.de/wdr_irc.html](http://audiogroup.web.th-koeln.de/wdr_irc.html)
 ### License
 Creative Commons  (CC BY-SA 3.0)
-### Measurement information
-Property  | Details
+### Room information
+Property  | Description
 ------------- | -------------
-Room dimensions (l x w x h) (m) | 7.26 x 8.26 X 2.90
+Dimensions (l x w x h) (m) | 7.26 x 8.26 X 2.90
 RT60 (s)  | 0.266
+### Measurement information
+Property  | Description
+------------- | -------------
 Listener | Neumann KU100
 Source Distance (m) | 3.00
 Azimuth Resolution | Nearest 5°
@@ -89,11 +101,14 @@ Source Elevation | 0°
 [http://dx.doi.org/10.14279/depositonce-87.6](http://dx.doi.org/10.14279/depositonce-87.6)
 ### License
 Creative Commons  (CC BY 4.0)
-### Measurement information
-Property  | Details
+### Room information
+Property  | Description
 ------------- | -------------
-Room dimensions (l x w x h) (m) | 4.50 x 5.50
+Dimensions (l x w x h) (m) | 4.50 x 5.50
 RT60 (s)  | 0.369
+### Measurement setup
+Property  | Description
+------------- | -------------
 Listener | KEMAR 45BA
 Source Distance (m) | 2.14
 Azimuth Resolution | Nearest 5°
@@ -109,11 +124,14 @@ Source Elevation | 0°
 [https://doi.org/10.5281/zenodo.206860](https://doi.org/10.5281/zenodo.206860)
 ### License
 Creative Commons  (CC BY-NC 4.0)
-### Measurement information
-Property  | Details
+### Room information
+Property  | Description
 ------------- | -------------
-Room dimensions (l x w x h) (m) | 5.00 x 5.00
+Dimensions (l x w x h) (m) | 5.00 x 5.00
 RT60 (s)  | 0.474
+### Measurement setup
+Property  | Description
+------------- | -------------
 Listener | KEMAR
 Source Distance (m) | 3.35
 Azimuth Resolution | Nearest 5°
@@ -127,11 +145,14 @@ Source Elevation | 0°
 [https://doi.org/10.5281/zenodo.163617](https://doi.org/10.5281/zenodo.163617)
 ### License
 Creative Commons  (CC BY 4.0)
-### Measurement information
-Property  | Details
+### Room information
+Property  | Description
 ------------- | -------------
-Room dimensions (l x w x h) (m) | 10.31 x 5.76 x 3.10
+Dimensions (l x w x h) (m) | 10.31 x 5.76 x 3.10
 RT60 (s)  | 0.575
+### Measurement setup
+Property  | Description
+------------- | -------------
 Listener | KEMAR 45BA
 Source Distance (m) | 2.50
 Azimuth Resolution | Nearest 5°
@@ -147,11 +168,14 @@ Source Elevation | 0°
 [https://doi.org/10.5281/zenodo.160751](https://doi.org/10.5281/zenodo.160751)
 ### License
 Creative Commons  (CC BY 4.0)
-### Measurement information
-Property  | Details
+### Room information
+Property  | Description
 ------------- | -------------
-Room dimensions (l x w x h) (m) | 5.50 x 4.50
+Dimensions (l x w x h) (m) | 5.50 x 4.50
 RT60 (s)  | 0.791
+### Measurement setup
+Property  | Description
+------------- | -------------
 Listener | KEMAR 45BA
 Source Distance (m) | 2.00
 Azimuth Resolution | Nearest 30°
@@ -167,11 +191,14 @@ Source Elevation | 0°
 [https://doi.org/10.5281/zenodo.49357](https://doi.org/10.5281/zenodo.49357)
 ### License
 Creative Commons  (CC BY 4.0)
-### Measurement information
-Property  | Details
+### Room information
+Property  | Description
 ------------- | -------------
-Room dimensions (l x w x h) (m) | 4.00 x 8.00
+Dimensions (l x w x h) (m) | 4.00 x 8.00
 RT60 (s)  | 0.815
+### Measurement setup
+Property  | Description
+------------- | -------------
 Listener | KEMAR 45BB-4
 Source Distance (m) | 2.50
 Azimuth Resolution | Nearest 30°
@@ -187,11 +214,14 @@ Source Elevation | -20°
 [https://doi.org/10.5281/zenodo.160749](https://doi.org/10.5281/zenodo.160749)
 ### License
 Creative Commons  (CC BY 4.0)
-### Measurement information
-Property  | Details
+### Room information
+Property  | Description
 ------------- | -------------
-Room dimensions (l x w x h) (m) | 10.00 x 9.00
+Dimensions (l x w x h) (m) | 10.00 x 9.00
 RT60 (s)  | 0.823
+### Measurement setup
+Property  | Description
+------------- | -------------
 Listener | KEMAR
 Source Distance (m) | 4.00
 Azimuth Resolution | Nearest 15°
@@ -207,11 +237,14 @@ Source Elevation | 0°
 [http://audiogroup.web.th-koeln.de/wdr_irc.html](http://audiogroup.web.th-koeln.de/wdr_irc.html)
 ### License
 Creative Commons  (CC BY-SA 3.0)
-### Measurement information
-Property  | Details
+### Room information
+Property  | Description
 ------------- | -------------
-Room dimensions (l x w x h) (m) | 17.33 x 11.07 x 6.20
+Dimensions (l x w x h) (m) | 17.33 x 11.07 x 6.20
 RT60 (s)  | 0.969
+### Measurement setup
+Property  | Description
+------------- | -------------
 Listener | Neumann KU100
 Source Distance (m) | 6.94
 Azimuth Resolution | Nearest 5°
@@ -227,11 +260,14 @@ Source Elevation | 0°
 [http://dx.doi.org/10.14279/depositonce-87.6](http://dx.doi.org/10.14279/depositonce-87.6)
 ### License
 Creative Commons  (CC BY 4.0)
-### Measurement information
-Property  | Details
+### Room information
+Property  | Description
 ------------- | -------------
-Room dimensions (l x w x h) (m) | 4.50 x 5.50
+Dimensions (l x w x h) (m) | 4.50 x 5.50
 RT60 (s)  | 1.107
+### Measurement setup
+Property  | Description
+------------- | -------------
 Listener | KEMAR 45BA
 Source Distance (m) | 2.52
 Azimuth Resolution | Nearest 5°
@@ -245,11 +281,14 @@ Source Elevation | 0°
 [https://www.iks.rwth-aachen.de/en/research/tools-downloads/databases/aachen-impulse-response-database/](https://www.iks.rwth-aachen.de/en/research/tools-downloads/databases/aachen-impulse-response-database/)
 ### License
 © 2009 RWTH Aachen University
-### Measurement information
-Property  | Details
+### Room information
+Property  | Description
 ------------- | -------------
-Room dimensions (l x w x h) (m) | N/A
+Dimensions (l x w x h) (m) | N/A
 RT60 (s)  | 1.119
+### Measurement setup
+Property  | Description
+------------- | -------------
 Listener | Neumann KU100
 Source Distance (m) | 3.00
 Azimuth Resolution | Nearest 15°
