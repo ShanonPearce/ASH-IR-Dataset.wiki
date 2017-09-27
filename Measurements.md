@@ -104,7 +104,7 @@ Creative Commons  (CC BY 4.0)
 ### Room information
 Property  | Description
 ------------- | -------------
-Dimensions (l x w x h) (m) | 4.50 x 5.50
+Dimensions (l x w x h) (m) | 5.00 x 5.75 x 3.00
 RT60 (s)  | 0.369
 ### Measurement setup
 Property  | Description
@@ -263,7 +263,7 @@ Creative Commons  (CC BY 4.0)
 ### Room information
 Property  | Description
 ------------- | -------------
-Dimensions (l x w x h) (m) | 4.50 x 5.50
+Dimensions (l x w x h) (m) | 5.00 x 5.75 x 3.00
 RT60 (s)  | 1.107
 ### Measurement setup
 Property  | Description
