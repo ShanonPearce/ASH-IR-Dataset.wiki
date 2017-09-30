@@ -11,6 +11,7 @@ BRIR convolution configuration files have been provided for each room in the dat
 # Configuration steps
 * In the configuration editor add a new ‘include’ control to your ‘config.txt’ file.
 * Navigate to the ‘E-APO configs’ folder and select the desired configuration file.
+* Set your sound device's default format to 44100Hz under the properties of your playback device.
 
 Example config.txt in the configuration editor:
 ![Example config.txt in the configuration editor](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/E-APO%20Example.PNG)
