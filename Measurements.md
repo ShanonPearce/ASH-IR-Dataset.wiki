@@ -4,12 +4,12 @@ This dataset contains BRIRs derived from a range of freely available datasets. T
 The BRIRs were measured using a variety of dummy heads and head and torso simulators (HATS) in 13 rooms each containing unique acoustical properties. A summary of the measurement setups for each of the rooms is provided below. The rooms have been sorted by reverb time in ascending order. 
 
 ## ASH Room 1: Listening Room A
-### Source measurement
-#### Reference
+### Source dataset
+#### Reference:
 Wierstorf, Hagen, “Binaural room impulse responses of a 5.0 surround setup for different listening positions”. Zenodo, 14-Oct-2016.
-#### Digital Object Identifier
+#### Digital Object Identifier:
 [https://doi.org/10.5281/zenodo.160761](https://doi.org/10.5281/zenodo.160761)
-#### License
+#### License:
 Creative Commons (CC BY 4.0)
 ### Room information
 Property  | Description
@@ -31,13 +31,13 @@ Source Elevation | 0°
 
 
 ## ASH Room 2: Control Room A
-### Source measurement
-#### Reference
+### Source dataset
+#### Reference:
 “A Spatial Audio Impulse Response Compilation Captured at the WDR Broadcast Studios”. 	
 Audio Group Downloads, 11-Jan-2013.
-#### URL
+#### URL:
 [http://audiogroup.web.th-koeln.de/wdr_irc.html](http://audiogroup.web.th-koeln.de/wdr_irc.html)
-#### License
+#### License:
 Creative Commons  (CC BY-SA 3.0)
 ### Room information
 Property  | Description
@@ -58,12 +58,12 @@ Source Elevation | 0°
 ***
 
 ## ASH Room 3: Listening Room B
-### Source measurement
-#### Reference
+### Source dataset
+#### Reference:
 F. Melchior, D. Marston, C. Pike, D. Satongar and Y. Lam,  “The Salford BBC Spatially-sampled Binaural Room Impulse Response dataset“. University of Salford, 26 Feb 2014.
-#### URI
+#### URI:
 [http://usir.salford.ac.uk/id/eprint/30868](http://usir.salford.ac.uk/id/eprint/30868)
-#### License
+#### License:
 Creative Commons (CC BY-NC-SA 4.0)
 ### Room information
 Property  | Description
@@ -84,13 +84,13 @@ Source Elevation | 0°
 ***
 
 ## ASH Room 4: Control Room B
-### Source measurement
-#### Reference
+### Source dataset
+#### Reference:
 “A Spatial Audio Impulse Response Compilation Captured at the WDR Broadcast Studios”. 	
 Audio Group Downloads, 11-Jan-2013.
-#### URL
+#### URL:
 [http://audiogroup.web.th-koeln.de/wdr_irc.html](http://audiogroup.web.th-koeln.de/wdr_irc.html)
-#### License
+#### License:
 Creative Commons  (CC BY-SA 3.0)
 ### Room information
 Property  | Description
@@ -111,12 +111,12 @@ Source Elevation | 0°
 ***
 
 ## ASH Room 5: Listening Room C (with absorbers)
-### Source measurement
-#### Reference
+### Source dataset
+#### Reference:
 Erbes, Vera, “Single-channel and binaural room impulse responses of a 64-channel loudspeaker array for different room conﬁgurations”. depositonce, 21-Apr-2015.
-#### Digital Object Identifier
+#### Digital Object Identifier:
 [http://dx.doi.org/10.14279/depositonce-87.6](http://dx.doi.org/10.14279/depositonce-87.6)
-#### License
+#### License:
 Creative Commons  (CC BY 4.0)
 ### Room information
 Property  | Description
@@ -137,12 +137,12 @@ Source Elevation | 0°
 ***
 
 ## ASH Room 6: Seminar Room A
-### Source measurement
-#### Reference
+### Source dataset
+#### Reference:
 Mittag, Christina, Böhme, Martina, and Werner, Stephan, “Dataset of KEMAR-BRIRs measured at several positions and head orientations in a real room”. Zenodo, 16-Dec-2016.
-#### Digital Object Identifier
+#### Digital Object Identifier:
 [https://doi.org/10.5281/zenodo.206860](https://doi.org/10.5281/zenodo.206860)
-#### License
+#### License:
 Creative Commons  (CC BY-NC 4.0)
 ### Room information
 Property  | Description
@@ -161,12 +161,12 @@ Source Elevation | 0°
 ***
 
 ## ASH Room 7: Conference Room A
-### Source measurement
-#### Reference
+### Source dataset
+#### Reference:
 Neidhardt, Annika, “Binaural room impulse responses: Same listener-source-setup at different positions in the room”. Zenodo, 28-Oct-2016.
-#### Digital Object Identifier
+#### Digital Object Identifier:
 [https://doi.org/10.5281/zenodo.163617](https://doi.org/10.5281/zenodo.163617)
-#### License
+#### License:
 Creative Commons  (CC BY 4.0)
 ### Room information
 Property  | Description
@@ -187,12 +187,12 @@ Source Elevation | 0°
 ***
 
 ## ASH Room 8: Conference Room B
-### Source measurement
-#### Reference
+### Source dataset
+#### Reference:
 Wierstorf, Hagen and Geier, Matthias, “Binaural room impulse responses recorded with KEMAR in a small meeting room”. Zenodo, 14-Oct-2016.
-#### Digital Object Identifier
+#### Digital Object Identifier:
 [https://doi.org/10.5281/zenodo.160751](https://doi.org/10.5281/zenodo.160751)
-#### License
+#### License:
 Creative Commons  (CC BY 4.0)
 ### Room information
 Property  | Description
@@ -213,12 +213,12 @@ Source Elevation | 0°
 ***
 
 ## ASH Room 9: Apartment
-### Source measurement
-#### Reference
+### Source dataset
+#### Reference:
 F. Winter, W. Hagen, A. Podlubne, T. Forgue, J. Manhès, M. Herrb, S. Spors, A. Raake, and P. Danès, “Binaural room impulse responses of an apartment-like environment”. Zenodo, 08-Apr-2016.
-#### Digital Object Identifier
+#### Digital Object Identifier:
 [https://doi.org/10.5281/zenodo.49357](https://doi.org/10.5281/zenodo.49357)
-#### License
+#### License:
 Creative Commons  (CC BY 4.0)
 ### Room information
 Property  | Description
@@ -239,12 +239,12 @@ Source Elevation | -20°
 ***
 
 ## ASH Room 10: Seminar Room B
-### Source measurement
-#### Reference
+### Source dataset
+#### Reference:
 Wierstorf, Hagen and Geier, Matthias, “Binaural room impulse responses recorded with KEMAR in a mid-size lecture hall”. Zenodo, 14-Oct-2016.
-#### Digital Object Identifier
+#### Digital Object Identifier:
 [https://doi.org/10.5281/zenodo.160749](https://doi.org/10.5281/zenodo.160749)
-#### License
+#### License:
 Creative Commons  (CC BY 4.0)
 ### Room information
 Property  | Description
@@ -265,13 +265,13 @@ Source Elevation | 0°
 ***
 
 ## ASH Room 11: Studio
-### Source measurement
-#### Reference
+### Source dataset
+#### Reference:
 “A Spatial Audio Impulse Response Compilation Captured at the WDR Broadcast Studios”. 	
 Audio Group Downloads, 11-Jan-2013.
-#### URL
+#### URL:
 [http://audiogroup.web.th-koeln.de/wdr_irc.html](http://audiogroup.web.th-koeln.de/wdr_irc.html)
-#### License
+#### License:
 Creative Commons  (CC BY-SA 3.0)
 ### Room information
 Property  | Description
@@ -292,12 +292,12 @@ Source Elevation | 0°
 ***
 
 ## ASH Room 12: Listening Room C (without absorbers)
-### Source measurement
-#### Reference
+### Source dataset
+#### Reference:
 Erbes, Vera, “Single-channel and binaural room impulse responses of a 64-channel loudspeaker array for different room conﬁgurations”. depositonce, 21-Apr-2015.
-#### Digital Object Identifier
+#### Digital Object Identifier:
 [http://dx.doi.org/10.14279/depositonce-87.6](http://dx.doi.org/10.14279/depositonce-87.6)
-#### License
+#### License:
 Creative Commons  (CC BY 4.0)
 ### Room information
 Property  | Description
@@ -316,12 +316,12 @@ Source Elevation | 0°
 ***
 
 ## ASH Room 13: Stairway
-### Source measurement
-#### Reference
+### Source dataset
+#### Reference:
 “Aachen Impulse Response (AIR) Database”. RWTH Aachen University
-#### URL
+#### URL:
 [https://www.iks.rwth-aachen.de/en/research/tools-downloads/databases/aachen-impulse-response-database/](https://www.iks.rwth-aachen.de/en/research/tools-downloads/databases/aachen-impulse-response-database/)
-#### License
+#### License:
 © 2009 RWTH Aachen University
 ### Room information
 Property  | Description
