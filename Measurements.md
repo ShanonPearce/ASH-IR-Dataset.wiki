@@ -109,7 +109,7 @@ RT60 (s)  | 0.369
 ### Measurement setup
 Property  | Description
 ------------- | -------------
-Listener | KEMAR 45BA
+Listener | KEMAR 45BA with large ears
 Source Distance (m) | 2.14
 Azimuth Resolution | Nearest 5°
 Source Azimuth Range | ±180°
@@ -268,7 +268,7 @@ RT60 (s)  | 1.107
 ### Measurement setup
 Property  | Description
 ------------- | -------------
-Listener | KEMAR 45BA
+Listener | KEMAR 45BA with large ears
 Source Distance (m) | 2.52
 Azimuth Resolution | Nearest 5°
 Source Azimuth Range | ±180°
