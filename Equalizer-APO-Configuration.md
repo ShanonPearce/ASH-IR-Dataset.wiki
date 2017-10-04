@@ -1,6 +1,6 @@
 # Overview
 The dataset can be used with Equalizer APO, an Audio Processing Object (APO) for windows featuring convolution capabilities. 
-BRIR convolution configuration files have been provided for each room in the dataset and for a range of speaker configurations. Configurations for HPCF convolution have also been provided. Simply include these in your ‘config.txt’ configuration file.
+BRIR convolution configuration files have been provided for each room in the dataset and for a range of speaker configurations. Configurations for HPCF convolution have also been provided. Simply include any of these in your ‘config.txt’ configuration file.
 
 # Installation steps
 * Download [Equalizer APO](http://sourceforge.net/projects/equalizerapo). 
