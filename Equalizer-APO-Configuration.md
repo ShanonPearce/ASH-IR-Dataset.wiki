@@ -6,7 +6,7 @@ BRIR convolution configuration files have been provided for each room in the dat
 * Download [Equalizer APO](http://sourceforge.net/projects/equalizerapo). 
 * Follow the [installation tutorial](https://sourceforge.net/p/equalizerapo/wiki/Documentation/#installation-tutorial).
 * Download the [ASH impulse response dataset](https://github.com/ShanonPearce/ASH-BRIRs).
-* Extract the dataset to the location of your choosing. It is recommended to place the ‘ASH-BRIRs’ folder in the following location: C:\Program Files\EqualizerAPO.
+* Extract the ‘ASH-IRs’ folder to the following location: `C:\Program Files\EqualizerAPO`.
 
 # Configuration steps
 * In the configuration editor add a new ‘include’ control to your ‘config.txt’ file.
@@ -21,3 +21,5 @@ Example config.txt in the configuration editor:
 The BRIRs and HPCFs have been sampled at 44100Hz so the sample rate of the playback device must be set to 44100Hz. The sample rate of the file must match the sample rate of the device.
 
 If your audio device does not support a 7.1 surround channel configuration, a virtual audio device such as VB-Audio Virtual Cable or Voicemeeter can be used for audio processing in place of your regular audio playback device.
+
+The configuration files must be located within the `C:\Program Files\EqualizerAPO` directory for the files to be read by the configuration editor.
