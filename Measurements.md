@@ -4,7 +4,7 @@ This dataset contains BRIRs derived from a range of freely available datasets. T
 The BRIRs were measured using a variety of dummy heads and head and torso simulators (HATS) in 13 rooms each containing unique acoustical properties. A summary of the measurement setups for each of the rooms is provided below. The rooms have been sorted by reverb time in ascending order. 
 
 ## ASH Room 1: Listening Room A
-### Source dataset
+### Measurement source
 #### Reference
 Wierstorf, Hagen, “Binaural room impulse responses of a 5.0 surround setup for different listening positions”. Zenodo, 14-Oct-2016.
 #### Digital Object Identifier
@@ -31,7 +31,7 @@ Source Elevation | 0°
 
 
 ## ASH Room 2: Control Room A
-### Source dataset
+### Measurement source
 #### Reference
 “A Spatial Audio Impulse Response Compilation Captured at the WDR Broadcast Studios”. 	
 Audio Group Downloads, 11-Jan-2013.
@@ -58,7 +58,7 @@ Source Elevation | 0°
 ***
 
 ## ASH Room 3: Listening Room B
-### Source dataset
+### Measurement source
 #### Reference
 F. Melchior, D. Marston, C. Pike, D. Satongar and Y. Lam,  “The Salford BBC Spatially-sampled Binaural Room Impulse Response dataset“. University of Salford, 26 Feb 2014.
 #### URI
@@ -84,7 +84,7 @@ Source Elevation | 0°
 ***
 
 ## ASH Room 4: Control Room B
-### Source dataset
+### Measurement source
 #### Reference
 “A Spatial Audio Impulse Response Compilation Captured at the WDR Broadcast Studios”. 	
 Audio Group Downloads, 11-Jan-2013.
@@ -111,7 +111,7 @@ Source Elevation | 0°
 ***
 
 ## ASH Room 5: Listening Room C (with absorbers)
-### Source dataset
+### Measurement source
 #### Reference
 Erbes, Vera, “Single-channel and binaural room impulse responses of a 64-channel loudspeaker array for different room conﬁgurations”. depositonce, 21-Apr-2015.
 #### Digital Object Identifier
@@ -137,7 +137,7 @@ Source Elevation | 0°
 ***
 
 ## ASH Room 6: Seminar Room A
-### Source dataset
+### Measurement source
 #### Reference
 Mittag, Christina, Böhme, Martina, and Werner, Stephan, “Dataset of KEMAR-BRIRs measured at several positions and head orientations in a real room”. Zenodo, 16-Dec-2016.
 #### Digital Object Identifier
@@ -161,7 +161,7 @@ Source Elevation | 0°
 ***
 
 ## ASH Room 7: Conference Room A
-### Source dataset
+### Measurement source
 #### Reference
 Neidhardt, Annika, “Binaural room impulse responses: Same listener-source-setup at different positions in the room”. Zenodo, 28-Oct-2016.
 #### Digital Object Identifier
@@ -187,7 +187,7 @@ Source Elevation | 0°
 ***
 
 ## ASH Room 8: Conference Room B
-### Source dataset
+### Measurement source
 #### Reference
 Wierstorf, Hagen and Geier, Matthias, “Binaural room impulse responses recorded with KEMAR in a small meeting room”. Zenodo, 14-Oct-2016.
 #### Digital Object Identifier
@@ -213,7 +213,7 @@ Source Elevation | 0°
 ***
 
 ## ASH Room 9: Apartment
-### Source dataset
+### Measurement source
 #### Reference
 F. Winter, W. Hagen, A. Podlubne, T. Forgue, J. Manhès, M. Herrb, S. Spors, A. Raake, and P. Danès, “Binaural room impulse responses of an apartment-like environment”. Zenodo, 08-Apr-2016.
 #### Digital Object Identifier
@@ -239,7 +239,7 @@ Source Elevation | -20°
 ***
 
 ## ASH Room 10: Seminar Room B
-### Source dataset
+### Measurement source
 #### Reference
 Wierstorf, Hagen and Geier, Matthias, “Binaural room impulse responses recorded with KEMAR in a mid-size lecture hall”. Zenodo, 14-Oct-2016.
 #### Digital Object Identifier
@@ -265,7 +265,7 @@ Source Elevation | 0°
 ***
 
 ## ASH Room 11: Studio
-### Source dataset
+### Measurement source
 #### Reference
 “A Spatial Audio Impulse Response Compilation Captured at the WDR Broadcast Studios”. 	
 Audio Group Downloads, 11-Jan-2013.
@@ -292,7 +292,7 @@ Source Elevation | 0°
 ***
 
 ## ASH Room 12: Listening Room C (without absorbers)
-### Source dataset
+### Measurement source
 #### Reference
 Erbes, Vera, “Single-channel and binaural room impulse responses of a 64-channel loudspeaker array for different room conﬁgurations”. depositonce, 21-Apr-2015.
 #### Digital Object Identifier
@@ -316,7 +316,7 @@ Source Elevation | 0°
 ***
 
 ## ASH Room 13: Stairway
-### Source dataset
+### Measurement source
 #### Reference
 “Aachen Impulse Response (AIR) Database”. RWTH Aachen University
 #### URL
