@@ -12,7 +12,7 @@ Colouration that would be introduced by the listener’s pinna while wearing hea
 
 The frequency response compensation technique described above was used to minimise colouration, improve externalisation and improve localisation of sounds within the acoustic environments reconstructed by the BRIRs.
 
-It is important to note that it is assumed the listener’s headphones are diffuse field calibrated and the effectiveness of the BRIRs will depend on how closely the headphones match the diffuse field target frequency response. Individual headphone compensation filters have been included for some commonly used headphones. The filters can be used to equalise the listener’s headphones to the diffuse field target.
+It is assumed the listener’s headphones are diffuse field calibrated and the effectiveness of the BRIRs will depend on how closely the headphones match the diffuse field target frequency response. Individual headphone compensation filters have been included for some commonly used headphones. The filters can be used to equalise the listener’s headphones to the diffuse field target.
 
 # Accessing the BRIRs
 The BRIRs are provided as 24 bit stereo wav files at a sampling rate of 44100Hz. The following information can be used to locate the desired wav files within the dataset. The file names follow the coding below. Possible options for each field are listed in the table.
