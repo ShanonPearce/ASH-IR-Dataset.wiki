@@ -2,7 +2,7 @@ A set of headphone compensation filters have been included for some commonly use
 
 A filter for in ear headphone compatibility has also been provided. The HPCF labelled ‘ASH_HPCF_In_Ear_Headpones’ should be used with all in ear headphones to compensate the BRIRs for in ear headphones.
 
-The filters are minimum phase FIRs that are provided as single channel wav files sampled at 44100Hz. Equalizer APO configuration files for each filter have also been provided.
+The filters are minimum phase FIRs that are provided as single channel WAV files sampled at 44100Hz. Equalizer APO configuration files for each filter have also been provided.
 
 Filters for the following headphones have been included in the dataset:
 
@@ -19,6 +19,7 @@ Filters for the following headphones have been included in the dataset:
 * AKG K1000
 * AKG N60nc
 * AKG Q701
+* Audio-technica ATH AD900
 * Audio-technica ATH M50
 * Audio-technica ATH M50x
 * Beats Solo
@@ -26,8 +27,10 @@ Filters for the following headphones have been included in the dataset:
 * Beyerdynamic DT770 Pro
 * Beyerdynamic DT880 Pro
 * Beyerdynamic DT990 Pro
+* Beyerdynamic T1
 * Beyerdynamic MMX 300
 * Bose QC25
+* Etymotic MC5
 * Philips SHP2500
 * Presonus HD7
 * Razer Piranha
@@ -45,6 +48,6 @@ Filters for the following headphones have been included in the dataset:
 * STAX SRS2050 II
 * Superlux HD681 EVO
 
-The HPCFs listed above were created using headphone impulse responses sourced from the [FABIAN head-related transfer function database](http://dx.doi.org/10.14279/depositonce-5718) and are licensed under a [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+The HPCFs listed above were created using headphone impulse responses sourced from the [FABIAN head-related transfer function database](http://dx.doi.org/10.14279/depositonce-5718) and the [Spherical Far-Field HRIR Compilation of the Neumann KU100](http://audiogroup.web.th-koeln.de/ku100hrir.html).
 
 
