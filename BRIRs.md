@@ -15,7 +15,7 @@ The frequency response compensation technique described above was used to minimi
 It is assumed the listener’s headphones are diffuse field calibrated and the effectiveness of the BRIRs will depend on how closely the headphones match the diffuse field target frequency response. Individual headphone compensation filters have been included for some commonly used headphones. The filters can be used to equalise the listener’s headphones to the diffuse field target.
 
 # Accessing the BRIRs
-The BRIRs are provided as 24 bit stereo wav files at a sampling rate of 44100Hz. The following information can be used to locate the desired wav files within the dataset. The file names follow the coding below. Possible options for each field are listed in the table.
+The BRIRs are provided as 2 channel WAV files at a sampling rate of 44100Hz and at 24 bits per sample. The following information can be used to locate the desired WAV files within the dataset. The file names follow the coding below. Possible options for each field are listed in the table.
 
 ASH_BRIR_room_elevation_azimuth.WAV	
 
