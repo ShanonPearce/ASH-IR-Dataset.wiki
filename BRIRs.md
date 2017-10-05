@@ -5,19 +5,19 @@ BRIRs are measurements that capture the spectral filtering properties of the hea
 This dataset contains BRIRs derived from a range of freely available datasets. The BRIRs were measured using Head and Torso Simulators (HATS) in a wide variety of rooms each containing unique acoustical properties. So far 13 rooms have been included in the dataset. The frequency response of each BRIR has been compensated to remove sources of colouration and allow for accurate binaural synthesis of acoustic environments.
 
 # Frequency response compensation
-Sources of colouration present in the uncompensated BRIRs such as loudspeakers, microphones, room modes and ear canal resonances have been removed from the compensated BRIRs. This was achieved by equalising the BRIRs with compensation filters. 
+Sources of colouration present in the uncompensated BRIRs such as loudspeakers, microphones, room modes and ear canal resonances have been removed from the compensated BRIRs. This was achieved by equalising the BRIRs with compensation filters that were derived from the measurements. As a result the HATS were equalised to a flat diffuse-field frequency response making the BRIRs compatible with diffuse-field equalised headphones.
 
 Colouration that would be introduced by the listener’s pinna while wearing headphones has also been compensated for while taking into consideration the type of headphone used. The BRIRs have been compensated for circumaural headphones and a separate compensation filter has been included for in ear headphones making the dataset compatible with both headphone types.
 
 The frequency response compensation technique described above was used to minimise colouration, improve externalisation and improve localisation of sounds within the acoustic environments reconstructed by the BRIRs.
 
-It is assumed the listener’s headphones are diffuse field calibrated and the effectiveness of the BRIRs will depend on how closely the headphones match the diffuse field target frequency response. Individual headphone compensation filters have been included for some commonly used headphones. The filters can be used to equalise the listener’s headphones to the diffuse field target.
+It is assumed the listener’s headphones are correctly diffuse-field calibrated and the effectiveness of the BRIRs will depend on how closely the headphones match the diffuse-field target frequency response. Individual headphone compensation filters have been included for some commonly used headphones. The filters can be used to equalise the listener’s headphones to the diffuse-field target.
 
 # Audio format
 The BRIRs are provided as 2 channel WAV files that are sampled at a rate of 44100Hz and a bit depth of 24 bits per sample.
 
 # Accessing the BRIRs
-Over 700 BRIRs in total have been included in the dataset for a variety of rooms and a range of source directions around the head. The following information can be used to locate the desired WAV files within the dataset. 
+Over 700 BRIRs in total have been included in the dataset for a variety of rooms and a range of source directions around the head on the horizontal plane. The following information can be used to locate the desired WAV files within the dataset. 
 
 The file names follow the name coding below. 
 
