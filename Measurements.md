@@ -1,5 +1,5 @@
 # Overview
-This dataset contains BRIRs derived from a range of freely available datasets. The original BRIR measurements were sourced from the datasets referenced below. The licenses of the datasets have been included. Additional information about the licenses or measurements can be found by clicking the links.
+This dataset contains BRIRs derived from a range of freely available datasets. The original BRIR measurements were sourced from the datasets referenced below. The licenses of the datasets have been included. Additional information about the licenses or measurements can be found by clicking the links provided.
 
 The BRIRs were measured using a variety of dummy heads and head and torso simulators (HATS) in 13 rooms each containing unique acoustical properties. A summary of the measurement setups for each of the rooms is provided below. The rooms have been sorted by reverb time in ascending order. 
 
