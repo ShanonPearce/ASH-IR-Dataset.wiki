@@ -5,7 +5,7 @@ BRIRs can be used to synthesise spatial audio over headphones. Convolution of an
 
 This dataset contains BRIRs derived from a range of freely available datasets. The BRIRs were measured using Head and Torso Simulators (HATS) in a wide variety of rooms each containing unique acoustical properties. So far 13 rooms have been included in the dataset. The frequency response of each BRIR has been compensated to remove sources of colouration and allow for accurate binaural synthesis of acoustic environments.
 
-# Frequency Response Compensation
+# Frequency response compensation
 Sources of colouration present in the uncompensated BRIRs such as loudspeakers, microphones, room modes and ear canal resonances have been removed from the compensated BRIRs. This was achieved by equalising the BRIRs with compensation filters. 
 
 Colouration that would be introduced by the listener’s pinna while wearing headphones has also been compensated for while taking into consideration the type of headphone used. The BRIRs have been compensated for circumaural headphones and a separate compensation filter has been included for in ear headphones making the dataset compatible with both headphone types.
@@ -14,14 +14,21 @@ The frequency response compensation technique described above was used to minimi
 
 It is assumed the listener’s headphones are diffuse field calibrated and the effectiveness of the BRIRs will depend on how closely the headphones match the diffuse field target frequency response. Individual headphone compensation filters have been included for some commonly used headphones. The filters can be used to equalise the listener’s headphones to the diffuse field target.
 
-# Accessing the BRIRs
-The BRIRs are provided as 2 channel WAV files at a sampling rate of 44100Hz and at 24 bits per sample. The following information can be used to locate the desired WAV files within the dataset. The file names follow the coding below. Possible options for each field are listed in the table.
+# Audio format
+The BRIRs are provided as 2 channel WAV files that are sampled at a rate of 44100Hz and a bit depth of 24 bits per sample.
 
-ASH_BRIR_room_elevation_azimuth.WAV	
+# Accessing the BRIRs
+Over 700 BRIRs in total have been included in the dataset for a variety of rooms and a range of source directions around the head. The following information can be used to locate the desired WAV files within the dataset. 
+
+The file names follow the name coding below. 
+
+`ASH_BRIR_room_elevation_azimuth.WAV`	
+
+Possible options for each field are listed in the table below.
 
 Field  | Options
 ------------- | -------------
-Room  | R1 to R13
+Room  | R1 to R13: Room ID sorted by reverb time in ascending order
 Elevation  | E0: Elevation angle between source and listener in degrees
 Azimuth | A-180 to A180: Azimuth angle between the source and listener in degrees
 
