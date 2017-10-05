@@ -1,4 +1,4 @@
-A set of headphone compensation filters have been included for some commonly used headphones. The individual HPCFs can be used to equalise the listener’s headphones to the diffuse field target response. Equalisation is recommended as the BRIRs have been compensated for diffuse field equalised headphones.  
+A set of headphone compensation filters have been included for some commonly used headphones. The individual HPCFs can be used to equalise the listener’s headphones to the diffuse field target response. Individual headphone equalisation is recommended as the BRIRs have been compensated for diffuse field equalised headphones.  
 
 A filter for in ear headphone compatibility has also been provided. The HPCF labelled ‘ASH_HPCF_In_Ear_Headpones’ should be used with all in ear headphones to compensate the BRIRs for in ear headphones.
 
