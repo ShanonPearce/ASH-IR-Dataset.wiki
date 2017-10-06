@@ -12,12 +12,12 @@ Wierstorf, Hagen, “Binaural room impulse responses of a 5.0 surround setup for
 #### License
 Creative Commons (CC BY 4.0)
 ### Room information
-Property  | Description
+| Property ||
 ------------- | -------------
 Dimensions (l x w x h) (m) | 5.00 x 5.50 x 3.00
 RT60 (s)  | 0.170
 ### Measurement setup
-Property  | Description
+| Details ||
 ------------- | -------------
 Listener | KEMAR 45BA
 Source Distance (m) | 2.00
@@ -40,12 +40,12 @@ Audio Group Downloads, 11-Jan-2013.
 #### License
 Creative Commons  (CC BY-SA 3.0)
 ### Room information
-Property  | Description
+| Property ||
 ------------- | -------------
 Dimensions (l x w x h) (m) | 6.85 x 5.48 X 2.47
 RT60 (s)  | 0.232
 ### Measurement setup
-Property  | Description
+| Details ||
 ------------- | -------------
 Listener | Neumann KU100
 Source Distance (m) | 2.80
@@ -66,12 +66,12 @@ F. Melchior, D. Marston, C. Pike, D. Satongar and Y. Lam,  “The Salford BBC Sp
 #### License
 Creative Commons (CC BY-NC-SA 4.0)
 ### Room information
-Property  | Description
+| Property ||
 ------------- | -------------
 Dimensions (l x w x h) (m) | 5.80 x 6.60 X 2.70
 RT60 (s)  | 0.261
 ### Measurement setup
-Property  | Description
+| Details ||
 ------------- | -------------
 Listener | B&K HATS Type 4100
 Source Distance (m) | 2.10
@@ -93,12 +93,12 @@ Audio Group Downloads, 11-Jan-2013.
 #### License
 Creative Commons  (CC BY-SA 3.0)
 ### Room information
-Property  | Description
+| Property ||
 ------------- | -------------
 Dimensions (l x w x h) (m) | 7.26 x 8.26 X 2.90
 RT60 (s)  | 0.266
 ### Measurement information
-Property  | Description
+| Details ||
 ------------- | -------------
 Listener | Neumann KU100
 Source Distance (m) | 3.00
@@ -119,12 +119,12 @@ Erbes, Vera, “Single-channel and binaural room impulse responses of a 64-chann
 #### License
 Creative Commons  (CC BY 4.0)
 ### Room information
-Property  | Description
+| Property ||
 ------------- | -------------
 Dimensions (l x w x h) (m) | 5.00 x 5.75 x 3.00
 RT60 (s)  | 0.369
 ### Measurement setup
-Property  | Description
+| Details ||
 ------------- | -------------
 Listener | KEMAR 45BA with large ears
 Source Distance (m) | 2.14
@@ -145,12 +145,12 @@ Mittag, Christina, Böhme, Martina, and Werner, Stephan, “Dataset of KEMAR-BRI
 #### License
 Creative Commons  (CC BY-NC 4.0)
 ### Room information
-Property  | Description
+| Property ||
 ------------- | -------------
 Dimensions (l x w x h) (m) | 5.00 x 5.00
 RT60 (s)  | 0.474
 ### Measurement setup
-Property  | Description
+| Details ||
 ------------- | -------------
 Listener | KEMAR
 Source Distance (m) | 3.35
@@ -169,12 +169,12 @@ Neidhardt, Annika, “Binaural room impulse responses: Same listener-source-setu
 #### License
 Creative Commons  (CC BY 4.0)
 ### Room information
-Property  | Description
+| Property ||
 ------------- | -------------
 Dimensions (l x w x h) (m) | 10.31 x 5.76 x 3.10
 RT60 (s)  | 0.575
 ### Measurement setup
-Property  | Description
+| Details ||
 ------------- | -------------
 Listener | KEMAR 45BA
 Source Distance (m) | 2.50
@@ -195,12 +195,12 @@ Wierstorf, Hagen and Geier, Matthias, “Binaural room impulse responses recorde
 #### License
 Creative Commons  (CC BY 4.0)
 ### Room information
-Property  | Description
+| Property ||
 ------------- | -------------
 Dimensions (l x w x h) (m) | 5.50 x 4.50
 RT60 (s)  | 0.791
 ### Measurement setup
-Property  | Description
+| Details ||
 ------------- | -------------
 Listener | KEMAR 45BA
 Source Distance (m) | 2.00
@@ -221,12 +221,12 @@ F. Winter, W. Hagen, A. Podlubne, T. Forgue, J. Manhès, M. Herrb, S. Spors, A. 
 #### License
 Creative Commons  (CC BY 4.0)
 ### Room information
-Property  | Description
+| Property ||
 ------------- | -------------
 Dimensions (l x w x h) (m) | 4.00 x 8.00
 RT60 (s)  | 0.815
 ### Measurement setup
-Property  | Description
+| Details ||
 ------------- | -------------
 Listener | KEMAR 45BB-4
 Source Distance (m) | 2.50
@@ -247,12 +247,12 @@ Wierstorf, Hagen and Geier, Matthias, “Binaural room impulse responses recorde
 #### License
 Creative Commons  (CC BY 4.0)
 ### Room information
-Property  | Description
+| Property ||
 ------------- | -------------
 Dimensions (l x w x h) (m) | 10.00 x 9.00
 RT60 (s)  | 0.823
 ### Measurement setup
-Property  | Description
+| Details ||
 ------------- | -------------
 Listener | KEMAR
 Source Distance (m) | 4.00
@@ -274,12 +274,12 @@ Audio Group Downloads, 11-Jan-2013.
 #### License
 Creative Commons  (CC BY-SA 3.0)
 ### Room information
-Property  | Description
+| Property ||
 ------------- | -------------
 Dimensions (l x w x h) (m) | 17.33 x 11.07 x 6.20
 RT60 (s)  | 0.969
 ### Measurement setup
-Property  | Description
+| Details ||
 ------------- | -------------
 Listener | Neumann KU100
 Source Distance (m) | 6.94
@@ -300,12 +300,12 @@ Erbes, Vera, “Single-channel and binaural room impulse responses of a 64-chann
 #### License
 Creative Commons  (CC BY 4.0)
 ### Room information
-Property  | Description
+| Property ||
 ------------- | -------------
 Dimensions (l x w x h) (m) | 5.00 x 5.75 x 3.00
 RT60 (s)  | 1.107
 ### Measurement setup
-Property  | Description
+| Details ||
 ------------- | -------------
 Listener | KEMAR 45BA with large ears
 Source Distance (m) | 2.52
@@ -324,12 +324,12 @@ Source Elevation | 0°
 #### License
 © 2009 RWTH Aachen University
 ### Room information
-Property  | Description
+| Property ||
 ------------- | -------------
 Dimensions (l x w x h) (m) | N/A
 RT60 (s)  | 1.119
 ### Measurement setup
-Property  | Description
+| Details ||
 ------------- | -------------
 Listener | Neumann KU100
 Source Distance (m) | 3.00
