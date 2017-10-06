@@ -41,6 +41,7 @@ Filters for the following headphones have been included in the dataset:
 * Sennheiser HD599
 * Sennheiser HD600
 * Sennheiser HD650
+* Sennheiser HD800
 * Shure SRH940
 * Sony MDR7505
 * Sony MDR7506
