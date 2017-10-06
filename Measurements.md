@@ -17,7 +17,7 @@ Creative Commons (CC BY 4.0)
 Dimensions (l x w x h) (m) | 5.00 x 5.50 x 3.00
 RT60 (s)  | 0.170
 ### Measurement setup
-| Details ||
+| Parameter ||
 ------------- | -------------
 Listener | KEMAR 45BA
 Source Distance (m) | 2.00
@@ -45,7 +45,7 @@ Creative Commons  (CC BY-SA 3.0)
 Dimensions (l x w x h) (m) | 6.85 x 5.48 X 2.47
 RT60 (s)  | 0.232
 ### Measurement setup
-| Details ||
+| Parameter ||
 ------------- | -------------
 Listener | Neumann KU100
 Source Distance (m) | 2.80
@@ -71,7 +71,7 @@ Creative Commons (CC BY-NC-SA 4.0)
 Dimensions (l x w x h) (m) | 5.80 x 6.60 X 2.70
 RT60 (s)  | 0.261
 ### Measurement setup
-| Details ||
+| Parameter ||
 ------------- | -------------
 Listener | B&K HATS Type 4100
 Source Distance (m) | 2.10
@@ -98,7 +98,7 @@ Creative Commons  (CC BY-SA 3.0)
 Dimensions (l x w x h) (m) | 7.26 x 8.26 X 2.90
 RT60 (s)  | 0.266
 ### Measurement information
-| Details ||
+| Parameter ||
 ------------- | -------------
 Listener | Neumann KU100
 Source Distance (m) | 3.00
@@ -124,7 +124,7 @@ Creative Commons  (CC BY 4.0)
 Dimensions (l x w x h) (m) | 5.00 x 5.75 x 3.00
 RT60 (s)  | 0.369
 ### Measurement setup
-| Details ||
+| Parameter ||
 ------------- | -------------
 Listener | KEMAR 45BA with large ears
 Source Distance (m) | 2.14
@@ -150,7 +150,7 @@ Creative Commons  (CC BY-NC 4.0)
 Dimensions (l x w x h) (m) | 5.00 x 5.00
 RT60 (s)  | 0.474
 ### Measurement setup
-| Details ||
+| Parameter ||
 ------------- | -------------
 Listener | KEMAR
 Source Distance (m) | 3.35
@@ -174,7 +174,7 @@ Creative Commons  (CC BY 4.0)
 Dimensions (l x w x h) (m) | 10.31 x 5.76 x 3.10
 RT60 (s)  | 0.575
 ### Measurement setup
-| Details ||
+| Parameter ||
 ------------- | -------------
 Listener | KEMAR 45BA
 Source Distance (m) | 2.50
@@ -200,7 +200,7 @@ Creative Commons  (CC BY 4.0)
 Dimensions (l x w x h) (m) | 5.50 x 4.50
 RT60 (s)  | 0.791
 ### Measurement setup
-| Details ||
+| Parameter ||
 ------------- | -------------
 Listener | KEMAR 45BA
 Source Distance (m) | 2.00
@@ -226,7 +226,7 @@ Creative Commons  (CC BY 4.0)
 Dimensions (l x w x h) (m) | 4.00 x 8.00
 RT60 (s)  | 0.815
 ### Measurement setup
-| Details ||
+| Parameter ||
 ------------- | -------------
 Listener | KEMAR 45BB-4
 Source Distance (m) | 2.50
@@ -252,7 +252,7 @@ Creative Commons  (CC BY 4.0)
 Dimensions (l x w x h) (m) | 10.00 x 9.00
 RT60 (s)  | 0.823
 ### Measurement setup
-| Details ||
+| Parameter ||
 ------------- | -------------
 Listener | KEMAR
 Source Distance (m) | 4.00
@@ -279,7 +279,7 @@ Creative Commons  (CC BY-SA 3.0)
 Dimensions (l x w x h) (m) | 17.33 x 11.07 x 6.20
 RT60 (s)  | 0.969
 ### Measurement setup
-| Details ||
+| Parameter ||
 ------------- | -------------
 Listener | Neumann KU100
 Source Distance (m) | 6.94
@@ -305,7 +305,7 @@ Creative Commons  (CC BY 4.0)
 Dimensions (l x w x h) (m) | 5.00 x 5.75 x 3.00
 RT60 (s)  | 1.107
 ### Measurement setup
-| Details ||
+| Parameter ||
 ------------- | -------------
 Listener | KEMAR 45BA with large ears
 Source Distance (m) | 2.52
@@ -329,7 +329,7 @@ Source Elevation | 0°
 Dimensions (l x w x h) (m) | N/A
 RT60 (s)  | 1.119
 ### Measurement setup
-| Details ||
+| Parameter ||
 ------------- | -------------
 Listener | Neumann KU100
 Source Distance (m) | 3.00
