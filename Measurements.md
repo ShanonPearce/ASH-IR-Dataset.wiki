@@ -20,7 +20,7 @@ RT60 (s)  | 0.170
 | Parameter ||
 ------------- | -------------
 Listener | KEMAR 45BA
-Source Distance (m) | 2.00
+Source Distance (m) | 2.50
 Azimuth Resolution | Nearest 5°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
@@ -74,7 +74,7 @@ RT60 (s)  | 0.261
 | Parameter ||
 ------------- | -------------
 Listener | B&K HATS Type 4100
-Source Distance (m) | 2.10
+Source Distance (m) | 3.10
 Azimuth Resolution | Nearest 5°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
