@@ -52,6 +52,6 @@ Filters for the following headphones have been included in the dataset:
 The HPCFs listed above were created using headphone impulse responses sourced from:
 * The [FABIAN head-related transfer function database](http://dx.doi.org/10.14279/depositonce-5718)
 * The [Spherical Far-Field HRIR Compilation of the Neumann KU100](http://audiogroup.web.th-koeln.de/ku100hrir.html)
-* Personal measurements.
+* Personal measurements
 
 
