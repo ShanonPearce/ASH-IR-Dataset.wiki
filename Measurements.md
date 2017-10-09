@@ -338,7 +338,7 @@ Source Elevation | 0°
 ### Room information
 | Property | Description
 ------------- | -------------
-Type  | Stairway/hallway
+Type  | Stairway/corridor
 Dimensions (l x w x h) (m) | N/A
 RT60 (s)  | 1.119
 ### Measurement setup
