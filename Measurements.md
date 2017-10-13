@@ -344,7 +344,7 @@ RT60 (s)  | 1.119
 ### Measurement setup
 | Parameter | Description
 ------------- | -------------
-Listener | Neumann KU100
+Listener |  HMS2 artificial head by HEAD acoustics 
 Source Distance (m) | 3.00
 Azimuth Resolution | Nearest 15°
 Source Azimuth Range | ±90°
