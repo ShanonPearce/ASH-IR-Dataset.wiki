@@ -2,8 +2,8 @@
 This dataset contains BRIRs derived from a range of freely available datasets. The original BRIR measurements were sourced from the datasets referenced below. The licenses of the datasets have been included. Additional information about the licenses or measurements can be found by clicking the links provided.
 
 The BRIRs were measured using a variety of dummy heads and head and torso simulators (HATS) in 12 different rooms each containing unique acoustical properties. A summary of the measurement setups for each of the rooms is provided below. The rooms have been sorted by reverb time in ascending order. 
-
-## ASH Room 1: Listening Room A
+***
+## Listening Room A
 ### Measurement source
 #### Reference
 Wierstorf, Hagen, “Binaural room impulse responses of a 5.0 surround setup for different listening positions”. Zenodo, 14-Oct-2016.
@@ -31,7 +31,7 @@ Source Elevation | 0°
 ***
 
 
-## ASH Room 2: Control Room A
+## Control Room A
 ### Measurement source
 #### Reference
 “A Spatial Audio Impulse Response Compilation Captured at the WDR Broadcast Studios”. 	
@@ -59,7 +59,7 @@ Source Elevation | 0°
 
 ***
 
-## ASH Room 3: Listening Room B
+## Listening Room B
 ### Measurement source
 #### Reference
 F. Melchior, D. Marston, C. Pike, D. Satongar and Y. Lam,  “The Salford BBC Spatially-sampled Binaural Room Impulse Response dataset“. University of Salford, 26 Feb 2014.
@@ -86,7 +86,7 @@ Source Elevation | 0°
 
 ***
 
-## ASH Room 4: Control Room B
+## Control Room B
 ### Measurement source
 #### Reference
 “A Spatial Audio Impulse Response Compilation Captured at the WDR Broadcast Studios”. 	
@@ -114,7 +114,7 @@ Source Elevation | 0°
 
 ***
 
-## ASH Room 5: Listening Room C (with absorbers)
+## Listening Room C
 ### Measurement source
 #### Reference
 Erbes, Vera, “Single-channel and binaural room impulse responses of a 64-channel loudspeaker array for different room conﬁgurations”. depositonce, 21-Apr-2015.
@@ -127,12 +127,12 @@ Creative Commons  (CC BY 4.0)
 ------------- | -------------
 Type  | Listening room
 Dimensions (l x w x h) (m) | 5.00 x 5.75 x 3.00
-RT60 (s)  | 0.369
+RT60 (s)  | 0.369 (with absorbers) 1.107 (without absorbers)
 ### Measurement setup
 | Parameter | Description
 ------------- | -------------
 Listener | KEMAR 45BA with large ears
-Source Distance (m) | 2.14
+Source Distance (m) | 2.14 to 2.50
 Azimuth Resolution | Nearest 5°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
@@ -141,7 +141,7 @@ Source Elevation | 0°
 
 ***
 
-## ASH Room 6: Seminar Room A
+## Seminar Room A
 ### Measurement source
 #### Reference
 Mittag, Christina, Böhme, Martina, and Werner, Stephan, “Dataset of KEMAR-BRIRs measured at several positions and head orientations in a real room”. Zenodo, 16-Dec-2016.
@@ -166,7 +166,7 @@ Source Elevation | 0°
 
 ***
 
-## ASH Room 7: Conference Room A
+## Conference Room A
 ### Measurement source
 #### Reference
 Neidhardt, Annika, “Binaural room impulse responses: Same listener-source-setup at different positions in the room”. Zenodo, 28-Oct-2016.
@@ -193,7 +193,7 @@ Source Elevation | 0°
 
 ***
 
-## ASH Room 8: Conference Room B
+## Conference Room B
 ### Measurement source
 #### Reference
 Wierstorf, Hagen and Geier, Matthias, “Binaural room impulse responses recorded with KEMAR in a small meeting room”. Zenodo, 14-Oct-2016.
@@ -220,7 +220,7 @@ Source Elevation | 0°
 
 ***
 
-## ASH Room 9: Apartment
+## Apartment
 ### Measurement source
 #### Reference
 F. Winter, W. Hagen, A. Podlubne, T. Forgue, J. Manhès, M. Herrb, S. Spors, A. Raake, and P. Danès, “Binaural room impulse responses of an apartment-like environment”. Zenodo, 08-Apr-2016.
@@ -242,12 +242,21 @@ Source Distance (m) | 2.50
 Azimuth Resolution | Nearest 30°
 Source Azimuth Range | ±180°
 Source Elevation | -20°
+### Alternate measurement setup
+| Parameter | Description
+------------- | -------------
+Listener | KEMAR 45BB-4
+Source Distance (m) | 5.30
+Azimuth Resolution | Nearest 30°
+Source Azimuth Range | ±60°
+Source Elevation | -20°
 ### Room photo
 ![Apartment](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Apartment.jpg)
 
 ***
 
-## ASH Room 10: Seminar Room B
+
+## Seminar Room B
 ### Measurement source
 #### Reference
 Wierstorf, Hagen and Geier, Matthias, “Binaural room impulse responses recorded with KEMAR in a mid-size lecture hall”. Zenodo, 14-Oct-2016.
@@ -274,7 +283,7 @@ Source Elevation | 0°
 
 ***
 
-## ASH Room 11: Studio
+## Studio
 ### Measurement source
 #### Reference
 “A Spatial Audio Impulse Response Compilation Captured at the WDR Broadcast Studios”. 	
@@ -302,32 +311,7 @@ Source Elevation | 0°
 
 ***
 
-## ASH Room 12: Listening Room C (no absorbers)
-### Measurement source
-#### Reference
-Erbes, Vera, “Single-channel and binaural room impulse responses of a 64-channel loudspeaker array for different room conﬁgurations”. depositonce, 21-Apr-2015.
-#### Digital Object Identifier
-[http://dx.doi.org/10.14279/depositonce-87.6](http://dx.doi.org/10.14279/depositonce-87.6)
-#### License
-Creative Commons  (CC BY 4.0)
-### Room information
-| Property | Description
-------------- | -------------
-Type  | Listening room without absorbers
-Dimensions (l x w x h) (m) | 5.00 x 5.75 x 3.00
-RT60 (s)  | 1.107
-### Measurement setup
-| Parameter | Description
-------------- | -------------
-Listener | KEMAR 45BA with large ears
-Source Distance (m) | 2.52
-Azimuth Resolution | Nearest 5°
-Source Azimuth Range | ±180°
-Source Elevation | 0°
-
-***
-
-## ASH Room 13: Stairway
+## Stairway
 ### Measurement source
 #### Reference
 “Aachen Impulse Response (AIR) Database”. RWTH Aachen University
