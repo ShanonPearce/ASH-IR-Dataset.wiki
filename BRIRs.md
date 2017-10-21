@@ -27,7 +27,7 @@ Possible options for each field are listed in the table below.
 
 Field  | Options
 ------------- | -------------
-Room  | R1 to R13: Room ID sorted by reverb time in ascending order
+Room  | R1 to R12: Room ID sorted by reverb time in ascending order
 Elevation  | E0: Elevation angle between source and listener in degrees
 Azimuth | A-180 to A180: Azimuth angle between the source and listener in degrees
 
