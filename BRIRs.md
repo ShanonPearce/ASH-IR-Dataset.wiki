@@ -31,6 +31,25 @@ Room  | R1 to R12: Room ID sorted by reverb time in ascending order
 Elevation  | E0: Elevation angle between source and listener in degrees
 Azimuth | A-180 to A180: Azimuth angle between the source and listener in degrees
 
+The room names are listed in the table below.
+
+Room ID  | Name
+------------- | -------------
+R1  | Listening Room A
+R2  | Control Room A
+R3  | Listening Room B
+R4  | Control Room B
+R5A  | Listening Room C (with absorbers)
+R5B  | Listening Room C (without absorbers)
+R6  | Seminar Room A
+R7  | Conference Room A
+R8  | Conference Room B
+R9A  | Apartment
+R9B  | Apartment (alternate measurement setup)
+R10  | Seminar Room B
+R11  | Studio
+R12  | Stairway
+
 Azimuth angles between the source and the listener’s head can be found using the diagram below.
 
 ![Azimuths](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Azimuths.PNG)
