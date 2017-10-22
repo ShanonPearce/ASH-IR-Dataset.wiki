@@ -249,7 +249,7 @@ Listener | KEMAR 45BB-4
 Source Distance (m) | 5.30
 Azimuth Resolution | Nearest 30°
 Source Azimuth Range | ±60°
-Source Elevation | -20°
+Source Elevation | -30°
 ### Room photo
 ![Apartment](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Apartment.jpg)
 
