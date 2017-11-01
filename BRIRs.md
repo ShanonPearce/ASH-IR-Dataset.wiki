@@ -41,8 +41,8 @@ R3  | Listening Room B
 R4  | Control Room B
 R5A  | Listening Room C (with absorbers)
 R5B  | Listening Room C (without absorbers)
-R6  | Seminar Room A
-R7  | Conference Room A
+R6A-B  | Seminar Room A (multiple source positions)
+R7A-C  | Conference Room A (multiple source positions)
 R8  | Conference Room B
 R9A  | Apartment
 R9B  | Apartment (alternate measurement setup)
