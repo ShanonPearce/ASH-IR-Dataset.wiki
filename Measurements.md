@@ -70,7 +70,7 @@ Creative Commons (CC BY-NC-SA 4.0)
 ### Room information
 | Property | Description
 ------------- | -------------
-Type  | Listening room
+Type  | ITU-R BS. 1116 compliant listening room
 Dimensions (l x w x h) (m) | 5.80 x 6.60 X 2.70
 RT60 (s)  | 0.261
 ### Measurement setup
@@ -125,14 +125,14 @@ Creative Commons  (CC BY 4.0)
 ### Room information
 | Property | Description
 ------------- | -------------
-Type  | Listening room
+Type  | Listening room/audio lab
 Dimensions (l x w x h) (m) | 5.00 x 5.75 x 3.00
-RT60 (s)  | 0.369 (with absorbers) 1.107 (without absorbers)
+RT60 (s)  | 0.369 (with absorbers), 1.107 (without absorbers)
 ### Measurement setup
 | Parameter | Description
 ------------- | -------------
 Listener | KEMAR 45BA with large ears
-Source Distance (m) | 2.14 to 2.50
+Source Distance (m) | 2.50
 Azimuth Resolution | Nearest 5°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
@@ -159,7 +159,7 @@ RT60 (s)  | 0.474
 | Parameter | Description
 ------------- | -------------
 Listener | KEMAR
-Source Distance (m) | 3.35
+Source Distance (m) | 3.00 (position 2), 3.35 (position 1)
 Azimuth Resolution | Nearest 5°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
@@ -231,7 +231,7 @@ Creative Commons  (CC BY 4.0)
 ### Room information
 | Property | Description
 ------------- | -------------
-Type  | Apartment-like environment
+Type  | Apartment-like environment/laboratory
 Dimensions (l x w x h) (m) | 4.00 x 8.00
 RT60 (s)  | 0.815
 ### Measurement setup
@@ -250,8 +250,7 @@ Source Distance (m) | 5.30
 Azimuth Resolution | Nearest 30°
 Source Azimuth Range | ±60°
 Source Elevation | -30°
-### Room photo
-![Apartment](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Apartment.jpg)
+
 
 ***
 
