@@ -33,22 +33,24 @@ Azimuth | A-180 to A180: Azimuth angle between the source and listener in degree
 
 The room names are listed in the table below.
 
-Room ID  | Name
-------------- | -------------
+Room ID  | Name | Notes
+------------- | ------------- | -------------
 R1  | Listening Room A
 R2  | Control Room A
 R3  | Listening Room B
 R4  | Control Room B
-R5A  | Listening Room C (with absorbers)
-R5B  | Listening Room C (without absorbers)
-R6A-B  | Seminar Room A (multiple source positions)
-R7A-C  | Conference Room A (multiple source positions)
+R5A-B  | Listening Room C |with and without absorbers
+R6A-B  | Seminar Room A | multiple source positions
+R7A-C  | Conference Room A | multiple source positions
 R8  | Conference Room B
-R9A  | Apartment
-R9B  | Apartment (alternate measurement setup)
+R9A-B  | Apartment | multiple source positions
 R10  | Seminar Room B
-R11  | Studio
+R11  | Studio A
 R12  | Stairway
+R13  | Office
+R14  | Classroom
+R15  | Seminar Room C
+R16  | Studio B
 
 Azimuth angles between the source and the listener’s head can be found using the diagram below.
 
