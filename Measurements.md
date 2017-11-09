@@ -114,6 +114,31 @@ Source Elevation | 0°
 
 ***
 
+## Office
+### Measurement source
+#### Reference
+“Binaural Room Impulse Responses Captured in Real Rooms”. Institute of Sound Recording.
+#### URL
+[http://iosr.surrey.ac.uk/software/index.php#BRIRs](http://iosr.surrey.ac.uk/software/index.php#BRIRs)
+#### License
+Copyright (c) 2016 Institute of Sound Recording under The MIT license
+### Room information
+| Property | Description
+------------- | -------------
+Type  | Small office
+Dimensions (l x w x h) (m) | 5.72 x 6.64 x 2.30
+RT60 (s)  | 0.298
+### Measurement information
+| Parameter | Description
+------------- | -------------
+Listener | Neutrik Cortex mk.2 HATS
+Source Distance (m) | 1.50
+Azimuth Resolution | Nearest 15°
+Source Azimuth Range | ±90°
+Source Elevation | 0°
+
+***
+
 ## Listening Room C
 ### Measurement source
 #### Reference
@@ -160,8 +185,33 @@ RT60 (s)  | 0.474
 ------------- | -------------
 Listener | KEMAR
 Source Distance (m) | 3.00 (position 2), 3.35 (position 1)
-Azimuth Resolution | Nearest 5°
+Azimuth Resolution | Nearest 15°
 Source Azimuth Range | ±180°
+Source Elevation | 0°
+
+***
+
+## Classroom
+### Measurement source
+#### Reference
+“Binaural Room Impulse Responses Captured in Real Rooms”. Institute of Sound Recording.
+#### URL
+[http://iosr.surrey.ac.uk/software/index.php#BRIRs](http://iosr.surrey.ac.uk/software/index.php#BRIRs)
+#### License
+Copyright (c) 2016 Institute of Sound Recording under The MIT license
+### Room information
+| Property | Description
+------------- | -------------
+Type  | Classroom
+Dimensions (l x w x h) (m) | 4.65 x 4.65 X 2.68
+RT60 (s)  | 0.528
+### Measurement information
+| Parameter | Description
+------------- | -------------
+Listener | Neutrik Cortex mk.2 HATS
+Source Distance (m) | 1.50
+Azimuth Resolution | Nearest 15°
+Source Azimuth Range | ±90°
 Source Elevation | 0°
 
 ***
@@ -185,7 +235,7 @@ RT60 (s)  | 0.575
 ------------- | -------------
 Listener | KEMAR 45BA
 Source Distance (m) | 2.50
-Azimuth Resolution | Nearest 5°
+Azimuth Resolution | Nearest 15°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
 ### Measurement photo
@@ -282,7 +332,34 @@ Source Elevation | 0°
 
 ***
 
-## Studio
+## Seminar Room C
+### Measurement source
+#### Reference
+“Binaural Room Impulse Responses Captured in Real Rooms”. Institute of Sound Recording.
+#### URL
+[http://iosr.surrey.ac.uk/software/index.php#BRIRs](http://iosr.surrey.ac.uk/software/index.php#BRIRs)
+#### License
+Copyright (c) 2016 Institute of Sound Recording under The MIT license
+### Room information
+| Property | Description
+------------- | -------------
+Type  | Seminar/presentation room
+Dimensions (l x w x h) (m) | 8.02 x 8.72 X 4.25
+RT60 (s)  | 0.953
+### Measurement information
+| Parameter | Description
+------------- | -------------
+Listener | Neutrik Cortex mk.2 HATS
+Source Distance (m) | 1.50
+Azimuth Resolution | Nearest 15°
+Source Azimuth Range | ±90°
+Source Elevation | 0°
+
+***
+
+
+
+## Studio A
 ### Measurement source
 #### Reference
 “A Spatial Audio Impulse Response Compilation Captured at the WDR Broadcast Studios”. 	
@@ -294,7 +371,7 @@ Creative Commons  (CC BY-SA 3.0)
 ### Room information
 | Property | Description
 ------------- | -------------
-Type  | Broadcast studio
+Type  | Small broadcast studio
 Dimensions (l x w x h) (m) | 17.33 x 11.07 x 6.20
 RT60 (s)  | 0.969
 ### Measurement setup
@@ -302,7 +379,7 @@ RT60 (s)  | 0.969
 ------------- | -------------
 Listener | Neumann KU100
 Source Distance (m) | 6.94
-Azimuth Resolution | Nearest 5°
+Azimuth Resolution | Nearest 15°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
 ### Room photo
@@ -334,3 +411,29 @@ Source Azimuth Range | ±90°
 Source Elevation | 0°
 ### Measurement photo
 ![Stairway](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Stairway.jpg)
+
+***
+
+## Studio B
+### Measurement source
+#### Reference
+“A Spatial Audio Impulse Response Compilation Captured at the WDR Broadcast Studios”. 	
+Audio Group Downloads, 11-Jan-2013.
+#### URL
+[http://audiogroup.web.th-koeln.de/wdr_irc.html](http://audiogroup.web.th-koeln.de/wdr_irc.html)
+#### License
+Creative Commons  (CC BY-SA 3.0)
+### Room information
+| Property | Description
+------------- | -------------
+Type  | Large broadcast studio
+Dimensions (l x w x h) (m) | 30.28 x 16.52 x 11.16
+RT60 (s)  | 1.179
+### Measurement setup
+| Parameter | Description
+------------- | -------------
+Listener | Neumann KU100
+Source Distance (m) | 15.80
+Azimuth Resolution | Nearest 15°
+Source Azimuth Range | ±180°
+Source Elevation | 0°
