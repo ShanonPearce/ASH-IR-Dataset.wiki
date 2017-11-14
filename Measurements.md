@@ -288,19 +288,10 @@ RT60 (s)  | 0.815
 | Parameter | Description
 ------------- | -------------
 Listener | KEMAR 45BB-4
-Source Distance (m) | 2.50
+Source Distance (m) | 2.50 (position 1), 5.30 (position 2), 4.50 (position 3)
 Azimuth Resolution | Nearest 30°
 Source Azimuth Range | ±180°
-Source Elevation | -20°
-### Alternate measurement setup
-| Parameter | Description
-------------- | -------------
-Listener | KEMAR 45BB-4
-Source Distance (m) | 5.30
-Azimuth Resolution | Nearest 30°
-Source Azimuth Range | ±60°
-Source Elevation | -30°
-
+Source Elevation | -30° to -15°
 
 ***
 
@@ -384,6 +375,31 @@ Source Azimuth Range | ±180°
 Source Elevation | 0°
 ### Room photo
 ![Studio](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Studio.JPG)
+
+***
+
+## Seminar Room D
+### Measurement source
+#### Reference
+S. Werner and M. Böhme, “Dataset of Measured Binaural Room Transfer Functions of Individuals”. Zenodo, 29-Aug-2016.
+#### Digital Object Identifier
+[https://doi.org/10.5281/zenodo.61083](https://doi.org/10.5281/zenodo.61083)
+#### License
+Creative Commons (CC BY-NC-SA 4.0)
+### Room information
+| Property | Description
+------------- | -------------
+Type  | Seminar/presentation room
+Dimensions (l x w x h) (m) | N/A
+RT60 (s)  | 1.052
+### Measurement information
+| Parameter | Description
+------------- | -------------
+Listener | Human
+Source Distance (m) | 2.20
+Azimuth Resolution | Nearest 30°
+Source Azimuth Range | ±180°
+Source Elevation | 0°
 
 ***
 
