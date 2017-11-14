@@ -17,7 +17,7 @@ It is assumed the listener’s headphones are correctly diffuse-field calibrated
 The BRIRs are provided as 2 channel WAV files that are sampled at a rate of 44100Hz and a bit depth of 24 bits per sample.
 
 # Accessing the BRIRs
-Over 700 BRIRs in total have been included in the dataset for a variety of rooms and a range of source directions around the head on the horizontal plane. The following information can be used to locate the desired WAV files within the dataset. 
+Over 600 BRIRs have been included in the dataset for a variety of rooms and a range of source directions around the head on the horizontal plane. The following information can be used to locate the desired WAV files within the dataset. 
 
 The file names follow the name coding below. 
 
@@ -43,7 +43,7 @@ R5A-B  | Listening Room C |with and without absorbers
 R6A-B  | Seminar Room A | multiple source positions
 R7A-C  | Conference Room A | multiple source positions
 R8  | Conference Room B
-R9A-B  | Apartment | multiple source positions
+R9A-C  | Apartment | multiple source positions
 R10  | Seminar Room B
 R11  | Studio A
 R12  | Stairway
@@ -51,6 +51,7 @@ R13  | Office
 R14  | Classroom
 R15  | Seminar Room C
 R16  | Studio B
+R17  | Seminar Room D
 
 Azimuth angles between the source and the listener’s head can be found using the diagram below.
 
