@@ -425,8 +425,6 @@ Source Distance (m) | 3.00
 Azimuth Resolution | Nearest 15°
 Source Azimuth Range | ±90°
 Source Elevation | 0°
-### Measurement photo
-![Stairway](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Stairway.jpg)
 
 ***
 
