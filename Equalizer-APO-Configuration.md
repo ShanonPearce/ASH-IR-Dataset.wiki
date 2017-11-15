@@ -22,4 +22,4 @@ The BRIRs and HPCFs have been sampled at 44100Hz so the sample rate of the playb
 
 If your audio device does not support a 7.1 surround channel configuration, a virtual audio device such as VB-Audio Virtual Cable or Voicemeeter can be used for audio processing in place of your regular audio playback device.
 
-The configuration files must be located within the `C:\Program Files\EqualizerAPO` directory for the files to be read by the configuration editor.
+The provided configuration files must be placed within the `C:\Program Files\EqualizerAPO` directory for the files to be read by the configuration editor.
