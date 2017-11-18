@@ -11,7 +11,7 @@ The transfer function from the listener's headphone to the listener's ear canal 
 
 The frequency response compensation described above was used to minimise spectral distortions, improve externalisation and improve localisation of sounds within the acoustic environments reconstructed by the BRIRs.
 
-The effectiveness of binaural synthesis will depend on how closely the frequency response of the headphones match the diffuse-field target. Although diffuse-field calibrated headphones are common, differences in frequency responses of different headphones is considerably large. As a result, individual headphone compensation filters have been included for some commonly used headphones. The filters can be used to equalise the listener’s headphones to the diffuse-field target and compensate for differences in frequency responses.
+The effectiveness of binaural synthesis will depend on how closely the frequency response of the headphones matches the diffuse-field target. Although diffuse-field calibrated headphones are common, differences in frequency responses of different headphones is considerably large. As a result, individual headphone compensation filters have been included for some commonly used headphones. The filters can be used to equalise the listener’s headphones to the diffuse-field target and compensate for differences in frequency responses.
 
 ## Audio format
 The BRIRs are provided as 2 channel WAV files that are sampled at a rate of 44100Hz and a bit depth of 24 bits per sample.
