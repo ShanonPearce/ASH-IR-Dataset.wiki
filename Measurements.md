@@ -1,7 +1,25 @@
+* [Listening Room A](https://github.com/ShanonPearce/ASH-BRIRs/wiki/Measurements#listening-room-a)
+* [Control Room A](https://github.com/ShanonPearce/ASH-BRIRs/wiki/Measurements#control-room-a)
+* [Listening Room B](https://github.com/ShanonPearce/ASH-BRIRs/wiki/Measurements#listening-room-b)
+* [Control Room B](https://github.com/ShanonPearce/ASH-BRIRs/wiki/Measurements#control-room-b)
+* [Office](https://github.com/ShanonPearce/ASH-BRIRs/wiki/Measurements#office)
+* [Listening Room C](https://github.com/ShanonPearce/ASH-BRIRs/wiki/Measurements#listening-room-c)
+* [Seminar Room A](https://github.com/ShanonPearce/ASH-BRIRs/wiki/Measurements#seminar-room-a)
+* [Classroom](https://github.com/ShanonPearce/ASH-BRIRs/wiki/Measurements#classroom)
+* [Conference Room A](https://github.com/ShanonPearce/ASH-BRIRs/wiki/Measurements#conference-room-a)
+* [Conference Room B](https://github.com/ShanonPearce/ASH-BRIRs/wiki/Measurements#conference-room-b)
+* [Apartment](https://github.com/ShanonPearce/ASH-BRIRs/wiki/Measurements#apartment)
+* [Seminar Room B](https://github.com/ShanonPearce/ASH-BRIRs/wiki/Measurements#seminar-room-b)
+* [Seminar Room C](https://github.com/ShanonPearce/ASH-BRIRs/wiki/Measurements#seminar-room-c)
+* [Studio A](https://github.com/ShanonPearce/ASH-BRIRs/wiki/Measurements#studio-a)
+* [Seminar Room D](https://github.com/ShanonPearce/ASH-BRIRs/wiki/Measurements#seminar-room-d)
+* [Stairway](https://github.com/ShanonPearce/ASH-BRIRs/wiki/Measurements#stairway)
+* [Studio B](https://github.com/ShanonPearce/ASH-BRIRs/wiki/Measurements#studio-b)
+
 ## Overview
 This dataset contains BRIRs derived from a range of freely available datasets. The original BRIR measurements were sourced from the datasets referenced below. The licenses of the datasets have been included. Additional information about the licenses or measurements can be found by clicking the links provided.
 
-The BRIRs were measured using a variety of dummy heads and head and torso simulators (HATS) in over 12 different rooms, each containing unique acoustical properties. A summary of the measurement setups for each of the rooms is provided below. The rooms have been sorted by reverb time in ascending order. 
+The BRIRs were measured using dummy heads and head and torso simulators (HATS) in a variety of rooms, each containing unique acoustical properties. A summary of the measurement setups for each of the rooms is provided below. The rooms have been sorted by reverb time in ascending order. 
 
 ## Listening Room A
 ### Measurement source
