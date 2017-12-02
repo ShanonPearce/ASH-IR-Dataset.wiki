@@ -1,3 +1,7 @@
+## Overview
+This dataset contains BRIRs derived from a range of freely available datasets. The original BRIR measurements were sourced from the datasets referenced below. References and licenses of the datasets are provided along with summaries of each room and measurement setup. Details about the  measurements can be found by clicking the links provided.  The rooms have been sorted by reverb time in ascending order. 
+
+## Rooms
 * [Listening Room A](https://github.com/ShanonPearce/ASH-BRIRs/wiki/Measurements#listening-room-a)
 * [Control Room A](https://github.com/ShanonPearce/ASH-BRIRs/wiki/Measurements#control-room-a)
 * [Listening Room B](https://github.com/ShanonPearce/ASH-BRIRs/wiki/Measurements#listening-room-b)
@@ -16,11 +20,6 @@
 * [Stairway](https://github.com/ShanonPearce/ASH-BRIRs/wiki/Measurements#stairway)
 * [Studio B](https://github.com/ShanonPearce/ASH-BRIRs/wiki/Measurements#studio-b)
 
-## Overview
-This dataset contains BRIRs derived from a range of freely available datasets. The original BRIR measurements were sourced from the datasets referenced below. The licenses of the datasets have been included. Additional information about the licenses or measurements can be found by clicking the links provided.
-
-The BRIRs were measured using dummy heads and head and torso simulators (HATS) in a variety of rooms, each containing unique acoustical properties. A summary of the measurement setups for each of the rooms is provided below. The rooms have been sorted by reverb time in ascending order. 
-
 ## Listening Room A
 ### Measurement source
 #### Reference
@@ -33,6 +32,7 @@ Creative Commons (CC BY 4.0)
 | Property | Description
 ------------- | -------------
 Type  | Listening room
+Location  | Telefunken building, Technische Universität Berlin
 Dimensions (l x w x h) (m) | 5.00 x 5.50 x 3.00
 RT60 (s)  | 0.170
 ### Measurement setup
@@ -43,17 +43,12 @@ Source Distance (m) | 2.50
 Azimuth Resolution | Nearest 5°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
-### Measurement photo
-![Listening A](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Listening_A.jpg)
-
-***
 
 
 ## Control Room A
 ### Measurement source
 #### Reference
-“A Spatial Audio Impulse Response Compilation Captured at the WDR Broadcast Studios”. 	
-Audio Group Downloads, 11-Jan-2013.
+P. Stade, B. Bernschütz and M. Rühl, "A Spatial Audio Impulse Response Compilation Captured at the WDR Broadcast Studios", in 27th Tonmeistertagung – VDT International Convention, Cologne, 2012.
 #### URL
 [http://audiogroup.web.th-koeln.de/wdr_irc.html](http://audiogroup.web.th-koeln.de/wdr_irc.html)
 #### License
@@ -62,6 +57,7 @@ Creative Commons  (CC BY-SA 3.0)
 | Property | Description
 ------------- | -------------
 Type  | Control room
+Location  | WDR radiobroadcast studios
 Dimensions (l x w x h) (m) | 6.85 x 5.48 X 2.47
 RT60 (s)  | 0.232
 ### Measurement setup
@@ -72,10 +68,7 @@ Source Distance (m) | 2.80
 Azimuth Resolution | Nearest 5°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
-### Room photo
-![Control A](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Control_A.JPG)
 
-***
 
 ## Listening Room B
 ### Measurement source
@@ -89,6 +82,7 @@ Creative Commons (CC BY-NC-SA 4.0)
 | Property | Description
 ------------- | -------------
 Type  | ITU-R BS. 1116 compliant listening room
+Location  | University of Salford
 Dimensions (l x w x h) (m) | 5.80 x 6.60 X 2.70
 RT60 (s)  | 0.261
 ### Measurement setup
@@ -99,16 +93,11 @@ Source Distance (m) | 3.10
 Azimuth Resolution | Nearest 5°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
-### Measurement photo
-![Listening B](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Listening_B.jpg)
-
-***
 
 ## Control Room B
 ### Measurement source
 #### Reference
-“A Spatial Audio Impulse Response Compilation Captured at the WDR Broadcast Studios”. 	
-Audio Group Downloads, 11-Jan-2013.
+P. Stade, B. Bernschütz and M. Rühl, "A Spatial Audio Impulse Response Compilation Captured at the WDR Broadcast Studios", in 27th Tonmeistertagung – VDT International Convention, Cologne, 2012.
 #### URL
 [http://audiogroup.web.th-koeln.de/wdr_irc.html](http://audiogroup.web.th-koeln.de/wdr_irc.html)
 #### License
@@ -117,6 +106,7 @@ Creative Commons  (CC BY-SA 3.0)
 | Property | Description
 ------------- | -------------
 Type  | Control room
+Location  | WDR radiobroadcast studios
 Dimensions (l x w x h) (m) | 7.26 x 8.26 X 2.90
 RT60 (s)  | 0.266
 ### Measurement information
@@ -127,10 +117,6 @@ Source Distance (m) | 3.00
 Azimuth Resolution | Nearest 5°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
-### Room photo
-![Control B](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Control_B.JPG)
-
-***
 
 ## Office
 ### Measurement source
@@ -144,6 +130,7 @@ Copyright (c) 2016 Institute of Sound Recording under The MIT license
 | Property | Description
 ------------- | -------------
 Type  | Small office
+Location  | University of Surrey
 Dimensions (l x w x h) (m) | 5.72 x 6.64 x 2.30
 RT60 (s)  | 0.298
 ### Measurement information
@@ -155,7 +142,6 @@ Azimuth Resolution | Nearest 15°
 Source Azimuth Range | ±90°
 Source Elevation | 0°
 
-***
 
 ## Listening Room C
 ### Measurement source
@@ -169,6 +155,7 @@ Creative Commons  (CC BY 4.0)
 | Property | Description
 ------------- | -------------
 Type  | Listening room/audio lab
+Location  |  University of Rostock
 Dimensions (l x w x h) (m) | 5.00 x 5.75 x 3.00
 RT60 (s)  | 0.369 (with absorbers), 1.107 (without absorbers)
 ### Measurement setup
@@ -179,10 +166,8 @@ Source Distance (m) | 2.50
 Azimuth Resolution | Nearest 5°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
-### Measurement photo
-![Listening C](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Listening_C.jpg)
 
-***
+
 
 ## Seminar Room A
 ### Measurement source
@@ -207,7 +192,6 @@ Azimuth Resolution | Nearest 15°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
 
-***
 
 ## Classroom
 ### Measurement source
@@ -221,6 +205,7 @@ Copyright (c) 2016 Institute of Sound Recording under The MIT license
 | Property | Description
 ------------- | -------------
 Type  | Classroom
+Location  | University of Surrey
 Dimensions (l x w x h) (m) | 4.65 x 4.65 X 2.68
 RT60 (s)  | 0.528
 ### Measurement information
@@ -232,7 +217,6 @@ Azimuth Resolution | Nearest 15°
 Source Azimuth Range | ±90°
 Source Elevation | 0°
 
-***
 
 ## Conference Room A
 ### Measurement source
@@ -256,10 +240,8 @@ Source Distance (m) | 2.50
 Azimuth Resolution | Nearest 15°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
-### Measurement photo
-![Conference A](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Conference_A.jpg)
 
-***
+
 
 ## Conference Room B
 ### Measurement source
@@ -273,6 +255,7 @@ Creative Commons  (CC BY 4.0)
 | Property | Description
 ------------- | -------------
 Type  | Meeting/conference room
+Location  | Telefunken-building, TU Berlin
 Dimensions (l x w x h) (m) | 5.50 x 4.50
 RT60 (s)  | 0.791
 ### Measurement setup
@@ -283,10 +266,7 @@ Source Distance (m) | 2.00
 Azimuth Resolution | Nearest 30°
 Source Azimuth Range | ±120°
 Source Elevation | 0°
-### Measurement photo
-![Conference B](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Conference_B.jpg)
 
-***
 
 ## Apartment
 ### Measurement source
@@ -300,6 +280,7 @@ Creative Commons  (CC BY 4.0)
 | Property | Description
 ------------- | -------------
 Type  | Apartment-like environment/laboratory
+Location  | ADREAM Laboratory, LAAS-CNRS
 Dimensions (l x w x h) (m) | 4.00 x 8.00
 RT60 (s)  | 0.815
 ### Measurement setup
@@ -310,8 +291,6 @@ Source Distance (m) | 2.50 (position 1), 5.30 (position 2), 4.50 (position 3)
 Azimuth Resolution | Nearest 30°
 Source Azimuth Range | ±180°
 Source Elevation | -30° to -15°
-
-***
 
 
 ## Seminar Room B
@@ -326,6 +305,7 @@ Creative Commons  (CC BY 4.0)
 | Property | Description
 ------------- | -------------
 Type  | Seminar/lecture room
+Location  | Telefunken-building, TU Berlin
 Dimensions (l x w x h) (m) | 10.00 x 9.00
 RT60 (s)  | 0.823
 ### Measurement setup
@@ -336,10 +316,7 @@ Source Distance (m) | 4.00
 Azimuth Resolution | Nearest 15°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
-### Measurement photo
-![Seminar B](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Seminar_B.jpg)
 
-***
 
 ## Seminar Room C
 ### Measurement source
@@ -353,6 +330,7 @@ Copyright (c) 2016 Institute of Sound Recording under The MIT license
 | Property | Description
 ------------- | -------------
 Type  | Seminar/presentation room
+Location  | University of Surrey
 Dimensions (l x w x h) (m) | 8.02 x 8.72 X 4.25
 RT60 (s)  | 0.953
 ### Measurement information
@@ -364,15 +342,11 @@ Azimuth Resolution | Nearest 15°
 Source Azimuth Range | ±90°
 Source Elevation | 0°
 
-***
-
-
 
 ## Studio A
 ### Measurement source
 #### Reference
-“A Spatial Audio Impulse Response Compilation Captured at the WDR Broadcast Studios”. 	
-Audio Group Downloads, 11-Jan-2013.
+P. Stade, B. Bernschütz and M. Rühl, "A Spatial Audio Impulse Response Compilation Captured at the WDR Broadcast Studios", in 27th Tonmeistertagung – VDT International Convention, Cologne, 2012.
 #### URL
 [http://audiogroup.web.th-koeln.de/wdr_irc.html](http://audiogroup.web.th-koeln.de/wdr_irc.html)
 #### License
@@ -381,6 +355,7 @@ Creative Commons  (CC BY-SA 3.0)
 | Property | Description
 ------------- | -------------
 Type  | Small broadcast studio
+Location  | WDR radiobroadcast studios
 Dimensions (l x w x h) (m) | 17.33 x 11.07 x 6.20
 RT60 (s)  | 0.969
 ### Measurement setup
@@ -391,10 +366,7 @@ Source Distance (m) | 6.94
 Azimuth Resolution | Nearest 15°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
-### Room photo
-![Studio](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Studio.JPG)
 
-***
 
 ## Seminar Room D
 ### Measurement source
@@ -419,7 +391,6 @@ Azimuth Resolution | Nearest 30°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
 
-***
 
 ## Stairway
 ### Measurement source
@@ -444,13 +415,10 @@ Azimuth Resolution | Nearest 15°
 Source Azimuth Range | ±90°
 Source Elevation | 0°
 
-***
-
 ## Studio B
 ### Measurement source
 #### Reference
-“A Spatial Audio Impulse Response Compilation Captured at the WDR Broadcast Studios”. 	
-Audio Group Downloads, 11-Jan-2013.
+P. Stade, B. Bernschütz and M. Rühl, "A Spatial Audio Impulse Response Compilation Captured at the WDR Broadcast Studios", in 27th Tonmeistertagung – VDT International Convention, Cologne, 2012.
 #### URL
 [http://audiogroup.web.th-koeln.de/wdr_irc.html](http://audiogroup.web.th-koeln.de/wdr_irc.html)
 #### License
@@ -459,6 +427,7 @@ Creative Commons  (CC BY-SA 3.0)
 | Property | Description
 ------------- | -------------
 Type  | Large broadcast studio
+Location  | WDR radiobroadcast studios
 Dimensions (l x w x h) (m) | 30.28 x 16.52 x 11.16
 RT60 (s)  | 1.179
 ### Measurement setup
