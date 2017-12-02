@@ -5,7 +5,7 @@ BRIR convolution configuration files have been provided for each room in the dat
 ## Installation steps
 * Download [Equalizer APO](http://sourceforge.net/projects/equalizerapo). 
 * Follow the Equalizer APO [installation tutorial](https://sourceforge.net/p/equalizerapo/wiki/Documentation/#installation-tutorial).
-* Download the latest release of the [ASH impulse response dataset](https://github.com/ShanonPearce/ASH-BRIRs).
+* Download the latest release of the [ASH impulse response dataset](https://github.com/ShanonPearce/ASH-IR-Dataset).
 * Extract the ‘ASH-IRs’ folder to the following location: `C:\Program Files\EqualizerAPO`.
 
 ## Configuration steps
