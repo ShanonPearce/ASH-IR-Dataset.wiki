@@ -2,12 +2,12 @@
 The effectiveness of binaural synthesis will depend on how closely the frequency response of the headphones matches the diffuse-field target. Although diffuse-field calibrated headphones are common, differences in frequency responses of different headphones is considerably large. Individual headphone equalisation is recommended to equalise the listener’s headphones to the diffuse field target response.
 
 ## ASH HpCFs
-A set of headphone compensation filters (HpCFs) have been included for a range of headphones. The filters can be used to: 
+A set of headphone compensation filters (HpCFs) are provided for a wide range of commonly used headphones. The filters can be used to: 
 * Equalise the listener’s headphones to the diffuse field target response
 * Compensate for differences in frequency responses
 
 ## Headphones
-Filters are provided for a wide range of commonly used headphones. Headphone manufacturers include AKG, Audio-Technica, Beyerdynamic, and Sennheiser, among others.
+Headphone manufacturers supported include AKG, Audeze, Audio-Technica, Beyerdynamic, HiFiMAN and Sennheiser, among others.
 
 ## Audio format
 The HpCFs are provided as single channel WAV files that are sampled at a rate of 44100Hz and a bit depth of 16 bits per sample. The filters are minimum phase FIRs.
