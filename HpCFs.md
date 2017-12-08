@@ -6,13 +6,13 @@ A set of headphone compensation filters (HpCFs) are provided for a wide range of
 * Equalise the listener’s headphones to the diffuse field target response
 * Compensate for differences in frequency responses
 
-## Headphones
+### Headphones
 Headphone manufacturers supported include AKG, Audeze, Audio-Technica, Beyerdynamic, HiFiMAN and Sennheiser, among others.
 
-## Audio format
+### Audio format
 The HpCFs are provided as single channel WAV files that are sampled at a rate of 44100Hz and a bit depth of 16 bits per sample. The filters are minimum phase FIRs.
 
-## Usage
+### Usage
 The HpCFs can be used to correct the frequency response of headphones through HpCF convolution. This requires IR Convolution software such as Equalizer APO. 
 
 An example Equalizer APO configuration is provided below.
@@ -30,14 +30,14 @@ The HpCF file names follow the name coding below.
 
 `ASH_HpCF_manufacturer_headphone_measurementSet.WAV`	
 
-Alternate HpCFs are included for headphones that were measured in multiple sets of measurements and are indicated by a letter. Averaged HpCFs are indicated by `Avg`.
+Alternate HpCFs are included for headphones that were measured in multiple sets of measurements. Alternate HpCFs are indicated by a letter and averaged HpCFs are indicated by `Avg`.
 
 
 
-## Other filters
+### Other filters
 A filter for in ear headphones has also been provided. The HpCF labelled `ASH_HpCF_In_Ear_Headpones` should be used with in ear headphones to provide compatibility.
 
-## Sources of measurements
+### Sources of measurements
 The HpCFs in this dataset above were created using headphone impulse responses sourced from:
 * The [FABIAN head-related transfer function database](http://dx.doi.org/10.14279/depositonce-5718)
 * The [Spherical Far-Field HRIR Compilation of the Neumann KU100](http://audiogroup.web.th-koeln.de/ku100hrir.html)
