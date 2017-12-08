@@ -1,62 +1,46 @@
-## Overview
-A set of headphone compensation filters (HpCFs) have been included for some commonly used headphones. The individual HpCFs can be used to equalise the listener’s headphones to the diffuse field target response. 
+## Headphone equalisation
+The effectiveness of binaural synthesis will depend on how closely the frequency response of the headphones matches the diffuse-field target. Although diffuse-field calibrated headphones are common, differences in frequency responses of different headphones is considerably large. Individual headphone equalisation is recommended to equalise the listener’s headphones to the diffuse field target response.
 
-Individual headphone equalisation is recommended as the effectiveness of binaural synthesis will depend on how closely the frequency response of the headphones matches the diffuse-field target. Although diffuse-field calibrated headphones are common, differences in frequency responses of different headphones is considerably large. The filters can be used to compensate for differences in frequency responses.
-
-A filter for in ear headphones has also been provided. The HpCF labelled ‘ASH_HPCF_In_Ear_Headpones’ should be used with in ear headphones to provide compatibility.
-
-The filters are minimum phase FIRs and are provided as single channel WAV files sampled at 44100Hz. Equalizer APO configuration files for each filter have also been provided.
+## ASH HpCFs
+A set of headphone compensation filters (HpCFs) have been included for a range of headphones. The filters can be used to: 
+* Equalise the listener’s headphones to the diffuse field target response
+* Compensate for differences in frequency responses
 
 ## Headphones
-Filters for the following headphones have been included in the dataset:
+Filters are provided for a wide range of commonly used headphones. Headphone manufacturers include AKG, Audio-Technica, Beyerdynamic, and Sennheiser, among others.
 
-* AKG K141 MKII
-* AKG K171 MKII 55 Ohm
-* AKG K240 MKII
-* AKG K240 Studio
-* AKG K271 MKII
-* AKG K401
-* AKG K420
-* AKG K601
-* AKG K701
-* AKG K702
-* AKG K1000
-* AKG N60nc
-* AKG Q701
-* Audio-technica ATH AD900
-* Audio-technica ATH M50
-* Audio-technica ATH M50x
-* Beats Solo
-* Beyerdynamic DT250
-* Beyerdynamic DT770 Pro
-* Beyerdynamic DT880 Pro
-* Beyerdynamic DT990 Pro
-* Beyerdynamic T1
-* Beyerdynamic MMX 300
-* Bose QC25
-* Etymotic MC5
-* Philips SHP2500
-* Presonus HD7
-* Razer Piranha
-* Sennheiser HD25-I 70 Ohm
-* Sennheiser HD25-II 70 Ohm
-* Sennheiser HD202
-* Sennheiser HD569
-* Sennheiser HD599
-* Sennheiser HD600
-* Sennheiser HD650
-* Sennheiser HD800
-* Shure SRH940
-* Sony MDR7505
-* Sony MDR7506
-* SpeedLink Medusa NX
-* STAX SRS2050 II
-* Superlux HD681 EVO
+## Audio format
+The HpCFs are provided as single channel WAV files that are sampled at a rate of 44100Hz and a bit depth of 16 bits per sample. The filters are minimum phase FIRs.
+
+## Usage
+The HpCFs can be used to correct the frequency response of headphones through HpCF convolution. This requires IR Convolution software such as Equalizer APO. 
+
+An example Equalizer APO configuration is provided below.
+
+```
+Channel: all
+
+Convolution: ..\HpCFs\ASH_HpCF_(SELECTED_HEADPHONE).wav
+```
+
+
+An Equalizer APO configuration template labelled `ASH_HpCF_Convolution_Template.txt` is also provided.
+
+The HpCF file names follow the name coding below. 
+
+`ASH_HpCF_manufacturer_headphone_measurementSet.WAV`	
+
+Alternate HpCFs are included for headphones that were measured in multiple sets of measurements and are indicated by a letter. Averaged HpCFs are indicated by `Avg`.
+
+
+
+## Other filters
+A filter for in ear headphones has also been provided. The HpCF labelled `ASH_HpCF_In_Ear_Headpones` should be used with in ear headphones to provide compatibility.
 
 ## Sources of measurements
-The HpCFs listed above were created using headphone impulse responses sourced from:
+The HpCFs in this dataset above were created using headphone impulse responses sourced from:
 * The [FABIAN head-related transfer function database](http://dx.doi.org/10.14279/depositonce-5718)
 * The [Spherical Far-Field HRIR Compilation of the Neumann KU100](http://audiogroup.web.th-koeln.de/ku100hrir.html)
 * Personal measurements
-
+* Various online headphone measurement databases
 
