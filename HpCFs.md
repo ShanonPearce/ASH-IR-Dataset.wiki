@@ -10,7 +10,7 @@ A set of headphone compensation filters (HpCFs) are provided for a wide range of
 ### Headphones
 Headphone manufacturers supported include AKG, Audeze, Audio-Technica, Beyerdynamic, HiFiMAN and Sennheiser, among others.
 
-### Audio format
+### Format
 The HpCFs are provided as single channel WAV files that are sampled at a rate of 44100Hz and a bit depth of 16 bits per sample. The filters are minimum phase FIRs.
 
 ### Usage
