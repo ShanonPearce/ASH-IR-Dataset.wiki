@@ -11,20 +11,18 @@ The transfer function from the listener's headphone to the listener's ear canal 
 
 The frequency response compensation described above was used to minimise spectral distortions, improve externalisation and improve localisation of sounds within the acoustic environments reconstructed by the BRIRs.
 
-### Audio format
+### Format
 The BRIRs are provided as 2 channel WAV files that are sampled at a rate of 44100Hz and a bit depth of 24 bits per sample.
 
 ### Usage
 The BRIRs can be used to create virtual surround sound on headphones through BRIR convolution. This requires IR Convolution software that supports true stereo processing such as Equalizer APO. [Configurations for Equalizer APO](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Equalizer-APO-Configuration) are provided for a range of speaker configurations and for each room in the dataset. 
 
 ### Accessing the BRIRs
-BRIRs have been included in the dataset for a variety of rooms and a range of source directions around the head on the horizontal plane. The following information can be used to locate the desired WAV files within the dataset. 
+The following information can be used to locate the desired WAV files within the dataset. 
 
 The file names follow the name coding below. 
 
 `ASH_BRIR_room_elevation_azimuth.WAV`	
-
-Possible options for each field are listed in the table below.
 
 Field  | Options
 ------------- | -------------
