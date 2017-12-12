@@ -2,14 +2,19 @@
 BRIRs are measurements that capture the spectral filtering properties of the head and ears of the listener as well as any room reverberation present in the measurement. Measurements are typically made in reverberant rooms using dummy heads that are rotated above their torso to capture multiple head orientations for a number of source locations. BRIRs can be used to synthesise spatial audio over headphones. Convolution of an audio signal with a BRIR converts the audio to that which would be heard by the listener if it had been played at the source location. 
 
 ## ASH BRIRs
-This dataset contains BRIRs derived from a range of freely available datasets. The BRIRs were measured using dummy heads and Head and Torso Simulators (HATS) in a wide variety of rooms each containing unique acoustical properties. A wide range of rooms have been included in the dataset. The frequency response of each BRIR has been compensated to remove undesired spectral distortions and allow for accurate binaural synthesis of acoustic environments.
+This dataset contains BRIRs derived from a range of freely available datasets. The BRIRs were measured using dummy heads and Head and Torso Simulators (HATS) in a variety of reverberant rooms, each containing unique acoustical properties. A comprehensive set of rooms has been compiled including control rooms, listening rooms, and studios, among other types of rooms. The frequency response of each BRIR has been compensated to allow for accurate binaural synthesis of acoustic environments.
+
+### Measurements
+Details of the measurements and the datasets sourced can be found on the [measurements page.](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Measurements)
 
 ### Frequency response compensation
+The frequency responses of the BRIRs were compensated to minimise spectral distortions, improve externalisation, and improve localisation of sounds within the acoustic environments reconstructed by the BRIRs. A summary of the compensation is provided below.
+
 Spectral distortions caused by imperfect transfer functions of the loudspeakers, microphones and rooms were removed from the measurements. This was achieved by equalising the BRIRs with compensation filters that were derived from the sets of measurements. The dummy heads were equalised to a flat diffuse-field frequency response making the BRIRs compatible with diffuse-field equalised headphones. The rooms have also been corrected to compensate for low frequency room acoustics.
 
-The transfer function from the listener's headphone to the listener's ear canal has been compensated while taking into consideration the type of headphone used for reproduction of acoustic environments. Circumaural and in ear headphones were both considered. As it was assumed that circumaural headphones will be used more frequently for reproduction, the BRIRs were equalised for circumaural headphones. However, a separate compensation filter has been included for in ear headphones to provide compatibility with both headphone types.
+The transfer function from the listener's headphone to the listener's ear canal has been compensated while taking into consideration the type of headphone used for reproduction of acoustic environments. Circumaural and in-ear headphones were both considered. As it was assumed that circumaural headphones will be used more frequently for reproduction, the BRIRs were equalised for circumaural headphones. A separate compensation filter is provided for in-ear headphones to ensure compatibility with both headphone types.
 
-The frequency response compensation described above was used to minimise spectral distortions, improve externalisation and improve localisation of sounds within the acoustic environments reconstructed by the BRIRs.
+
 
 ### Format
 The BRIRs are provided as 2 channel WAV files that are sampled at a rate of 44100Hz and a bit depth of 24 bits per sample.
