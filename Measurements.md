@@ -287,7 +287,7 @@ RT60 (s)  | 0.815
 | Parameter | Description
 ------------- | -------------
 Listener | KEMAR 45BB-4
-Source Distance (m) | 2.50 (position 1), 5.30 (position 2), 4.50 (position 3)
+Source Distance (m) | 2.50 (position 1), 5.30 (position 2), 4.50 (position 3), 4.80 (position 4)
 Azimuth Resolution | Nearest 30°
 Source Azimuth Range | ±180°
 Source Elevation | -30° to -15°
