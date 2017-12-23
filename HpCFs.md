@@ -31,7 +31,7 @@ The HpCF file names follow the name coding below.
 
 `ASH_HpCF_manufacturer_headphone_measurementSet.WAV`	
 
-Alternate HpCFs are included for headphones that were measured in multiple sets of measurements. Alternate HpCFs are indicated by a letter and averaged HpCFs are indicated by `Avg`.
+Alternate HpCFs are included for some headphones that were measured in multiple sets of measurements. Alternate HpCFs are indicated by a letter in the `measurementSet` field and averaged HpCFs are indicated by `Avg`.
 
 
 
