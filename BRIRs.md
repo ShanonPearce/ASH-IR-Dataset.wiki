@@ -29,25 +29,25 @@ The file names follow the name coding below.
 
 `ASH_BRIR_room_elevation_azimuth.WAV`	
 
-Field  | Options
-------------- | -------------
-Room  | R1 to R17: Room ID sorted by reverb time in ascending order
-Elevation  | E0: Elevation angle between source and listener in degrees
-Azimuth | A-180 to A180: Azimuth angle between the source and listener in degrees
+Field  | Options | Notes
+------------- | ------------- | -------------
+Room  | R01 - R17 | Room ID sorted by date added.
+Elevation  | E0 | Elevation angle between source and listener in degrees. 0 corresponds to a point at the same level as the listener.
+Azimuth | A-180 - A180 | Azimuth angle between the source and listener in degrees. Refer to diagram below.
 
 The room names are listed in the table below.
 
 Room ID  | Name | Notes
 ------------- | ------------- | -------------
-R1  | Listening Room A
-R2  | Control Room A
-R3  | Listening Room B
-R4  | Control Room B
-R5A-B  | Listening Room C |with and without absorbers
-R6A-C  | Seminar Room A | multiple source positions
-R7A-C  | Conference Room A | multiple source positions
-R8  | Conference Room B
-R9A-C  | Apartment | multiple source positions
+R01  | Listening Room A
+R02  | Control Room A
+R03  | Listening Room B
+R04  | Control Room B
+R05A-B  | Listening Room C | With and without absorbers.
+R06A-C  | Seminar Room A | Multiple source positions.
+R07A-C  | Conference Room A | multiple source positions.
+R08  | Conference Room B
+R09A-D  | Apartment | Multiple source positions.
 R10  | Seminar Room B
 R11  | Studio A
 R12  | Stairway
