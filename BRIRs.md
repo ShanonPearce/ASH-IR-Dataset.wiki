@@ -5,7 +5,7 @@ BRIRs are measurements that capture the spectral filtering properties of the hea
 This dataset contains BRIRs derived from a range of freely available datasets. The BRIRs were measured using dummy heads and Head and Torso Simulators (HATS) in a variety of reverberant rooms, each containing unique acoustical properties. A comprehensive set of rooms has been compiled including control rooms, listening rooms, and studios, among other types of rooms. The frequency response of each measurement has been compensated to allow for accurate binaural synthesis of the acoustic environments.
 
 ### Measurements
-Details of the measurements sourced for this dataset can be found on the [measurements page.](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Measurements)
+Details of the measurements that were sourced for this dataset can be found on the [measurements page.](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Measurements)
 
 ### Frequency response compensation
 The frequency responses of the BRIRs were compensated to minimise spectral distortions, improve externalisation, and improve localisation of sounds within the acoustic environments reconstructed by the BRIRs. This was achieved by equalising the BRIRs with compensation filters that were derived from a range of measurements including BRIRs, Room Impulse Responses (RIRs) and Headphone Impulse Responses (HpIRs). 
