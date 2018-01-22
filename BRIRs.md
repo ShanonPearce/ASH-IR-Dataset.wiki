@@ -28,13 +28,13 @@ The following information can be used to locate the desired WAV files within the
 
 The file names follow the name coding below. 
 
-`ASH_BRIR_room_elevation_azimuth.WAV`	
+`ASH_BRIR_<room_ID>_<elevation>_<azimuth>.WAV`	
 
-Field  | Options | Notes
+Field  | Options | Information
 ------------- | ------------- | -------------
-Room  | R01 - R17 | Room ID sorted by date added.
-Elevation  | E0 | Elevation angle between source and listener in degrees. 0 corresponds to a point at the same level as the listener.
-Azimuth | A-180 - A180 | Azimuth angle between the source and listener in degrees. Refer to diagram below.
+Room_ID  | From R01 to R17 | Room ID sorted by date added
+Elevation | E0 | Elevation angle between source and listener in degrees, 0 corresponds to a point at the same level as the listener
+Azimuth | From A-180 to A180 | Azimuth angle between the source and listener in degrees, refer to the diagram below
 
 The room names are listed in the table below.
 
@@ -58,6 +58,6 @@ R15  | Seminar Room C
 R16  | Studio B
 R17  | Seminar Room D
 
-Azimuth angles between the source and the listener’s head can be found using the diagram below.
+Azimuth angles between the source and the listener’s head can be found using the diagram below. 
 
 ![Azimuths](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Azimuths.PNG)
