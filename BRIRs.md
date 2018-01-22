@@ -44,11 +44,11 @@ R01  | Listening Room A
 R02  | Control Room A
 R03  | Listening Room B
 R04  | Control Room B
-R05A-B  | Listening Room C | With and without absorbers.
-R06A-C  | Seminar Room A | Multiple source positions.
-R07A-C  | Conference Room A | multiple source positions.
+R05A-B  | Listening Room C | With and without absorbers
+R06A-C  | Seminar Room A | Multiple source positions
+R07A-C  | Conference Room A | Multiple source positions
 R08  | Conference Room B
-R09A-D  | Apartment | Multiple source positions.
+R09A-D  | Apartment | Multiple source positions
 R10  | Seminar Room B
 R11  | Studio A
 R12  | Stairway
