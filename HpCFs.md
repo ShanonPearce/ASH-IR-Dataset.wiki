@@ -21,7 +21,7 @@ An example Equalizer APO configuration is provided below.
 ```
 Channel: all
 
-Convolution: ..\HpCFs\ASH_HpCF_(SELECTED_HEADPHONE).wav
+Convolution: ..\HpCFs\ASH_HpCF_<selected_headphone>.wav
 ```
 
 
@@ -29,9 +29,9 @@ An Equalizer APO configuration template labelled `ASH_HpCF_Convolution_Template.
 
 The HpCF file names follow the name coding below. 
 
-`ASH_HpCF_manufacturer_headphone_measurementSet.WAV`	
+`ASH_HpCF_<manufacturer>_<headphone>_<measurement_set>.WAV`	
 
-Alternate HpCFs are included for some headphones that were measured in multiple sets of measurements. Alternate HpCFs are indicated by a letter in the `measurementSet` field and averaged HpCFs are indicated by `Avg`.
+Alternate HpCFs are included for some headphones that were measured in multiple sets of measurements. Alternate HpCFs are indicated by a letter from A to Z in the `measurement_set` field and averaged HpCFs are indicated by `Avg` in the `measurement_set` field.
 
 
 
