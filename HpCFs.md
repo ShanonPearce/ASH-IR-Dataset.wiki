@@ -3,9 +3,9 @@ The effectiveness of binaural synthesis will depend on how closely the frequency
 
 ## ASH HpCFs
 A set of headphone compensation filters (HpCFs) are provided for a wide range of commonly used headphones. The filters can be used to: 
+* Compensate individual headphones
 * Equalise the listener’s headphones to the diffuse field target response
-* Compensate for differences in frequency responses
-* Minimise spectral distortions from headphones
+* Minimise spectral distortions from the listener’s headphones
 
 ### Headphones
 Headphone manufacturers supported include AKG, Audeze, Audio-Technica, Beyerdynamic, HiFiMAN and Sennheiser, among others.
