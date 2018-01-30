@@ -2,7 +2,7 @@
 BRIRs are measurements that capture the spectral filtering properties of the head and ears of the listener as well as any room reverberation present in the measurement. Measurements are typically made in reverberant rooms using dummy heads that are rotated above their torso to capture multiple head orientations for a number of source locations. BRIRs can be used to synthesise spatial audio over headphones. Convolution of an audio signal with a BRIR converts the audio to that which would be heard by the listener if it had been played at the source location. 
 
 ## ASH BRIRs
-This dataset contains BRIRs derived from a range of freely available datasets. The BRIRs were measured using dummy heads and Head and Torso Simulators (HATS) in a variety of reverberant rooms, each containing unique acoustical properties. A comprehensive set of rooms has been compiled including control rooms, listening rooms, and studios, among other types of rooms. The frequency response of each measurement has been compensated to allow for accurate binaural synthesis of the acoustic environments.
+This dataset contains BRIRs derived from a range of freely available datasets. The BRIRs were measured using dummy heads and Head and Torso Simulators (HATS) in a variety of reverberant rooms, each containing unique acoustical properties. A comprehensive set of rooms has been compiled containing control rooms, listening rooms, and studios, among other types of rooms. The frequency response of each measurement has been compensated to allow for accurate binaural synthesis of the acoustic environments.
 
 ### Measurements
 Details of the measurements that were sourced for this dataset can be found on the [measurements page.](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Measurements)
@@ -28,11 +28,12 @@ The following information can be used to locate the desired WAV files within the
 
 The file names follow the name coding below. 
 
-`ASH_BRIR_<room_ID>_<elevation>_<azimuth>.WAV`	
+`ASH_BRIR_<room_ID>_<source_position_ID>_<elevation>_<azimuth>.WAV`	
 
-Field  | Options | Information
+Field  | Range | Information
 ------------- | ------------- | -------------
 Room_ID  | From R01 to R17 | Room ID sorted by date added
+Source_position_ID  | From P1 to P9 | Source position ID for rooms where multiple source positions are included
 Elevation | E0 | Elevation angle between source and listener in degrees, 0 corresponds to a point at the same level as the listener
 Azimuth | From A-180 to A180 | Azimuth angle between the source and listener in degrees, refer to the diagram below
 
@@ -44,13 +45,13 @@ R01  | Listening Room A
 R02  | Control Room A
 R03  | Listening Room B
 R04  | Control Room B
-R05A-B  | Listening Room C | With and without absorbers
-R06A-C  | Seminar Room A | Multiple source positions
-R07A-C  | Conference Room A | Multiple source positions
+R05A-B  | Listening Room C | With and without absorbers, multiple source positions
+R06  | Seminar Room A | Multiple source positions
+R07  | Conference Room A | Multiple source positions
 R08  | Conference Room B
-R09A-D  | Apartment | Multiple source positions
+R09  | Apartment | Multiple source positions
 R10  | Seminar Room B
-R11  | Studio A
+R11  | Studio A | Multiple source positions
 R12  | Stairway
 R13  | Office
 R14  | Classroom
