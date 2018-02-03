@@ -1,5 +1,6 @@
 ## Headphone equalisation
-The effectiveness of binaural synthesis will depend on how closely the frequency response of the headphones matches the diffuse-field target. Although diffuse-field calibrated headphones are common, differences in frequency responses of different headphones is considerably large due to imperfect equalisation of headphones. Spectral distortions from imperfect equalisation will impact the plausibility of binaural simulations. Individual headphone equalisation is recommended to equalise the listener’s headphones to the diffuse field target response and minimise spectral distortions.
+The effectiveness of binaural synthesis will depend on how closely the frequency response of the headphones matches the diffuse-field target. Although diffuse-field calibrated headphones are common, differences in frequency responses of different headphones are considerably large due to imperfect equalisation of headphones. Listening tests have shown that spectral distortions from imperfect equalisation have the largest impact on the plausibility of binaural simulations [1][2]. Individual headphone equalisation is therefore recommended to equalise the listener’s headphones to the diffuse field target response and minimise spectral distortions.
+
 
 ## ASH HpCFs
 A set of headphone compensation filters (HpCFs) are provided for a wide range of commonly used headphones. The filters can be used to: 
@@ -31,7 +32,7 @@ The HpCF file names follow the name coding below.
 
 `ASH_HpCF_<manufacturer>_<headphone>_<measurement_set>.WAV`	
 
-Alternate HpCFs are included for some headphones that were measured in multiple sets of measurements. Alternate HpCFs are indicated by a letter from A to Z in the `measurement_set` field and averaged HpCFs are indicated by `Avg` in the `measurement_set` field.
+Alternate HpCFs are included for some headphones that were measured in multiple sets of measurements. Alternate HpCFs are indicated by a letter from A to Z in the `measurement_set` field. Averaged HpCFs are indicated by `Avg` in the `measurement_set` field.
 
 
 
@@ -45,3 +46,7 @@ The HpCFs in this dataset above were created using headphone impulse responses s
 * Personal measurements
 * Various online headphone measurement databases
 
+### References
+[1] C. Moldrzyk, T. Lentz, S. Weinzierl "Perzeptive Evaluation binauraler Auralisationen“ DAGA München, In: Fortschritte der Akustik, pp. 545-546 (2005)
+
+[2] A. Lindau and S. Weinzierl "FABIAN. Schnelle Erfassung binauraler Raumimpulsantworten in mehreren Freiheitsgraden“ DAGA Stuttgart, In: Fortschritte der Akustik, pp. 633-534 (2007) 
