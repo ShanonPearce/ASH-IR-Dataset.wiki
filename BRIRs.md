@@ -1,5 +1,5 @@
 ## BRIRs
-BRIRs are measurements that capture the spectral filtering properties of the head and ears of the listener as well as any room reverberation present in the measurement. Measurements are typically made in reverberant rooms using dummy heads that are rotated above their torso to capture multiple head orientations for a number of source locations. BRIRs can be used to synthesise spatial audio over headphones. Convolution of an audio signal with a BRIR converts the audio to that which would be heard by the listener if it had been played at the source location. 
+BRIRs are measurements that capture the spectral filtering properties of the head and ears, as well as the spectral characteristics of the loudspeakers and any room reverberation present. Measurements are typically made in reverberant rooms using dummy heads that are rotated above their torso to capture multiple head orientations for a number of source locations. BRIRs can be used to synthesise spatial audio over headphones. Convolution of an audio signal with a BRIR converts the audio to that which would be heard by the listener if it had been played at the source location. 
 
 ## ASH BRIRs
 This dataset contains BRIRs derived from a range of freely available datasets. The BRIRs were measured using dummy heads and Head and Torso Simulators (HATS) in a variety of reverberant rooms, each containing unique acoustical properties. A comprehensive set of rooms has been compiled containing control rooms, listening rooms, and studios, among other types of rooms. The frequency response of each measurement has been compensated to allow for accurate binaural synthesis of the acoustic environments.
@@ -32,7 +32,7 @@ The file names follow the name coding below.
 
 Field  | Range | Information
 ------------- | ------------- | -------------
-Room_ID  | From R01 to R17 | Room ID sorted by date added
+Room_ID  | From R01 to R18 | Room ID sorted by date added
 Source_position_ID  | From P1 to P9 | Source position ID for rooms where multiple source positions are included
 Elevation | E0 | Elevation angle between source and listener in degrees, 0 corresponds to a point at the same level as the listener
 Azimuth | From A-180 to A180 | Azimuth angle between the source and listener in degrees, refer to the diagram below
@@ -58,6 +58,7 @@ R14  | Classroom
 R15  | Seminar Room C
 R16  | Studio B
 R17  | Seminar Room D
+R18  | Rehabilitation Room
 
 Azimuth angles between the source and the listener’s head can be found using the diagram below. 
 
