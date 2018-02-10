@@ -50,14 +50,14 @@ R06  | Seminar Room A | Multiple source positions
 R07  | Conference Room A | Multiple source positions
 R08  | Conference Room B
 R09  | Apartment | Multiple source positions
-R10  | Seminar Room B
+R10  | Lecture Room
 R11  | Studio A | Multiple source positions
 R12  | Stairway
 R13  | Office
 R14  | Classroom
-R15  | Seminar Room C
+R15  | Seminar Room B
 R16  | Studio B
-R17  | Seminar Room D
+R17  | Seminar Room C
 R18  | Rehabilitation Room
 
 Azimuth angles between the source and the listener’s head can be found using the diagram below. 
