@@ -14,10 +14,10 @@ This dataset contains BRIRs derived from a range of freely available datasets. T
 * [Conference Room A](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Measurements#conference-room-a)
 * [Conference Room B](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Measurements#conference-room-b)
 * [Apartment](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Measurements#apartment)
+* [Lecture Room](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Measurements#lecture-room)
 * [Seminar Room B](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Measurements#seminar-room-b)
-* [Seminar Room C](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Measurements#seminar-room-c)
 * [Studio A](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Measurements#studio-a)
-* [Seminar Room D](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Measurements#seminar-room-d)
+* [Seminar Room C](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Measurements#seminar-room-c)
 * [Stairway](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Measurements#stairway)
 * [Studio B](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Measurements#studio-b)
 
@@ -315,7 +315,7 @@ Source Azimuth Range | ±180°
 Source Elevation | -30° to -15°
 
 
-## Seminar Room B
+## Lecture Room
 ### Measurement source
 #### Reference
 Wierstorf, Hagen and Geier, Matthias, “Binaural room impulse responses recorded with KEMAR in a mid-size lecture hall”. Zenodo, 14-Oct-2016.
@@ -326,7 +326,7 @@ Creative Commons  (CC BY 4.0)
 ### Room information
 | Property | Description
 ------------- | -------------
-Type  | Seminar/lecture room
+Type  | Lecture room
 Location  | Telefunken-building, TU Berlin
 Dimensions (l x w x h) (m) | 10.00 x 9.00
 RT60 (s)  | 0.823
@@ -340,7 +340,7 @@ Source Azimuth Range | ±180°
 Source Elevation | 0°
 
 
-## Seminar Room C
+## Seminar Room B
 ### Measurement source
 #### Reference
 “Binaural Room Impulse Responses Captured in Real Rooms”. Institute of Sound Recording.
@@ -390,7 +390,7 @@ Source Azimuth Range | ±180°
 Source Elevation | 0°
 
 
-## Seminar Room D
+## Seminar Room C
 ### Measurement source
 #### Reference
 S. Werner and M. Böhme, “Dataset of Measured Binaural Room Transfer Functions of Individuals”. Zenodo, 29-Aug-2016.
