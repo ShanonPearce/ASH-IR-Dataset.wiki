@@ -8,6 +8,7 @@ This dataset contains BRIRs derived from a range of freely available datasets. T
 * [Control Room B](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Measurements#control-room-b)
 * [Office](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Measurements#office)
 * [Listening Room C](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Measurements#listening-room-c)
+* [Rehabilitation Room](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Measurements#rehabilitation-room)
 * [Seminar Room A](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Measurements#seminar-room-a)
 * [Classroom](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Measurements#classroom)
 * [Conference Room A](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Measurements#conference-room-a)
@@ -167,7 +168,28 @@ Azimuth Resolution | Nearest 5°
 Source Azimuth Range | ±180°
 Source Elevation | 0°
 
-
+## Rehabilitation Room
+### Measurement source
+#### Reference
+Klein, F.; Werner, S.; Chilian, A. and Gadyuchko, M. "Dataset of In-The-Ear and Behind-The-Ear Binaural Room
+Impulse used for Spatial Listening with Hearing Implants", 142nd AES Convention E-Brief 326, Berlin, 2017.
+#### URL
+[https://www.tu-ilmenau.de/mt-emt/forschung/andere-projekte/](https://www.tu-ilmenau.de/mt-emt/forschung/andere-projekte/)
+#### License
+Creative Commons Attribution-NonCommercial 4.0 International License
+### Room information
+| Property | Description
+------------- | -------------
+Type  | Room for rehabilitation of hearing diseases
+RT60 (s)  | 0.460 
+### Measurement setup
+| Parameter | Description
+------------- | -------------
+Listener | KEMAR 45BA with large ears
+Source Distance (m) | 2.00
+Azimuth Resolution | Nearest 15°
+Source Azimuth Range | ±180°
+Source Elevation | 0°
 
 ## Seminar Room A
 ### Measurement source
