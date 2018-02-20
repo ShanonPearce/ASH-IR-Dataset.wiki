@@ -37,14 +37,14 @@ Alternate HpCFs are included for some headphones that were measured in multiple 
 
 
 ### Other filters
-A filter for in-ear headphones is also provided. The HpCF labelled `ASH_HpCF_In_Ear_Headpones` should be used with in-ear headphones to provide compatibility with the BRIRs.
+A filter for in-ear headphones is also provided. The filter labelled `ASH_HpCF_In_Ear_Compatibility` should be used with in-ear headphones to provide compatibility with the BRIRs.
 
 ### Sources of measurements
 The HpCFs in this dataset above were created using headphone impulse responses sourced from:
 * The [FABIAN head-related transfer function database](http://dx.doi.org/10.14279/depositonce-5718)
 * The [Spherical Far-Field HRIR Compilation of the Neumann KU100](http://audiogroup.web.th-koeln.de/ku100hrir.html)
 * Personal measurements
-* Various online headphone measurement databases
+* Online headphone measurement databases
 
 ### References
 [1] C. Moldrzyk, T. Lentz, S. Weinzierl "Perzeptive Evaluation binauraler Auralisationen“ DAGA München, In: Fortschritte der Akustik, pp. 545-546 (2005)
