@@ -12,7 +12,7 @@ A set of headphone compensation filters (HpCFs) are provided for a wide range of
 Headphone manufacturers supported include AKG, Audeze, Audio-Technica, Beyerdynamic, HiFiMAN and Sennheiser, among others.
 
 ### Format
-The HpCFs are provided as single channel WAV files that are sampled at a rate of 44100Hz and a bit depth of 16 bits per sample. The filters are minimum phase FIRs.
+The HpCFs are provided as single channel WAV files that are sampled at a rate of 44100Hz and a bit depth of 24 bits per sample. The filters are minimum phase FIRs.
 
 ### Usage
 The HpCFs can be used to correct the frequency response of headphones through HpCF convolution. This requires IR Convolution software such as Equalizer APO. 
@@ -30,9 +30,9 @@ An Equalizer APO configuration template labelled `ASH_HpCF_Convolution_Template.
 
 The HpCF file names follow the name coding below. 
 
-`ASH_HpCF_<manufacturer>_<headphone>_<measurement_set>.WAV`	
+`ASH_HpCF_<manufacturer>_<headphone>_<dataset_ID>.WAV`	
 
-Alternate HpCFs are included for some headphones that were measured in multiple sets of measurements. Alternate HpCFs are indicated by a letter from A to Z in the `measurement_set` field. Averaged HpCFs are indicated by `Avg` in the `measurement_set` field.
+Multiple alternative HpCFs are included for some headphones that were measured in multiple datasets. Alternative HpCFs are indicated by a letter from A to Z in the `dataset_ID` field and averaged HpCFs are indicated by `Avg` in the `dataset_ID` field. The averaged HpCFs were calculated by averaging the log-amplitude spectra of all HpCFs for each applicable headphone. 
 
 
 
@@ -40,7 +40,7 @@ Alternate HpCFs are included for some headphones that were measured in multiple 
 A filter for in-ear headphones is also provided. The filter labelled `ASH_HpCF_In_Ear_Compatibility` should be used with in-ear headphones to provide compatibility with the BRIRs.
 
 ### Sources of measurements
-The HpCFs in this dataset above were created using headphone impulse responses sourced from:
+The HpCFs in this dataset above were created using headphone impulse responses and plots sourced from:
 * The [FABIAN head-related transfer function database](http://dx.doi.org/10.14279/depositonce-5718)
 * The [Spherical Far-Field HRIR Compilation of the Neumann KU100](http://audiogroup.web.th-koeln.de/ku100hrir.html)
 * Personal measurements
