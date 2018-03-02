@@ -32,7 +32,7 @@ The HpCF file names follow the name coding below.
 
 `ASH_HpCF_<manufacturer>_<headphone>_<dataset_ID>.WAV`	
 
-Multiple alternative HpCFs are included for some headphones that were measured in multiple datasets. Alternative HpCFs are indicated by a letter from A to Z in the `dataset_ID` field and averaged HpCFs are indicated by `Avg` in the `dataset_ID` field. The averaged HpCFs were calculated by averaging the log-amplitude spectra of all HpCFs for each applicable headphone. 
+As multiple datasets were used to create the HpCFs, alternative HpCFs are included for some headphones that were measured in multiple datasets. Alternative HpCFs are indicated by a letter from A to Z in the `dataset_ID` field and averaged HpCFs are indicated by `Avg` in the `dataset_ID` field. The averaged HpCFs were calculated by averaging the log-amplitude spectra of all HpCFs for each applicable headphone. 
 
 
 
@@ -40,11 +40,11 @@ Multiple alternative HpCFs are included for some headphones that were measured i
 A filter for in-ear headphones is also provided. The filter labelled `ASH_HpCF_In_Ear_Compatibility` should be used with in-ear headphones to provide compatibility with the BRIRs.
 
 ### Sources of measurements
-The HpCFs in this dataset above were created using headphone impulse responses and plots sourced from:
+The HpCFs in this dataset above were created using headphone impulse responses and frequency response plots from multiple sources including:
 * The [FABIAN head-related transfer function database](http://dx.doi.org/10.14279/depositonce-5718)
 * The [Spherical Far-Field HRIR Compilation of the Neumann KU100](http://audiogroup.web.th-koeln.de/ku100hrir.html)
-* Personal measurements
 * Online headphone measurement databases
+* Personal measurements
 
 ### References
 [1] C. Moldrzyk, T. Lentz, S. Weinzierl "Perzeptive Evaluation binauraler Auralisationen“ DAGA München, In: Fortschritte der Akustik, pp. 545-546 (2005)
