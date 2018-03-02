@@ -1,5 +1,5 @@
 ## Overview
-This dataset contains BRIRs derived from a range of freely available datasets. The original BRIR measurements were sourced from the datasets referenced below. References and licenses of the datasets are provided along with summaries of each room and measurement setup. Details about the  measurements can be found by clicking the links provided.  The rooms have been sorted by reverb time in ascending order. 
+This dataset contains BRIRs derived from a range of freely available datasets. The original BRIR measurements were sourced from the datasets referenced in the sections below. For each room, references and licenses are provided along with descriptions of the room and measurement setup. Further details of the measurements can be found by clicking the links provided. The rooms have been sorted by reverb time in ascending order. 
 
 ## Rooms
 * [Listening Room A](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Measurements#listening-room-a)
@@ -22,7 +22,7 @@ This dataset contains BRIRs derived from a range of freely available datasets. T
 * [Studio B](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Measurements#studio-b)
 
 ## Listening Room A
-### Measurement source
+### Dataset
 #### Reference
 Wierstorf, Hagen, “Binaural room impulse responses of a 5.0 surround setup for different listening positions”. Zenodo, 14-Oct-2016.
 #### Digital Object Identifier
@@ -47,7 +47,7 @@ Source Elevation | 0°
 
 
 ## Control Room A
-### Measurement source
+### Dataset
 #### Reference
 P. Stade, B. Bernschütz and M. Rühl, "A Spatial Audio Impulse Response Compilation Captured at the WDR Broadcast Studios", in 27th Tonmeistertagung – VDT International Convention, Cologne, 2012.
 #### URL
@@ -72,7 +72,7 @@ Source Elevation | 0°
 
 
 ## Listening Room B
-### Measurement source
+### Dataset
 #### Reference
 F. Melchior, D. Marston, C. Pike, D. Satongar and Y. Lam,  “The Salford BBC Spatially-sampled Binaural Room Impulse Response dataset“. University of Salford, 26 Feb 2014.
 #### URI
@@ -96,7 +96,7 @@ Source Azimuth Range | ±180°
 Source Elevation | 0°
 
 ## Control Room B
-### Measurement source
+### Dataset
 #### Reference
 P. Stade, B. Bernschütz and M. Rühl, "A Spatial Audio Impulse Response Compilation Captured at the WDR Broadcast Studios", in 27th Tonmeistertagung – VDT International Convention, Cologne, 2012.
 #### URL
@@ -120,7 +120,7 @@ Source Azimuth Range | ±180°
 Source Elevation | 0°
 
 ## Office
-### Measurement source
+### Dataset
 #### Reference
 “Binaural Room Impulse Responses Captured in Real Rooms”. Institute of Sound Recording.
 #### URL
@@ -145,7 +145,7 @@ Source Elevation | 0°
 
 
 ## Listening Room C
-### Measurement source
+### Dataset
 #### Reference
 Erbes, Vera, “Single-channel and binaural room impulse responses of a 64-channel loudspeaker array for different room conﬁgurations”. depositonce, 21-Apr-2015.
 #### Digital Object Identifier
@@ -169,7 +169,7 @@ Source Azimuth Range | ±180°
 Source Elevation | 0°
 
 ## Rehabilitation Room
-### Measurement source
+### Dataset
 #### Reference
 Klein, F.; Werner, S.; Chilian, A. and Gadyuchko, M. "Dataset of In-The-Ear and Behind-The-Ear Binaural Room
 Impulse used for Spatial Listening with Hearing Implants", 142nd AES Convention E-Brief 326, Berlin, 2017.
@@ -192,7 +192,7 @@ Source Azimuth Range | ±180°
 Source Elevation | 0°
 
 ## Seminar Room A
-### Measurement source
+### Dataset
 #### Reference
 Mittag, Christina, Böhme, Martina, and Werner, Stephan, “Dataset of KEMAR-BRIRs measured at several positions and head orientations in a real room”. Zenodo, 16-Dec-2016.
 #### Digital Object Identifier
@@ -216,7 +216,7 @@ Source Elevation | 0°
 
 
 ## Classroom
-### Measurement source
+### Dataset
 #### Reference
 “Binaural Room Impulse Responses Captured in Real Rooms”. Institute of Sound Recording.
 #### URL
@@ -241,7 +241,7 @@ Source Elevation | 0°
 
 
 ## Conference Room A
-### Measurement source
+### Dataset
 #### Reference
 Neidhardt, Annika, “Binaural room impulse responses: Same listener-source-setup at different positions in the room”. Zenodo, 28-Oct-2016.
 #### Digital Object Identifier
@@ -266,7 +266,7 @@ Source Elevation | 0°
 
 
 ## Conference Room B
-### Measurement source
+### Dataset
 #### Reference
 Wierstorf, Hagen and Geier, Matthias, “Binaural room impulse responses recorded with KEMAR in a small meeting room”. Zenodo, 14-Oct-2016.
 #### Digital Object Identifier
@@ -291,7 +291,7 @@ Source Elevation | 0°
 
 
 ## Apartment
-### Measurement source
+### Dataset
 #### Reference
 F. Winter, W. Hagen, A. Podlubne, T. Forgue, J. Manhès, M. Herrb, S. Spors, A. Raake, and P. Danès, “Binaural room impulse responses of an apartment-like environment”. Zenodo, 08-Apr-2016.
 #### Digital Object Identifier
@@ -316,7 +316,7 @@ Source Elevation | -30° to -15°
 
 
 ## Lecture Room
-### Measurement source
+### Dataset
 #### Reference
 Wierstorf, Hagen and Geier, Matthias, “Binaural room impulse responses recorded with KEMAR in a mid-size lecture hall”. Zenodo, 14-Oct-2016.
 #### Digital Object Identifier
@@ -341,7 +341,7 @@ Source Elevation | 0°
 
 
 ## Seminar Room B
-### Measurement source
+### Dataset
 #### Reference
 “Binaural Room Impulse Responses Captured in Real Rooms”. Institute of Sound Recording.
 #### URL
@@ -366,7 +366,7 @@ Source Elevation | 0°
 
 
 ## Studio A
-### Measurement source
+### Dataset
 #### Reference
 P. Stade, B. Bernschütz and M. Rühl, "A Spatial Audio Impulse Response Compilation Captured at the WDR Broadcast Studios", in 27th Tonmeistertagung – VDT International Convention, Cologne, 2012.
 #### URL
@@ -391,7 +391,7 @@ Source Elevation | 0°
 
 
 ## Seminar Room C
-### Measurement source
+### Dataset
 #### Reference
 S. Werner and M. Böhme, “Dataset of Measured Binaural Room Transfer Functions of Individuals”. Zenodo, 29-Aug-2016.
 #### Digital Object Identifier
@@ -415,7 +415,7 @@ Source Elevation | 0°
 
 
 ## Stairway
-### Measurement source
+### Dataset
 #### Reference
 “Aachen Impulse Response (AIR) Database”. RWTH Aachen University
 #### URL
@@ -438,7 +438,7 @@ Source Azimuth Range | ±90°
 Source Elevation | 0°
 
 ## Studio B
-### Measurement source
+### Dataset
 #### Reference
 P. Stade, B. Bernschütz and M. Rühl, "A Spatial Audio Impulse Response Compilation Captured at the WDR Broadcast Studios", in 27th Tonmeistertagung – VDT International Convention, Cologne, 2012.
 #### URL
