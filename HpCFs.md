@@ -1,4 +1,4 @@
-## Headphone equalisation
+## Individual headphone equalisation
 The accuracy of the binaural synthesis depends, among others, on how closely the frequency response of the listener's headphones matches the diffuse-field target. Although diffuse-field calibrated headphones are common, differences in frequency responses of different headphones are considerably large due to imperfect equalisation of headphones. Listening tests have shown that spectral distortions from imperfect equalisation have the largest impact on the plausibility of binaural simulations [1][2]. Individual headphone equalisation is therefore recommended to equalise the listener’s headphones to the diffuse field target response and minimise spectral distortions.
 
 
