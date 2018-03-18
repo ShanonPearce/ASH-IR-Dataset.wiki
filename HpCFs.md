@@ -32,7 +32,7 @@ The HpCF file names follow the name coding below.
 
 `ASH_HpCF_<manufacturer>_<headphone>_<dataset_ID>.WAV`	
 
-As multiple datasets were used to create the HpCFs, alternative HpCFs are included for some headphones that were measured in multiple datasets. Alternative HpCFs are indicated by a letter from A to Z in the `dataset_ID` field and averaged HpCFs are indicated by `Avg` in the `dataset_ID` field. The averaged HpCFs were calculated by averaging the log-amplitude spectra of all HpCFs for each applicable headphone. 
+Multiple headphone datasets were sourced to create the HpCFs. Alternative HpCFs are included for some headphones that were measured in multiple datasets. Alternative HpCFs are indicated by a letter from A to Z in the `dataset_ID` field and averaged HpCFs are indicated by `Avg` in the `dataset_ID` field for each applicable headphone. 
 
 
 
