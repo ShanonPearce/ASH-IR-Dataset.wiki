@@ -1,4 +1,4 @@
-## Overview
+
 This dataset contains BRIRs derived from a range of freely available datasets. The original BRIR measurements were sourced from the datasets referenced in the sections below. For each room, references and licenses are provided along with descriptions of the room and measurement setup. Further details of the measurements can be found by clicking the links provided. The rooms have been sorted by reverb time in ascending order. 
 
 ## Rooms
