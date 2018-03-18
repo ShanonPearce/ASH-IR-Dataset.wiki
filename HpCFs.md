@@ -46,7 +46,7 @@ The HpCFs in this dataset above were created using headphone impulse responses a
 * Online headphone measurement databases
 * Personal measurements
 
-### References
+## References
 [1] C. Moldrzyk, T. Lentz, S. Weinzierl "Perzeptive Evaluation binauraler Auralisationen“ DAGA München, In: Fortschritte der Akustik, pp. 545-546 (2005)
 
 [2] A. Lindau and S. Weinzierl "FABIAN. Schnelle Erfassung binauraler Raumimpulsantworten in mehreren Freiheitsgraden“ DAGA Stuttgart, In: Fortschritte der Akustik, pp. 633-534 (2007) 
