@@ -1,10 +1,8 @@
-
-The accuracy of the binaural synthesis depends, among others, on how closely the frequency response of the listener's headphones matches the diffuse-field target. Although diffuse-field calibrated headphones are common, differences in frequency responses of different headphones are considerably large due to imperfect equalisation of headphones. Listening tests have shown that spectral distortions from imperfect equalisation have the largest impact on the plausibility of binaural simulations [1][2]. Individual headphone equalisation is therefore recommended to equalise the listener’s headphones to the diffuse field target response and minimise spectral distortions.
-
+Listening tests have shown that spectral distortions have the largest impact on the plausibility of binaural simulations [1]. One source of spectral distortions is the headphones used for binaural reproduction. Although diffuse-field calibrated headphones are common, differences in frequency responses of different headphones are considerably large [2][3][4]. Headphone equalisation is therefore recommended to equalise the listener’s headphones to the diffuse field target response and minimise spectral distortions.
 
 ## ASH HpCFs
 A set of headphone compensation filters (HpCFs) are provided for a wide range of commonly used headphones. The filters can be used to: 
-* Compensate individual headphones
+* Compensate the listener’s headphones
 * Equalise the listener’s headphones to the diffuse field target response
 * Minimise spectral distortions from the listener’s headphones
 
@@ -41,12 +39,19 @@ A filter for in-ear headphones is also provided. The filter labelled `ASH_HpCF_I
 
 ### Sources of measurements
 The HpCFs in this dataset above were created using headphone impulse responses and frequency response plots from multiple sources including:
-* The [FABIAN head-related transfer function database](http://dx.doi.org/10.14279/depositonce-5718)
-* The [Spherical Far-Field HRIR Compilation of the Neumann KU100](http://audiogroup.web.th-koeln.de/ku100hrir.html)
+* [The FABIAN head-related transfer function database](http://dx.doi.org/10.14279/depositonce-5718)
+* [Spherical Far-Field HRIR Compilation of the Neumann KU100](http://audiogroup.web.th-koeln.de/ku100hrir.html)
 * Online headphone measurement databases
 * Personal measurements
 
-## References
-[1] C. Moldrzyk, T. Lentz, S. Weinzierl "Perzeptive Evaluation binauraler Auralisationen“ DAGA München, In: Fortschritte der Akustik, pp. 545-546 (2005)
+### References
 
-[2] A. Lindau and S. Weinzierl "FABIAN. Schnelle Erfassung binauraler Raumimpulsantworten in mehreren Freiheitsgraden“ DAGA Stuttgart, In: Fortschritte der Akustik, pp. 633-534 (2007) 
+[1] Lindau, A.; Hohn, T. and Weinzierl, S.: "Binaural resynthesis for comparative studies of acoustical environments.", Proc. of the 122nd AES Conv., Vienna, preprint no. 7032, 2007 
+
+[2] Sank, J. R.: "Improved Real-Ear Tests for Stereophones.", J. Audio Eng. Soc., 28(4), pp. 206-218, 1980
+
+[3] Theile, G.: "On the Standardization of the Frequency Response of High-Quality Studio Headphones.", J. Audio Eng. Soc.,
+34(12), pp. 956-969, 1986
+
+[4] Møller, H. et al.: "Design Criteria for Headphones.", J. Audio Eng. Soc., 43(4), pp. 218-232, 1995 
+
