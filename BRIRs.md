@@ -26,7 +26,7 @@ The BRIRs can be used to create virtual surround sound on headphones through BRI
 ### Accessing the BRIRs
 The following information can be used to locate the desired WAV files within the dataset. 
 
-The file names follow the name coding below. 
+The file names follow the name coding described below. 
 
 `ASH_BRIR_<room_ID>_<source_position_ID>_<elevation>_<azimuth>.WAV`	
 
