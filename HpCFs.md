@@ -23,13 +23,15 @@ Convolution: ..\HpCFs\ASH_HpCF_<selected_headphone>.wav
 ```
 
 
-An Equalizer APO configuration template labelled `ASH_HpCF_Convolution_Template.txt` is also provided.
+HpCF convolution templates for Equalizer APO are also provided in the dataset.
 
-The HpCF file names follow the name coding below. 
+### Accessing the HpCFs
+
+The HpCF file names follow the name coding described below. 
 
 `ASH_HpCF_<manufacturer>_<headphone>_<dataset_ID>.WAV`	
 
-Multiple headphone datasets were sourced to create the HpCFs. Alternative HpCFs are included for some headphones that were measured in multiple datasets. Alternative HpCFs are indicated by a letter from A to Z in the `dataset_ID` field and averaged HpCFs are indicated by `Avg` in the `dataset_ID` field for each applicable headphone. 
+As multiple headphone datasets were sourced to create the HpCFs, alternative HpCFs are included for some headphones that were measured in multiple datasets. Alternative HpCFs are indicated by a letter from A to Z in the `dataset_ID` field. Averaged HpCFs were calculated for each applicable headphone and are indicated by `Avg` in the `dataset_ID` field. Magnitude response plots are also provided for each HpCF to allow for easy comparison of different alternatives.
 
 
 
@@ -40,7 +42,7 @@ A filter for in-ear headphones is also provided. The filter labelled `ASH_HpCF_I
 The HpCFs in this dataset above were created using headphone impulse responses and frequency response plots from multiple sources including:
 * [The FABIAN head-related transfer function database](http://dx.doi.org/10.14279/depositonce-5718)
 * [Spherical Far-Field HRIR Compilation of the Neumann KU100](http://audiogroup.web.th-koeln.de/ku100hrir.html)
-* Online headphone measurement databases
+* Various online headphone measurement databases
 * Personal measurements
 
 ### References
