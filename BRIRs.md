@@ -6,7 +6,7 @@ This dataset contains BRIRs derived from a range of freely available datasets. T
 Details of the measurements that were sourced for this dataset can be found on the [measurements page.](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Measurements)
 
 ### Frequency response compensation
-The frequency responses of the BRIRs were compensated to minimise spectral distortions and to improve externalisation and localisation of sounds within the acoustic environments reconstructed by the BRIRs. This was achieved by equalising the BRIRs with compensation filters that were derived from a range of measurements including BRIRs, Room Impulse Responses (RIRs) and Headphone Impulse Responses (HpIRs). A brief summary of the equalisation process is provided below:
+The frequency responses of the BRIRs were compensated to minimise spectral distortions and to improve externalisation and localisation of sounds within the acoustic environments reconstructed by the BRIRs. This was achieved by equalising the BRIRs with compensation filters that were derived from a range of measurements including BRIRs, Room Impulse Responses (RIRs) and Headphone Impulse Responses (HpIRs). A brief summary of the equalisation process is provided below.
 
 * Spectral distortions introduced by imperfect transfer functions of the loudspeakers and microphones were compensated. 
 * The dummy heads were equalised to a flat diffuse-field frequency response to make the BRIRs compatible with diffuse-field equalised headphones. 
@@ -14,7 +14,7 @@ The frequency responses of the BRIRs were compensated to minimise spectral disto
 * Subwoofer RIRs from [1] were included in the BRIRs to extend the frequency range and allow for reproduction of low frequencies within the rooms.
 * The transfer function from the listener's headphone to the listener's ear canal has been compensated while taking into consideration the type of headphone used for reproduction of acoustic environments. Circumaural and in-ear headphones were both considered. As circumaural headphones were expected to be used more frequently for binaural reproduction, the BRIRs were equalised for circumaural headphones. 
 
-In addition to the equalised BRIRs, Headphone Compensation Filters (HpCFs) are provided for a range of headphones. The filters can be used to equalise the listener’s headphones to the diffuse field target response. A filter that can be used to provide compatibility with in-ear headphones is also included. Refer to the [HpCF page](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/HpCFs) for more information.
+In addition to the equalised BRIRs, Headphone Compensation Filters (HpCFs) are provided for a range of headphones. The filters can be used to equalise the listener’s headphones to the diffuse field target response. Also included is a filter that can be used to provide compatibility with in-ear headphones. Refer to the [HpCF page](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/HpCFs) for more information.
 
 
 ### Format
