@@ -1,9 +1,10 @@
-Listening tests have shown that spectral distortions have the largest impact on the plausibility of binaural simulations [1]. One source of spectral distortions is the headphones used for binaural reproduction. Although diffuse-field calibrated headphones are common, differences in frequency responses of different headphones are considerably large [2][3][4]. Headphone equalisation is therefore recommended to equalise the listener’s headphones to the diffuse field target response and minimise spectral distortions.
+Listening tests have shown that spectral distortions have the largest impact on the plausibility of binaural simulations [1]. One source of spectral distortions is the headphones used for binaural reproduction. Although diffuse-field calibrated headphones are common, differences in frequency responses of different headphones are considerably large [2][3][4]. Equalisation of individual headphones to the diffuse-field target is recommended to minimise spectral distortions from the listener's headphones and compensate for differences between headphones.
 
-This dataset contains a set of headphone compensation filters (HpCFs) for a wide range of commonly used headphones. The filters can be used to: 
-* Compensate the listener’s headphones
+This dataset contains a set of headphone compensation filters (HpCFs) for a wide range of commonly used headphones. The filters can be used to:
+* Compensate for differences between headphones 
 * Equalise the listener’s headphones to the diffuse field target response
 * Minimise spectral distortions from the listener’s headphones
+
 
 ### Headphones
 Headphone manufacturers supported include AKG, Audeze, Audio-Technica, Beyerdynamic, HiFiMAN and Sennheiser, among others.
