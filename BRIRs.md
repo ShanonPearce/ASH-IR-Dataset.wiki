@@ -6,7 +6,7 @@ This dataset contains BRIRs derived from a range of freely available datasets. T
 Details of the measurements that were sourced for this dataset can be found on the [measurements page.](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Measurements)
 
 ### Frequency response compensation
-The frequency responses of the BRIRs were compensated to minimise spectral distortions and to improve externalisation, plausibility and localisation of sounds within the acoustic environments reconstructed by the BRIRs. This was achieved by equalising the BRIRs with compensation filters that were derived from a range of measurements including BRIRs, Room Impulse Responses (RIRs) and Headphone Impulse Responses (HpIRs). A brief summary of the equalisation process is provided below.
+The frequency responses of the BRIRs were compensated to minimise spectral distortions and to improve the externalisation and localisation of sounds within the acoustic environments reconstructed by the BRIRs. This was achieved by equalising the BRIRs with compensation filters that were derived from a range of measurements including BRIRs, Room Impulse Responses (RIRs) and Headphone Impulse Responses (HpIRs). A brief summary of the equalisation process is provided below.
 
 * Spectral distortions introduced by imperfect transfer functions of the loudspeakers and microphones were compensated. 
 * The dummy heads were equalised to a flat diffuse-field frequency response to make the BRIRs compatible with diffuse-field equalised headphones. 
