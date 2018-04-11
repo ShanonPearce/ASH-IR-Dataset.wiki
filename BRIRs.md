@@ -6,15 +6,13 @@ This dataset contains BRIRs derived from a range of freely available datasets. T
 Details of the measurements that were sourced for this dataset can be found on the [measurements page.](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Measurements)
 
 ### Format
-The BRIRs are provided as 2 channel WAV files that are sampled at a rate of 44100Hz and a bit depth of 24 bits per sample.
+The BRIRs are provided as 2 channel WAV files that were sampled at a rate of 44100Hz and at a bit depth of 24 bits per sample.
 
 ### Usage
-The BRIRs can be used to create virtual surround sound on headphones through BRIR convolution. This requires IR Convolution software that supports true stereo processing such as Equalizer APO. [Configurations for Equalizer APO](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Equalizer-APO-Configuration) are provided for a range of speaker configurations and for each room in the dataset. 
+The BRIRs can be used to create virtual surround sound on headphones through BRIR convolution. This requires IR Convolution software that supports true stereo processing, such as Equalizer APO. [Configurations for Equalizer APO](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Equalizer-APO-Configuration) are provided for a range of speaker configurations and for each room in the dataset. 
 
-### Accessing the BRIRs
-The following information can be used to locate the desired WAV files within the dataset. 
-
-The file names follow the name coding described below. 
+### Name Coding
+The file names follow the name coding described below:
 
 `ASH_BRIR_<room_ID>_<source_position_ID>_<elevation>_<azimuth>.WAV`	
 
@@ -22,10 +20,11 @@ Field  | Range | Information
 ------------- | ------------- | -------------
 Room_ID  | From R01 to R18 | Room ID sorted by date added
 Source_position_ID  | From P1 to P9 | Source position ID for rooms that include multiple source positions
-Elevation | E0 | Elevation angle between source and listener in degrees. 0 corresponds to a point at the same level as the listener
-Azimuth | From A-180 to A180 | Azimuth angle between the source and listener in degrees. Refer to the diagram below
+Elevation | E0 | Elevation angle between source and listener in degrees. 0 corresponds to a point at the same level as the listener.
+Azimuth | From A-180 to A180 | Azimuth angle between the source and listener in degrees. Refer to the coordinate system below.
 
-The room names are listed in the table below.
+### Room Names
+The room names and room IDs are listed in the table below:
 
 Room ID  | Name | Notes
 ------------- | ------------- | -------------
@@ -48,11 +47,12 @@ R16  | Studio B
 R17  | Seminar Room C
 R18  | Rehabilitation Room
 
-Azimuth angles between the source and the listener’s head can be found using the diagram below. 
+### Coordinate System
+Azimuth angles between the source and the listener’s head follow the coordinate system below: 
 
 ![Azimuths](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Azimuths.PNG)
 
-### Frequency response compensation
+### Frequency Response Compensation
 The frequency responses of the BRIRs were compensated to minimise spectral distortions and to improve the externalisation and localisation of sounds within the acoustic environments reconstructed by the BRIRs. This was achieved by equalising the BRIRs with compensation filters that were derived from a range of measurements including BRIRs, Room Impulse Responses (RIRs) and Headphone Impulse Responses (HpIRs). A brief summary of the equalisation process is provided below.
 
 * Spectral distortions introduced by imperfect transfer functions of the loudspeakers and microphones were compensated. 
