@@ -7,15 +7,15 @@ This dataset contains a set of headphone compensation filters (HpCFs) for a wide
 
 
 ### Headphones
-Headphone manufacturers supported include AKG, Audeze, Audio-Technica, Beyerdynamic, HiFiMAN and Sennheiser, among others.
+Headphone manufacturers supported include AKG, Audeze, Audio-Technica, Beyerdynamic, HiFiMAN, Sennheiser, and many more. Headphone types supported include circumaural, in-ear, and on-ear headphones.
 
 ### Format
-The HpCFs are provided as single channel WAV files that are sampled at a rate of 44100Hz and a bit depth of 24 bits per sample. The filters are minimum phase FIRs.
+The HpCFs are minimum phase FIRs provided as single channel WAV files that were sampled at a rate of 44100Hz and at a bit depth of 24 bits per sample.
 
 ### Usage
 The HpCFs can be used to correct the frequency response of headphones through HpCF convolution. This requires IR Convolution software such as Equalizer APO. 
 
-An example Equalizer APO configuration is provided below.
+An example Equalizer APO configuration is provided below:
 
 ```
 Channel: all
@@ -28,9 +28,9 @@ HpCF convolution templates for Equalizer APO are also provided in the dataset.
 
 ### Accessing the HpCFs
 
-The HpCF file names follow the name coding described below. 
+The HpCF file names follow the name coding described below: 
 
-`ASH_HpCF_<manufacturer>_<headphone>_<dataset_ID>.WAV`	
+`ASH_HpCF_<manufacturer>_<headphone_model>_<dataset_ID>.WAV`	
 
 As multiple headphone datasets were sourced to create the HpCFs, alternative HpCFs are included for some headphones that were measured in multiple datasets. Alternative HpCFs are indicated by a letter from A to Z in the `dataset_ID` field. Averaged HpCFs were calculated for each applicable headphone and are indicated by `Avg` in the `dataset_ID` field. Magnitude response plots are also provided for each HpCF to allow for easy comparison of different alternatives.
 
@@ -39,7 +39,7 @@ As multiple headphone datasets were sourced to create the HpCFs, alternative HpC
 ### Other filters
 A filter for in-ear headphones is also provided. The filter labelled `ASH_HpCF_In_Ear_Compatibility` should be used with in-ear headphones to provide compatibility with the BRIRs.
 
-### Sources of measurements
+### Sources of Measurements
 The HpCFs in this dataset above were created using headphone impulse responses and frequency response plots from multiple sources including:
 * [The FABIAN head-related transfer function database](http://dx.doi.org/10.14279/depositonce-5718)
 * [Spherical Far-Field HRIR Compilation of the Neumann KU100](http://audiogroup.web.th-koeln.de/ku100hrir.html)
