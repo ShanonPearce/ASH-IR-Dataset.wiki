@@ -9,8 +9,11 @@ This dataset contains a set of headphone compensation filters (HpCFs) for a wide
 ### Headphones
 Headphone manufacturers supported include AKG, Audeze, Audio-Technica, Beyerdynamic, HiFiMAN, Sennheiser, and many more. Headphone types supported include circumaural, in-ear, and on-ear headphones.
 
+### Filter Type
+The HpCFs are minimum-phase FIRs with a filter length of 1024.
+
 ### Format
-The HpCFs are minimum phase FIRs provided as single channel WAV files that were sampled at a rate of 44100Hz and at a bit depth of 24 bits per sample.
+The HpCFs are provided as single channel WAV files with a sampling rate of 44100Hz and a bit depth of 24 bits per sample.
 
 ### Usage
 The HpCFs can be used to correct the frequency response of headphones through HpCF convolution. This requires IR Convolution software such as Equalizer APO. 
@@ -26,13 +29,13 @@ Convolution: ..\HpCFs\ASH_HpCF_<selected_headphone>.wav
 
 HpCF convolution templates for Equalizer APO are also provided in the dataset.
 
-### Accessing the HpCFs
+### Name Coding
 
 The HpCF file names follow the name coding described below: 
 
-`ASH_HpCF_<manufacturer>_<headphone_model>_<dataset_ID>.WAV`	
+`ASH_HpCF_<manufacturer>_<headphone_model>_<alternative>.WAV`	
 
-As multiple headphone datasets were sourced to create the HpCFs, alternative HpCFs are included for some headphones that were measured in multiple datasets. Alternative HpCFs are indicated by a letter from A to Z in the `dataset_ID` field. Averaged HpCFs were calculated for each applicable headphone and are indicated by `Avg` in the `dataset_ID` field. Magnitude response plots are also provided for each HpCF to allow for easy comparison of different alternatives.
+As measurements from multiple headphone datasets were sourced to create the HpCFs, alternative HpCFs are included for some headphones that were measured in multiple datasets. Alternative HpCFs are indicated by a letter from A to Z in the `alternative` field. Averaged HpCFs were calculated for each applicable headphone and are indicated by `Avg` in the `alternative` field. Magnitude response plots are also provided for each HpCF to allow for easy comparison of different alternatives.
 
 
 
