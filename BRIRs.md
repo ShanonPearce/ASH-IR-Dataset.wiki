@@ -6,10 +6,10 @@ This dataset contains BRIRs derived from a range of freely available datasets. T
 Details of the measurements that were sourced for this dataset can be found on the [measurements page.](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Measurements)
 
 ### Format
-The BRIRs are provided as 2 channel WAV files that were sampled at a rate of 44100Hz and at a bit depth of 24 bits per sample.
+The BRIRs are provided as 2 channel WAV files with a sampling rate of 44100Hz and a bit depth of 24 bits per sample.
 
 ### Usage
-The BRIRs can be used to create virtual surround sound on headphones through BRIR convolution. This requires IR Convolution software that supports true stereo processing, such as Equalizer APO. [Configurations for Equalizer APO](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Equalizer-APO-Configuration) are provided for a range of speaker configurations and for each room in the dataset. 
+The BRIRs can be used to create virtual surround sound on headphones through BRIR convolution. This requires IR Convolution software that supports true stereo processing such as Equalizer APO. [Configurations for Equalizer APO](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Equalizer-APO-Configuration) are provided for a range of speaker configurations and for each room in the dataset. 
 
 ### Name Coding
 The file names follow the name coding described below:
