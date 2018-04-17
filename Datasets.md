@@ -1,5 +1,5 @@
 
-This dataset contains BRIRs derived from a range of freely available datasets. The original BRIR measurements were sourced from the datasets referenced below. Further details can be found by clicking the links to the datasets. 
+This dataset contains BRIRs derived from a range of freely available datasets. The original BRIR measurements were sourced from the datasets referenced below. Further details of the measurements can be found by clicking the links to the datasets. 
 
 ## Room Calypso, TU Berlin
 #### Dataset
