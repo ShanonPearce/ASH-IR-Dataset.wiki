@@ -2,7 +2,7 @@ The **Audio Spatialisation for Headphones** (**ASH**) Impulse Response dataset i
 
 The dataset features:
 * A comprehensive set of compensated [BRIRs](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/BRIRs) 
-* A variety of [rooms](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Measurements) to simulate including control rooms, listening rooms, studios, and more
+* A variety of [rooms](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Room-Information) to simulate including control rooms, listening rooms, studios, and more
 * A set of [compensation filters](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/HPCFs) that can be used to equalise a wide range of headphones to the diffuse-field target frequency response
 * [Configuration files](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Equalizer-APO-Configuration) that can be used to convolve BRIRs and HPCFs in Equalizer APO
 * Configuration files for common speaker configurations (Stereo, 5.1 surround, 7.1 surround) and support for more configurations
