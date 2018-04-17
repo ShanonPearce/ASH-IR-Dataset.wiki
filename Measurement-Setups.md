@@ -1,4 +1,4 @@
-Descriptions of the measurement setups for each room are provided in the table below. The rooms have been sorted by room ID in ascending order. 
+Descriptions of the measurement setups for each of the rooms are provided in the table below. The rooms have been sorted by room ID in ascending order. 
 
 Room ID | Room Name | Listener Type | Source Distance (m) | Source Azimuth Range | Source Elevation Range | No. of Source + Listener Positions |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
