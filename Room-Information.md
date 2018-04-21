@@ -21,7 +21,8 @@ R15 | Seminar Room | University of Surrey | medium–large sized seminar / prese
 R16 | Large Broadcast Studio | WDR Broadcast Studios | Studio | 30.28 x 16.52 x 11.16 | 1.179 
 R17 | Room HU201 | TU Ilmenau | Seminar / presentation room | N/A | 1.052 
 R18 | Rehabilitation Room | TU Ilmenau | Rehabilitation Room | N/A | 0.460 
-
-
+R19 | Coupled Rooms | RWTH Aachen | Laboratory & reverberation chamber | N/A | 1.593 
+R20 | Seminar Room | RWTH Aachen | Seminar room | N/A | 1.308 
+R21 | Chamber Music Hall | Konzerthaus, Berlin | medium-sized chamber music hall | N/A | 1.199
 
 
