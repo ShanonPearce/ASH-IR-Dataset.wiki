@@ -1,15 +1,17 @@
 
-This dataset contains BRIRs derived from a range of freely available datasets. The original BRIR measurements were sourced from the datasets referenced below. Further details of the measurements can be found by clicking the links to the datasets. 
+The BRIRs provided in this dataset were derived from a range of freely available BRIR datasets. Details of the measurements can be found by clicking the links to the datasets below. 
 
 ## Room Calypso, TU Berlin
 #### Dataset
-Wierstorf, Hagen, “Binaural room impulse responses of a 5.0 surround setup for different listening positions”. Zenodo, 14-Oct-2016.
+H. Wierstorf,  “Binaural room impulse responses of a 5.0 surround setup for different listening positions”. Zenodo, 14-Oct-2016.
 #### Digital Object Identifier
 [https://doi.org/10.5281/zenodo.160761](https://doi.org/10.5281/zenodo.160761)
 #### License
 Creative Commons (CC BY 4.0)
 
-## Control Room 1, WDR Broadcast Studios
+## Multiple Rooms, WDR Broadcast Studios 
+#### Rooms
+Control Room 1, Control Room 7, Small Broadcast Studio, and Large Broadcast Studio.
 #### Dataset
 P. Stade, B. Bernschütz and M. Rühl, "A Spatial Audio Impulse Response Compilation Captured at the WDR Broadcast Studios", in 27th Tonmeistertagung – VDT International Convention, Cologne, 2012.
 #### URL
@@ -25,17 +27,10 @@ F. Melchior, D. Marston, C. Pike, D. Satongar and Y. Lam,  “The Salford BBC Sp
 #### License
 Creative Commons (CC BY-NC-SA 4.0)
 
-## Control Room 7, WDR Broadcast Studios
-#### Dataset
-P. Stade, B. Bernschütz and M. Rühl, "A Spatial Audio Impulse Response Compilation Captured at the WDR Broadcast Studios", in 27th Tonmeistertagung – VDT International Convention, Cologne, 2012.
-#### URL
-[http://audiogroup.web.th-koeln.de/wdr_irc.html](http://audiogroup.web.th-koeln.de/wdr_irc.html)
-#### License
-Creative Commons  (CC BY-SA 3.0)
 
 ## Audio Lab, University of Rostock
 #### Dataset
-Single-channel and binaural room impulse responses of a 64-channel loudspeaker array for different room conﬁgurations
+V. Erbes, M. Geier, S. Weinzierl, and S. Spors, "Single-channel and binaural room impulse responses of a 64-channel loudspeaker array for different room conﬁgurations". depositonce, 21-Apr-2015
 #### Digital Object Identifier
 [http://dx.doi.org/10.14279/depositonce-87.6](http://dx.doi.org/10.14279/depositonce-87.6)
 #### Dataset License 
@@ -44,7 +39,7 @@ Creative Commons  (CC BY 4.0)
 
 ## Seminar Room, TU Ilmenau
 #### Dataset
-Mittag, Christina, Böhme, Martina, and Werner, Stephan, “Dataset of KEMAR-BRIRs measured at several positions and head orientations in a real room”. Zenodo, 16-Dec-2016.
+C. Mittag, M. Böhme,  and S. Werner, “Dataset of KEMAR-BRIRs measured at several positions and head orientations in a real room”. Zenodo, 16-Dec-2016.
 #### Digital Object Identifier
 [https://doi.org/10.5281/zenodo.206860](https://doi.org/10.5281/zenodo.206860)
 #### License
@@ -54,7 +49,7 @@ Creative Commons  (CC BY-NC 4.0)
 
 ## Conference Room, TU Ilmenau
 #### Dataset
-Neidhardt, Annika, “Binaural room impulse responses: Same listener-source-setup at different positions in the room”. Zenodo, 28-Oct-2016.
+A. Neidhardt, “Binaural room impulse responses: Same listener-source-setup at different positions in the room”. Zenodo, 28-Oct-2016.
 #### Digital Object Identifier
 [https://doi.org/10.5281/zenodo.163617](https://doi.org/10.5281/zenodo.163617)
 #### License
@@ -63,7 +58,7 @@ Creative Commons  (CC BY 4.0)
 
 ## Room Spirit, TU Berlin
 #### Dataset
-Wierstorf, Hagen and Geier, Matthias, “Binaural room impulse responses recorded with KEMAR in a small meeting room”. Zenodo, 14-Oct-2016.
+H. Wierstorf, and M. Geier, “Binaural room impulse responses recorded with KEMAR in a small meeting room”. Zenodo, 14-Oct-2016.
 #### Digital Object Identifier
 [https://doi.org/10.5281/zenodo.160751](https://doi.org/10.5281/zenodo.160751)
 #### License
@@ -80,20 +75,13 @@ Creative Commons  (CC BY 4.0)
 
 ## Room Auditorium 3, TU Berlin
 #### Dataset
-Wierstorf, Hagen and Geier, Matthias, “Binaural room impulse responses recorded with KEMAR in a mid-size lecture hall”. Zenodo, 14-Oct-2016.
+H. Wierstorf, and M. Geier, “Binaural room impulse responses recorded with KEMAR in a mid-size lecture hall”. Zenodo, 14-Oct-2016.
 #### Digital Object Identifier
 [https://doi.org/10.5281/zenodo.160749](https://doi.org/10.5281/zenodo.160749)
 #### License
 Creative Commons  (CC BY 4.0)
 
 
-## Small Broadcast Studio, WDR Broadcast Studios
-#### Dataset
-P. Stade, B. Bernschütz and M. Rühl, "A Spatial Audio Impulse Response Compilation Captured at the WDR Broadcast Studios", in 27th Tonmeistertagung – VDT International Convention, Cologne, 2012.
-#### URL
-[http://audiogroup.web.th-koeln.de/wdr_irc.html](http://audiogroup.web.th-koeln.de/wdr_irc.html)
-#### License
-Creative Commons  (CC BY-SA 3.0)
 
 ## Stairway, RWTH Aachen University
 #### Dataset
@@ -103,7 +91,9 @@ Creative Commons  (CC BY-SA 3.0)
 #### License
 © 2009 RWTH Aachen University
 
-## Office, University of Surrey
+## Multiple Rooms, University of Surrey
+#### Rooms
+Office, Classroom, and Seminar Room.
 #### Dataset
 “Binaural Room Impulse Responses Captured in Real Rooms”. Institute of Sound Recording.
 #### URL
@@ -111,29 +101,7 @@ Creative Commons  (CC BY-SA 3.0)
 #### License
 Copyright (c) 2016 Institute of Sound Recording under The MIT license
 
-## Classroom, University of Surrey
-#### Dataset
-“Binaural Room Impulse Responses Captured in Real Rooms”. Institute of Sound Recording.
-#### URL
-[http://iosr.surrey.ac.uk/software/index.php#BRIRs](http://iosr.surrey.ac.uk/software/index.php#BRIRs)
-#### License
-Copyright (c) 2016 Institute of Sound Recording under The MIT license
 
-## Seminar Room, University of Surrey
-#### Dataset
-“Binaural Room Impulse Responses Captured in Real Rooms”. Institute of Sound Recording.
-#### URL
-[http://iosr.surrey.ac.uk/software/index.php#BRIRs](http://iosr.surrey.ac.uk/software/index.php#BRIRs)
-#### License
-Copyright (c) 2016 Institute of Sound Recording under The MIT license
-
-## Large Broadcast Studio, WDR Broadcast Studios
-#### Dataset
-P. Stade, B. Bernschütz and M. Rühl, "A Spatial Audio Impulse Response Compilation Captured at the WDR Broadcast Studios", in 27th Tonmeistertagung – VDT International Convention, Cologne, 2012.
-#### URL
-[http://audiogroup.web.th-koeln.de/wdr_irc.html](http://audiogroup.web.th-koeln.de/wdr_irc.html)
-#### License
-Creative Commons  (CC BY-SA 3.0)
 
 ## Room HU201, TU Ilmenau
 #### Dataset
@@ -146,9 +114,19 @@ Creative Commons (CC BY-NC-SA 4.0)
 
 ## Rehabilitation Room, TU Ilmenau
 #### Dataset
-Klein, F.; Werner, S.; Chilian, A. and Gadyuchko, M. "Dataset of In-The-Ear and Behind-The-Ear Binaural Room
+F. Klein, S. Werner, A. Chilian, and M. Gadyuchko, "Dataset of In-The-Ear and Behind-The-Ear Binaural Room
 Impulse used for Spatial Listening with Hearing Implants", 142nd AES Convention E-Brief 326, Berlin, 2017.
 #### URL
 [https://www.tu-ilmenau.de/mt-emt/forschung/andere-projekte/](https://www.tu-ilmenau.de/mt-emt/forschung/andere-projekte/)
 #### License
-Creative Commons Attribution-NonCommercial 4.0 International License
+Creative Commons (CC BY-NC 4.0)
+
+## Multiple Rooms, RWTH Aachen and TU Berlin
+#### Rooms
+Coupled Rooms, Seminar Room, and Chamber Music Hall.
+#### Dataset
+L. Aspöck, F. Brinkmann, D. Ackermann, S. Weinzierl, and M. Vorländer,  "GRAS - Ground Truth for Room Acoustical Simulation". depositonce, 14-Mar-2018.
+#### Digital Object Identifier
+[http://dx.doi.org/10.14279/depositonce-6726](http://dx.doi.org/10.14279/depositonce-6726)
+#### License
+Creative Commons (CC BY-SA 4.0)
