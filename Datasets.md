@@ -33,7 +33,7 @@ Creative Commons (CC BY-NC-SA 4.0)
 V. Erbes, M. Geier, S. Weinzierl, and S. Spors, "Single-channel and binaural room impulse responses of a 64-channel loudspeaker array for different room conﬁgurations". depositonce, 21-Apr-2015
 #### Digital Object Identifier
 [http://dx.doi.org/10.14279/depositonce-87.6](http://dx.doi.org/10.14279/depositonce-87.6)
-#### Dataset License 
+#### License 
 Creative Commons  (CC BY 4.0)
 
 
