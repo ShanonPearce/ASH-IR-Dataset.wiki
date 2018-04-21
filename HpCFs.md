@@ -1,6 +1,6 @@
 Listening tests have shown that spectral distortions have the largest impact on the plausibility of binaural simulations [1]. One source of spectral distortions is the headphones used for binaural reproduction. Although diffuse-field calibrated headphones are common, differences in frequency responses of different headphones are considerably large [2][3][4]. Equalisation of individual headphones to the diffuse-field target response is recommended to minimise undesired spectral distortions from the listener's headphones. Differences in frequency responses of different headphones can be removed as a result.
 
-This dataset contains a set of headphone compensation filters (HpCFs) for a wide range of commonly used headphones. The filters can be used to equalise headphones to the diffuse-field target response and compensate for undesired spectral distortions. 
+This dataset contains a set of headphone compensation filters (HpCFs) for a wide range of commonly used headphones. The filters can be used to equalise individual headphones to the diffuse-field target response and compensate for undesired spectral distortions. 
 
 
 ### Headphones
