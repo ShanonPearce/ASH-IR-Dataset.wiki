@@ -27,9 +27,9 @@ Azimuth angles between the source and the listener’s head follow the coordinat
 ![Azimuths](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Azimuths.PNG)
 
 ### Frequency Response Compensation
-The frequency responses of the BRIRs were compensated to minimise spectral distortions and to improve the externalisation and localisation of sounds within the acoustic environments reconstructed by the BRIRs. This was achieved by equalising the BRIRs with compensation filters that were derived from a range of measurements including BRIRs, Room Impulse Responses (RIRs) and Headphone Impulse Responses (HpIRs). A brief summary of the equalisation process is provided below.
+The frequency responses of the BRIRs were compensated to minimise spectral distortions, extend the frequency range, and improve the externalisation and localisation of sounds within the acoustic environments reconstructed by the BRIRs. This was achieved by equalising the BRIRs with compensation filters that were derived from a range of measurements including BRIRs, Room Impulse Responses (RIRs) and Headphone Impulse Responses (HpIRs). A brief summary of the equalisation process is provided below:
 
-* Spectral distortions introduced by imperfect transfer functions of the loudspeakers and microphones were compensated. 
+* Spectral distortions introduced by imperfect transfer functions of the loudspeakers and microphones were compensated.
 * The dummy heads were equalised to a flat diffuse-field frequency response to provide compatibility with diffuse-field equalised headphones. 
 * Room correction was applied to compensate for low frequency room acoustics. 
 * Subwoofer RIRs from [1] were included in the BRIRs to extend the frequency range and allow for reproduction of low frequencies within the rooms.
