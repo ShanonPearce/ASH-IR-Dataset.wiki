@@ -35,7 +35,7 @@ The frequency responses of the BRIRs were compensated to minimise spectral disto
 * Subwoofer RIRs from [1] were included in the BRIRs to extend the frequency range and allow for reproduction of low frequencies within the rooms.
 * The transfer function from the listener's headphone to the listener's ear canal has been compensated while taking into consideration the type of headphone used for reproduction of acoustic environments. Circumaural and in-ear headphones were both considered. As circumaural headphones were expected to be used more frequently for binaural reproduction, the BRIRs were equalised for circumaural headphones. 
 
-In addition to the equalised BRIRs, Headphone Compensation Filters (HpCFs) are provided for a range of headphones. The filters can be used to equalise the listener’s headphones to the diffuse field target response. Also included is a filter that can be used to provide compatibility with in-ear headphones. Refer to the [HpCF page](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/HpCFs) for more information.
+In addition to the equalised BRIRs, Headphone Compensation Filters (HpCFs) are provided for a range of headphones. The filters can be used to equalise the listener’s headphones to the diffuse field target response. Also included is a filter that can be used to provide compatibility with in-ear headphones. Refer to the [HpCF page](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Headphone-Compensation-Filters) for more information.
 
 ### References
 [1] G. Vairetti, N. Kaplanis, E. De Sena, S. H. Jensen, S. Bech, M. Moonen, and T. van Waterschoot, “The subwoofer room impulse response database (SUBRIR),” KU Leuven, Tech. Rep., 2016.
