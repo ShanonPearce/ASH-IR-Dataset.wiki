@@ -35,7 +35,7 @@ The BRIRs have been equalised with compensation filters to compensate for undesi
 4.  Room correction was applied to compensate for low frequency room acoustics. 
 5.  Spectral distortions introduced by the pinna during binaural reproduction on headphones were compensated.
 
-The types of headphones used for binaural reproduction were taken into consideration during step 5 to ensure compatibility with different headphone types. Circumaural and in-ear headphones were both considered. As circumaural headphones were expected to be used more frequently for binaural reproduction, the BRIRs were equalised for circumaural headphones. A separate filter is required to provide compatibility with in-ear headphones due to the lack of pinna interaction. A filter for in-ear headphones is included for this purpose.
+The types of headphones used for binaural reproduction were taken into consideration during step 5 to ensure compatibility with different headphone types. Circumaural and in-ear headphones were both considered. As circumaural headphones were expected to be used more frequently for binaural reproduction, the BRIRs were equalised for circumaural headphones. A separate filter is required to provide compatibility with in-ear headphones due to the lack of pinna interaction. A filter for in-ear headphones is provided for this purpose.
 
 In addition to the compensated BRIRs, Headphone Compensation Filters (HpCFs) are provided for a range of headphones. The filters can be used to equalise the listener’s headphones to the diffuse field target response. Refer to the [HpCF page](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Headphone-Compensation-Filters) for more information.
 
