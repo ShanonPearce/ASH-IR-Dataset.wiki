@@ -22,5 +22,5 @@ R16 | Large Broadcast Studio | Neumann KU100 | 15.80 | ±180° | 0° | 1
 R17 | Room HU201 | Individual | 2.20 | ±180°| 0° | 1
 R18 | Rehabilitation Room | KEMAR 45BA (large ears) | 2.00 | ±180°| 0° | 1
 R19 | Coupled Rooms | FABIAN head and torso simulator | 3.97 (P1), 3.01 (P2) | ±45° | 0° | 2
-R20 | Seminar Room, RWTH Aachen | FABIAN head and torso simulator | 5.25 | ±45° | 0° | 1
+R20 | Seminar Room, RWTH Aachen | FABIAN head and torso simulator | 5.25 (P1), 4.00 (P2) | ±45° | 0° | 2
 R21 | Chamber Music Hall |  FABIAN head and torso simulator | 9.94 | ±45° | 0° | 1
