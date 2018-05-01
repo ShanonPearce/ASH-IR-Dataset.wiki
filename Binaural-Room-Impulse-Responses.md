@@ -27,13 +27,13 @@ Azimuth angles between the source and the listener’s head follow the coordinat
 ![Azimuths](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Azimuths.PNG)
 
 ### Frequency Response Compensation
-The BRIRs have been equalised with compensation filters to compensate for undesired spectral distortions in the binaural signal transmission chain and to improve the externalisation and localisation of sounds within the acoustic environments reconstructed by the BRIRs. A brief summary of the equalisation process is provided below:
+The BRIRs have been equalised with compensation filters to compensate for undesired spectral colouration in the binaural signal transmission chain and to improve the externalisation and localisation of sounds within the acoustic environments reconstructed by the BRIRs. A brief summary of the equalisation process is provided below:
 
-1.  Spectral distortions introduced by the loudspeakers and microphones were compensated.
+1.  Spectral colouration introduced by the loudspeakers and microphones was compensated.
 2.  The dummy heads were equalised to a flat diffuse-field frequency response to provide compatibility with diffuse-field equalised headphones. 
 3.  Subwoofer RIRs from [1] were integrated into the BRIRs to extend the frequency range and allow for reproduction of low frequencies within the rooms.
 4.  Room correction was applied to compensate for low frequency room acoustics. 
-5.  Spectral distortions introduced by the pinna during binaural reproduction on headphones were compensated.
+5.  Spectral colouration introduced by the pinna during binaural reproduction on headphones was compensated.
 
 The types of headphones used for binaural reproduction were taken into consideration during step 5 to ensure compatibility with different headphone types. Circumaural and in-ear headphones were both considered. As circumaural headphones were expected to be used more frequently for binaural reproduction, the BRIRs were equalised for circumaural headphones. A separate filter is required to provide compatibility with in-ear headphones due to the lack of pinna interaction. A filter for in-ear headphones is provided for this purpose.
 
