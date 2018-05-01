@@ -37,7 +37,7 @@ The BRIRs have been equalised with compensation filters to compensate for undesi
 
 The types of headphones used for binaural reproduction were taken into consideration during step 5 to ensure compatibility with different headphone types. Circumaural and in-ear headphones were both considered. As circumaural headphones were expected to be used more frequently for binaural reproduction, the BRIRs were equalised for circumaural headphones. A separate filter is required to provide compatibility with in-ear headphones due to the lack of pinna interaction. A filter for in-ear headphones is provided for this purpose.
 
-In addition to the compensated BRIRs, Headphone Compensation Filters (HpCFs) are provided for a range of headphones. The filters can be used to equalise the listener’s headphones to the diffuse field target response. Refer to the [HpCF page](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Headphone-Compensation-Filters) for more information.
+In addition to the compensated BRIRs, Headphone Compensation Filters (HpCFs) are provided for a range of headphones. The filters can be used to equalise the listener’s headphones to the diffuse-field target response. Refer to the [HpCF page](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Headphone-Compensation-Filters) for more information.
 
 ### References
 [1] G. Vairetti, N. Kaplanis, E. De Sena, S. H. Jensen, S. Bech, M. Moonen, and T. van Waterschoot, “The subwoofer room impulse response database (SUBRIR),” KU Leuven, Tech. Rep., 2016.
