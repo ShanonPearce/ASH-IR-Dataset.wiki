@@ -1,6 +1,8 @@
-Listening tests have shown that spectral distortions have the largest impact on the plausibility of binaural simulations [1]. One source of spectral distortions is the headphones used for binaural reproduction. Although diffuse-field calibrated headphones are common, differences in frequency responses of different headphones are considerably large [2][3][4]. Equalisation of individual headphones to the diffuse-field target response is recommended to minimise undesired spectral distortions introduced by the headphones and to remove the differences in frequency responses.
+Research into binaural simulations has shown that spectral colouration has the largest impact on the plausibility of binaural simulations [1]. One source of spectral colouration is the headphones used for binaural reproduction. A common design goal for headphone calibration is the diffuse-field target which minimises spectral colouration of stereo signals on headphones. Binaural measurements that have been diffuse-field equalised will be compatible with these types of headphones. 
 
-This dataset includes headphone compensation filters (HpCFs) for a wide range of commonly used headphones. The filters can be used to equalise the listener’s headphones to the diffuse-field target response and compensate for undesired spectral distortions introduced by the headphones. 
+Although diffuse-field calibrated headphones are common, differences in frequency responses of different headphones are considerably large [2][3][4]. Individual headphone equalisation is therefore recommended to compensate for undesired spectral colouration introduced by the headphones and to remove the differences in frequency responses. As the binaural measurements in this dataset are diffuse-field equalised, headphones should be equalised to the diffuse-field target for compatibility in terms of timbral quality.
+
+This dataset includes headphone compensation filters (HpCFs) for a wide range of commonly used headphones. The filters can be used to equalise individual headphones to the diffuse-field target response and compensate for undesired spectral colouration introduced by the headphones. 
 
 
 ### Headphones
