@@ -39,7 +39,7 @@ As measurements from multiple headphone datasets were sourced to create the HpCF
 
 
 ### Other filters
-A filter for in-ear headphones is also provided. The filter labelled `ASH_HpCF_In_Ear_Compatibility` should be used with in-ear headphones to provide compatibility with the BRIRs.
+A filter for in-ear headphones is also provided. The filter labelled `ASH_HpCF_In-Ear_Headphones_Compatibility` should be used with in-ear headphones to provide compatibility with the BRIRs.
 
 ### Sources of Measurements
 The HpCFs in this dataset above were created using headphone impulse responses and frequency response plots from multiple sources including:
