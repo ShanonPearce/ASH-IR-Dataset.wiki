@@ -11,7 +11,7 @@ R05B | Audio Lab (without absorbers) | KEMAR 45BA (large ears) | 2.50 | ±180°|
 R06 | Seminar Room, TU Ilmenau | KEMAR | 3.35 (P1), 3.00 (P2,P3) | ±180° | 0° | 3
 R07 | Conference Room | KEMAR 45BA | 2.50 | ±180° | 0° | 3
 R08 | Room Spirit | KEMAR 45BA  | 2.00 | ±120° | 0° | 1
-R09 | Adream Laboratory | KEMAR 45BB-4 | 2.50 (P1), 5.30 (P2), 4.50 (P3), 4.80 (P4) | ±180° | -30° to -15° | 4
+R09 | Adream Laboratory | KEMAR 45BB-4 | 2.50 (P1), 5.30 (P2), 4.50 (P3), 4.80 (P4) | ±180° | -30° to 0° | 4
 R10 | Room Auditorium 3 | KEMAR | 4.00 | ±180° | 0° | 1
 R11 | Small Broadcast Studio | Neumann KU100 | 6.94 (P1) | ±180° | 0° | 2
 R12 | Stairway | HMS2 artificial head by HEAD acoustics | 3.00 | ±90° | 0° | 1
@@ -21,6 +21,6 @@ R15 | Seminar Room, University of Surrey | Neutrik Cortex mk.2 HATS | 1.50 | ±9
 R16 | Large Broadcast Studio | Neumann KU100 | 15.80 | ±180° | 0° | 1
 R17 | Room HU201 | Individual | 2.20 | ±180°| 0° | 1
 R18 | Rehabilitation Room | KEMAR 45BA (large ears) | 2.00 | ±180°| 0° | 1
-R19 | Coupled Rooms | FABIAN head and torso simulator | 3.97 (P1), 3.01 (P2) | ±45° | 0° | 2
-R20 | Seminar Room, RWTH Aachen | FABIAN head and torso simulator | 5.25 (P1), 4.00 (P2) | ±45° | 0° | 2
-R21 | Chamber Music Hall |  FABIAN head and torso simulator | 9.94 (P1), 10.00 (P2) | ±45° | 0° | 2
+R19 | Coupled Rooms | FABIAN HATS | 3.97 (P1), 3.01 (P2) | ±45° | 0° | 2
+R20 | Seminar Room, RWTH Aachen | FABIAN HATS | 5.25 (P1), 4.00 (P2) | ±45° | 0° | 2
+R21 | Chamber Music Hall |  FABIAN HATS | 9.94 (P1), 10.00 (P2) | ±45° | 0° | 2
