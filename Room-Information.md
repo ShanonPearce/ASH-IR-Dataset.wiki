@@ -1,6 +1,6 @@
 Descriptions of each of the rooms included in this dataset are provided in the table below. The rooms have been sorted by room ID in ascending order. 
 
-Room ID | Room Name | Room Location | Room Type  | Room Dimensions (m) (l x w x h)  | Reverberation Time (RT60) (s)
+Room ID | Room Name | Room Location | Room Type  | Room Dimensions (m) (l x w x h)  | RT60 (s)
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
 R01 | Room Calypso | TU Berlin | Listening room | 5.00 x 5.50 x 3.00 | 0.170 |
 R02 | Control Room 1 | WDR Broadcast Studios | Control room | 6.85 x 5.48 X 2.47 | 0.232 | 
