@@ -2,17 +2,17 @@ Information about the measurement setups for each of the rooms is provided in th
 
 Room ID | Room Name | Listener Type | Source Distance (m) | Source Azimuth Range | Source Elevation Range | No. of Source + Listener Positions |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
-R01 | Room Calypso | KEMAR 45BA | 2.50 | ±180°| 0° | 1
+R01 | Room Calypso | KEMAR 45BA (large ears) | 2.50 | ±180°| 0° | 1
 R02 | Control Room 1 | Neumann KU100 | 2.80 | ±180°| 0° | 1
 R03 | Listening Room | B&K HATS Type 4100 | 3.10 | ±180°| 0° | 1
 R04 | Control Room 7 | Neumann KU100 | 3.00 | ±180°| 0° | 1
 R05A | Audio Lab (with absorbers) | KEMAR 45BA (large ears) | 2.50 | ±180°| 0° | 1
 R05B | Audio Lab (without absorbers) | KEMAR 45BA (large ears) | 2.50 | ±180°| 0° | 2
 R06 | Seminar Room, TU Ilmenau | KEMAR | 3.35 (P1), 3.00 (P2,P3) | ±180° | 0° | 3
-R07 | Conference Room | KEMAR 45BA | 2.50 | ±180° | 0° | 3
-R08 | Room Spirit | KEMAR 45BA  | 2.00 | ±120° | 0° | 1
+R07 | Conference Room | KEMAR 45BA (large ears) | 2.50 | ±180° | 0° | 3
+R08 | Room Spirit | KEMAR 45BA (large ears)  | 2.00 | ±120° | 0° | 1
 R09 | Adream Laboratory | KEMAR 45BB-4 | 2.50 (P1), 5.30 (P2), 4.50 (P3), 4.80 (P4) | ±180° | -30° to 0° | 4
-R10 | Room Auditorium 3 | KEMAR | 4.00 | ±180° | 0° | 1
+R10 | Room Auditorium 3 | KEMAR 45BA (large ears) | 4.00 | ±180° | 0° | 1
 R11 | Small Broadcast Studio | Neumann KU100 | 6.94 (P1) | ±180° | 0° | 2
 R12 | Stairway | HMS2 artificial head by HEAD acoustics | 3.00 | ±90° | 0° | 1
 R13 | Office | Neutrik Cortex mk.2 HATS | 1.50 | ±90° | 0° | 1
