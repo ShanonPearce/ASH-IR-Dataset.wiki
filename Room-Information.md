@@ -1,6 +1,6 @@
-Descriptions of each of the rooms in this dataset are provided in the table below. The rooms have been sorted by room ID in ascending order. 
+Descriptions of each of the rooms included in this dataset are provided in the table below. The rooms have been sorted by room ID in ascending order. 
 
-Room ID | Room Name | Room Location | Room Type  | Room Dimensions (m) (l x w x h)  | RT60 (s)
+Room ID | Room Name | Room Location | Room Type  | Room Dimensions (m) (l x w x h)  | Reverberation Time (RT60) (s)
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
 R01 | Room Calypso | TU Berlin | Listening room | 5.00 x 5.50 x 3.00 | 0.170 |
 R02 | Control Room 1 | WDR Broadcast Studios | Control room | 6.85 x 5.48 X 2.47 | 0.232 | 
@@ -9,18 +9,18 @@ R04 | Control Room 7 | WDR Broadcast Studios | Control room | 7.26 x 8.26 X 2.90
 R05A | Audio Lab | University of Rostock  | Listening room / audio lab (with absorbers) | 5.00 x 5.75 x 3.00 | 0.369 | 
 R05B | Audio Lab | University of Rostock  | Listening room / audio lab (without absorbers) | 5.00 x 5.75 x 3.00 | 1.107 | 
 R06 | Seminar Room | TU Ilmenau | Seminar room | 5.00 x 5.00 | 0.474 | 
-R07 | Conference Room | TU Ilmenau | Meeting/conference room | 10.31 x 5.76 x 3.10 | 0.575 
-R08 | Room Spirit | TU Berlin | Meeting/conference room | 5.50 x 4.50 | 0.791 
+R07 | Conference Room | TU Ilmenau | Small conference room | 10.31 x 5.76 x 3.10 | 0.575 
+R08 | Room Spirit | TU Berlin | Small meeting room | 5.50 x 4.50 | 0.791 
 R09 | Adream Laboratory | LAAS-CNRS Toulouse | Apartment-like environment / laboratory | N/A | 0.815 
 R10 | Room Auditorium 3 | TU Berlin | Lecture room / auditorium | 10.00 x 9.00 | 0.823 
-R11 | Small Broadcast Studio | WDR Broadcast Studios | Studio | 17.33 x 11.07 x 6.20 | 0.969 
+R11 | Small Broadcast Studio | WDR Broadcast Studios | Small studio | 17.33 x 11.07 x 6.20 | 0.969 
 R12 | Stairway | RWTH Aachen University | Stairway & corridor | N/A | 1.119 
 R13 | Office | University of Surrey | Medium-sized office | 5.72 x 6.64 x 2.30 | 0.298 
-R14 | Classroom | University of Surrey | Medium–small class room | 4.65 x 4.65 X 2.68 | 0.528 
+R14 | Classroom | University of Surrey | Medium–small classroom | 4.65 x 4.65 X 2.68 | 0.528 
 R15 | Seminar Room | University of Surrey | Medium–large sized seminar/presentation space | 8.02 x 8.72 X 4.25 | 0.953 
-R16 | Large Broadcast Studio | WDR Broadcast Studios | Studio | 30.28 x 16.52 x 11.16 | 1.179 
+R16 | Large Broadcast Studio | WDR Broadcast Studios | Large studio | 30.28 x 16.52 x 11.16 | 1.179 
 R17 | Room HU201 | TU Ilmenau | Seminar/presentation room | N/A | 1.052 
-R18 | Rehabilitation Room | TU Ilmenau | Rehabilitation Room | N/A | 0.460 
+R18 | Rehabilitation Room | TU Ilmenau | Room for rehabilitation of hearing diseases | N/A | 0.460 
 R19 | Coupled Rooms | RWTH Aachen | Laboratory & reverberation chamber | N/A | 1.593 
 R20 | Seminar Room | RWTH Aachen | Seminar room | N/A | 1.308 
 R21 | Chamber Music Hall | Konzerthaus, Berlin | Medium-sized chamber music hall | N/A | 1.199
