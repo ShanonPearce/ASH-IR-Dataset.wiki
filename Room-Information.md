@@ -1,4 +1,4 @@
-Descriptions of each of the rooms included in this dataset are provided in the table below. The rooms have been sorted by room ID in ascending order. 
+Information about the rooms included in the dataset is provided in the table below. The rooms have been sorted by room ID in ascending order. 
 
 Room ID | Room Name | Room Location | Room Type  | Room Dimensions (m) (l x w x h)  | RT60 (s)
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
