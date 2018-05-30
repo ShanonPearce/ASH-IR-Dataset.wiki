@@ -34,7 +34,7 @@ The HpCF file names follow the name coding described below:
 
 `ASH_HpCF_<manufacturer>_<headphone_model>_<alternative>.WAV`	
 
-Alternative HpCFs are included for headphones that were measured in multiple datasets, as measurements from multiple headphone datasets were used to create the HpCFs. Alternative HpCFs are indicated by a letter from A to Z in the `alternative` field. Averaged HpCFs are provided for each applicable headphone and are indicated by `Avg` in the `alternative` field. Magnitude response plots are also provided for each HpCF to allow for easy comparison of different alternatives.
+Alternative HpCFs are included for headphones that were measured in multiple datasets, as measurements from multiple headphone datasets were used to create the set of HpCFs. Alternative HpCFs are indicated by a letter from A to Z in the `alternative` field. Averaged HpCFs are provided for each applicable headphone and are indicated by `Avg` in the `alternative` field. Magnitude response plots are also provided for each HpCF to allow for easy comparison of different alternatives.
 
 
 
