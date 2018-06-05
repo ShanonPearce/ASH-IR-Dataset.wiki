@@ -5,12 +5,13 @@ BRIR convolution configuration files have been provided for each room in the dat
 ## Installation steps
 * Download [Equalizer APO](http://sourceforge.net/projects/equalizerapo). 
 * Follow the Equalizer APO [installation tutorial](https://sourceforge.net/p/equalizerapo/wiki/Documentation/#installation-tutorial).
-* Download the latest release of the [ASH Impulse Response Dataset](https://github.com/ShanonPearce/ASH-IR-Dataset/releases/tag/v2.9.1).
+* Download the latest release of the [ASH Impulse Response Dataset](https://github.com/ShanonPearce/ASH-IR-Dataset/releases/latest).
 * Extract the ‘ASH_IR_Dataset’ folder to the following location: `C:\Program Files\EqualizerAPO`.
 
 ## Configuration steps
 * In the configuration editor add a new ‘include’ control to your ‘config.txt’ file.
-* Navigate to the ‘E-APO configs’ folder and select the desired configuration file.
+* Navigate to the ‘E-APO configs’ folder and select the desired BRIR configuration file.
+* Add an additional convolution command to your ‘config.txt’ file and select the desired HpCF WAV file for headphone correction. Alternatively, Include the HpCF convolution template and modify it by selecting the desired HpCF WAV file.
 * Set your sound device's default format to 44100Hz under the properties of your playback device.
 
 Example config.txt in the configuration editor:
