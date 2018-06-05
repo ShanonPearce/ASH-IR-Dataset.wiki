@@ -11,7 +11,7 @@ BRIR convolution configuration files have been provided for each room in the dat
 ## Configuration steps
 * In the configuration editor add a new ‘include’ control to your ‘config.txt’ file.
 * Navigate to the ‘E-APO configs’ folder and select the desired BRIR configuration file.
-* Add an additional convolution command to your ‘config.txt’ file and select the desired HpCF WAV file for headphone correction. Alternatively, Include the HpCF convolution template and modify it by selecting the desired HpCF WAV file.
+* Add an additional convolution command to your ‘config.txt’ file and select the desired HpCF WAV file for headphone correction. Alternatively, include the HpCF convolution template and modify it by selecting the desired HpCF WAV file.
 * Set your sound device's default format to 44100Hz under the properties of your playback device.
 
 Example config.txt in the configuration editor:
