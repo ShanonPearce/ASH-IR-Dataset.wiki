@@ -24,3 +24,4 @@ R18 | Rehabilitation Room | KEMAR 45BA (large ears) | 2.00 | ±180°| 0° | 1
 R19 | Coupled Rooms | FABIAN HATS | 3.97 (P1), 3.01 (P2) | ±45° | 0° | 2
 R20 | Seminar Room, RWTH Aachen | FABIAN HATS | 5.25 (P1), 4.00 (P2) | ±45° | 0° | 2
 R21 | Chamber Music Hall |  FABIAN HATS | 10.00 | ±45° | 0° | 1
+R22 | Large Room |  B&K HATS Type 4100 | N/A | ±180° | 0° | 1
