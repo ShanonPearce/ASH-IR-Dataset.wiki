@@ -38,8 +38,8 @@ Alternative HpCFs are included for headphones that were measured in multiple dat
 
 
 
-### Other filters
-A filter for in-ear headphones is also provided. The filter labelled `ASH_HpCF_In-Ear_Headphones_Compatibility` should be used with in-ear headphones to provide compatibility with the BRIRs.
+### Compatibility Filters
+Filters for compatibility with in-ear and on-ear headphones are provided in the `Compatibility_Filters` folder. The filter labelled `ASH_Compatibility_In-Ear_Headphones` should be used with in-ear headphones and the filter labelled `ASH_Compatibility_On-Ear_Headphones` should be used with on-ear headphones to provide compatibility with the BRIRs.
 
 ### Measurements
 The HpCFs in this dataset above were created using headphone impulse responses and frequency response plots from multiple headphone datasets including:
