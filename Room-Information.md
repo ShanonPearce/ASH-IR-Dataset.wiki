@@ -24,4 +24,6 @@ R18 | Rehabilitation Room | TU Ilmenau | Room for rehabilitation of hearing dise
 R19 | Coupled Rooms | RWTH Aachen | Laboratory & reverberation chamber | N/A | 1.593 
 R20 | Seminar Room | RWTH Aachen | Seminar room | N/A | 1.308 
 R21 | Chamber Music Hall | Konzerthaus, Berlin | Medium-sized chamber music hall | N/A | 1.199
-R22 | Large Room | N/A | Large-sized room (with simulated late reflections) | N/A | 1.155
+R22 | Large Room | N/A | Large-sized room (simulated) | N/A | 1.155
+R23 | Small Room | N/A | Small-sized room (simulated) | N/A | 0.730
+R24 | Seminar Room | TU Berlin | Seminar Room (simulated) | N/A | 0.747
