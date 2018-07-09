@@ -21,7 +21,9 @@ R15 | Seminar Room, University of Surrey | Neutrik Cortex mk.2 HATS | 1.50 | ±9
 R16 | Large Broadcast Studio | Neumann KU100 | 15.80 | ±180° | 0° | 1
 R17 | Room HU201 | Individual | 2.20 | ±180°| 0° | 1
 R18 | Rehabilitation Room | KEMAR 45BA (large ears) | 2.00 | ±180°| 0° | 1
-R19 | Coupled Rooms | FABIAN HATS | 3.01 to 3.97 | ±45° | 0° | 1
+R19 | Coupled Rooms | FABIAN HATS | 3.01, 3.97 | ±45° | 0° | 1
 R20 | Seminar Room, RWTH Aachen | FABIAN HATS | 5.25 (P1), 4.00 (P2) | ±45° | 0° | 2
 R21 | Chamber Music Hall |  FABIAN HATS | 10.00 | ±45° | 0° | 1
 R22 | Large Room |  B&K HATS Type 4100 | N/A | ±180° | 0° | 1
+R23 | Small Room |  KEMAR | N/A | ±180° | 0° | 1
+R24 | Seminar Room, TU Berlin |  KEMAR | 2.50, 3.64 | ±180° | 0° | 1
