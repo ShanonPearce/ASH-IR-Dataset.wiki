@@ -10,7 +10,7 @@ R05A | Audio Lab (with absorbers) | KEMAR 45BA (large ears) | 2.50 | ±180°| 0�
 R05B | Audio Lab (without absorbers) | KEMAR 45BA (large ears) | 2.50 | ±180°| 0° | 1
 R06 | Seminar Room, TU Ilmenau | KEMAR | 3.35 (P1), 3.00 (P2) | ±180° | 0° | 2
 R07 | Conference Room | KEMAR 45BA (large ears) | 2.50 | ±180° | 0° | 2
-R08 | Room Spirit | KEMAR 45BA (large ears)  | 2.00 | ±120° | 0° | 2
+R08 | Room Spirit | KEMAR 45BA (large ears)  | 2.00 | ±120° | 0° | 1
 R09 | Adream Laboratory | KEMAR 45BB-4 | 5.30 (P1), 4.80 (P2) | ±180° | -30° to 0° | 2
 R10 | Room Auditorium 3 | KEMAR 45BA (large ears) | 4.00 | ±180° | 0° | 1
 R11 | Small Broadcast Studio | Neumann KU100 | 6.94 (P1) | ±180° | 0° | 2
