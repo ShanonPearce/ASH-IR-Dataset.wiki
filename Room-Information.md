@@ -27,3 +27,4 @@ R21 | Chamber Music Hall | Konzerthaus, Berlin | Medium-sized chamber music hall
 R22 | Large Room | N/A | Large-sized room (simulated) | N/A | 1.155
 R23 | Small Room | N/A | Small-sized room (simulated) | N/A | 0.730
 R24 | Seminar Room | TU Berlin | Seminar Room (simulated) | N/A | 0.747
+R25 | TV Studio | TU Ilmenau | TV Studio | 19.50 x 11.50 x 5.50 | 0.700
