@@ -130,3 +130,21 @@ L. Aspöck, F. Brinkmann, D. Ackermann, S. Weinzierl, and M. Vorländer,  "GRAS 
 [http://dx.doi.org/10.14279/depositonce-6726](http://dx.doi.org/10.14279/depositonce-6726)
 #### License
 Creative Commons (CC BY-SA 4.0)
+
+## Virtual Rooms
+#### Selected Rooms
+Seminar Room, TU Berlin.
+#### Dataset
+D. Ackermann, M. Ilse, D. Grigoriev, S. Lepa, S. Pelzer, M. Vorländer, and S. Weinzierl, "A Ground Truth on Room Acoustical Analysis and Perception (GRAP)" . depositonce, 25-May-2018.
+#### Digital Object Identifier
+[https://doi.org/10.14279/depositonce-7003](https://doi.org/10.14279/depositonce-7003)
+#### License
+Creative Commons (CC BY-NC-SA 4.0)
+
+## TV Studio, TU Ilmenau
+#### Dataset
+S. Werner, M. Voigt, and F. Klein, “Dataset of measured binaural room impulse responses for use in an position-dynamic auditory augmented reality application”. Zenodo, 26-Jul-2018.
+#### URL
+[https://zenodo.org/record/1321996](https://zenodo.org/record/1321996)
+#### License
+Creative Commons (CC BY-NC 4.0)
