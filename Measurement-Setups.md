@@ -11,7 +11,7 @@ R05B | Audio Lab (without absorbers) | KEMAR 45BA (large ears) | 2.50 | ±180°|
 R06 | Seminar Room, TU Ilmenau | KEMAR | 3.35 (P1), 3.00 (P2) | ±180° | 0° | 2
 R07 | Conference Room | KEMAR 45BA (large ears) | 2.50 | ±180° | 0° | 2
 R08 | Room Spirit | KEMAR 45BA (large ears)  | 2.00 | ±120° | 0° | 1
-R09 | Adream Laboratory | KEMAR 45BB-4 | 5.30 (P1), 4.80 (P2) | ±180° | -30° to 0° | 2
+R09 | Adream Laboratory | KEMAR 45BB-4 | 5.30 (P1), 4.80 (P2) | ±180° | 0° | 2
 R10 | Room Auditorium 3 | KEMAR 45BA (large ears) | 4.00 | ±180° | 0° | 1
 R11 | Small Broadcast Studio | Neumann KU100 | 6.94 (P1) | ±180° | 0° | 2
 R12 | Stairway | HMS2 artificial head by HEAD acoustics | 3.00 | ±90° | 0° | 1
@@ -27,3 +27,4 @@ R21 | Chamber Music Hall |  FABIAN HATS | 10.00 | ±45° | 0° | 1
 R22 | Large Room |  B&K HATS Type 4100 | N/A | ±180° | 0° | 1
 R23 | Small Room |  KEMAR | N/A | ±180° | 0° | 1
 R24 | Seminar Room, TU Berlin |  KEMAR | 2.50, 3.64 | ±180° | 0° | 1
+R25 | TV Studio |  KEMAR | 6.25 | ±180° | 0° | 1
