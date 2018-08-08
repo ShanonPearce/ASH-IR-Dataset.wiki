@@ -16,3 +16,4 @@ Adream Laboratory, LAAS-CNRS Toulouse | ![Adream Laboratory](https://github.com/
 Coupled Rooms, RWTH Aachen | ![Coupled Rooms, RWTH Aachen](https://github.com/ShanonPearce/ASH-IR-Dataset/blob/master/Images/Rooms/Coupled_Rooms_RWTH_Aachen.jpg)
 Seminar Room, RWTH Aachen | ![Coupled Rooms, RWTH Aachen](https://github.com/ShanonPearce/ASH-IR-Dataset/blob/master/Images/Rooms/Seminar_Room_RWTH_Aachen.jpg)
 Chamber Music Hall, Konzerthaus Berlin | ![Chamber Music Hall, Konzerthaus Berlin](https://github.com/ShanonPearce/ASH-IR-Dataset/blob/master/Images/Rooms/Chamber_Music_Hall_Konzerthaus_Berlin.jpg)
+TV Studio, TU Ilmenau | ![TV Studio, TU Ilmenau](https://github.com/ShanonPearce/ASH-IR-Dataset/blob/master/Images/Rooms/TV_Studio_TU_Ilmenau.jpg)
