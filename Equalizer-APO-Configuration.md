@@ -9,7 +9,7 @@ BRIR convolution configuration files have been provided for each room in the dat
 * Extract the `ASH_IR_Dataset` folder to the following location: `C:\Program Files\EqualizerAPO`.
 
 ## Configuration steps
-* In the configuration editor, add a `Preamp` filter to your `config.txt` file to reduce clipping from the BRIRs.
+* In the configuration editor, add a `Preamp` to your `config.txt` file to reduce clipping from the BRIRs.
 * Add a new `Include` control to your `config.txt` file then navigate to the `E-APO_Configs` folder and select the desired BRIR configuration file.
 * Add an additional convolution command to your `config.txt` file and select the desired HpCF WAV file for headphone correction. Alternatively, include the HpCF convolution template and modify it by selecting the desired HpCF WAV file. Note that the order of the convolution is not important.
 * Set your sound device's default format to 44100Hz under the properties of your playback device. In Windows 10 this setting can be found in `Settings -> System -> Sound -> Sound control panel` or `Settings -> System -> Sound -> Device properties`.
