@@ -1,6 +1,6 @@
 Information about the measurement setups for each of the rooms is provided in the table below. The rooms have been sorted by room ID in ascending order. 
 
-Room ID | Room Name | Listener | Source Distance (m) | Source Azimuth Range | Source Elevation Range | No. of Source + Listener Positions |
+Room ID | Room name | Listener | Source distance (m) | Source azimuth range | Source elevation range | No. of sets of positions |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
 R01 | Room Calypso | KEMAR 45BA with large ears | 2.50 | ±180°| 0° | 1
 R02 | Control Room 1 | Neumann KU100 | 2.80 | ±180°| 0° | 1
