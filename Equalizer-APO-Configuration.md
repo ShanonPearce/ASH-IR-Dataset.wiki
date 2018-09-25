@@ -1,5 +1,5 @@
 
-This impulse response dataset can be used with Equalizer APO, an Audio Processing Object (APO) for Windows featuring convolution capabilities. On this page, instructions on how to configure Equalizer APO to use the impulse responses for the purposes of headphone correction and room simulation are provided. 
+This impulse response dataset can be used with Equalizer APO, an Audio Processing Object (APO) for Windows featuring convolution capabilities. On this page, instructions on how to configure Equalizer APO to use the impulse responses for headphone correction and room simulation are provided. 
 
 ## Installation steps
 1. Download [Equalizer APO](http://sourceforge.net/projects/equalizerapo). 
