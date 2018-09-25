@@ -1,5 +1,5 @@
 
-Room Name | Photo |
+Room name | Photo |
 ------------- | ------------- |
 Room Calypso, TU Berlin | ![Room Calypso, TU Berlin](https://github.com/ShanonPearce/ASH-IR-Dataset/blob/master/Images/Rooms/Room_Calypso_TU_Berlin.jpg)
 Listening Room, University of Salford | ![Listening Room, University of Salford](https://github.com/ShanonPearce/ASH-IR-Dataset/blob/master/Images/Rooms/Listening_Room_University_of_Salford.jpg)
