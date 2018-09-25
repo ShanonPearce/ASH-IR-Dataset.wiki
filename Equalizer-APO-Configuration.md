@@ -1,6 +1,5 @@
 
-The dataset can be used with Equalizer APO, an Audio Processing Object (APO) for Windows featuring convolution capabilities. 
-BRIR convolution configuration files have been provided for each room in the dataset and for a range of speaker configurations. Configurations for HPCF convolution have also been provided. Simply include any of these in your ‘config.txt’ configuration file.
+This impulse response dataset can be used with Equalizer APO, an Audio Processing Object (APO) for Windows featuring convolution capabilities. On this page, instructions on how to configure Equalizer APO to use the impulse responses for the purposes of headphone correction and room simulation are provided. 
 
 ## Installation steps
 1. Download [Equalizer APO](http://sourceforge.net/projects/equalizerapo). 
@@ -10,10 +9,12 @@ BRIR convolution configuration files have been provided for each room in the dat
   
 
 ## Configuration steps
-* In the configuration editor, add a `Preamp` to your `config.txt` file to reduce any clipping that may result from the convolution. The dB value required varies depending on the speaker configuration and HpCF selected. The analysis panel may be used to identify potential clipping. Alternatively, the [Peace interface](https://sourceforge.net/projects/peace-equalizer-apo-extension/) may be used to adjust pre-amplification as it offers automatic clipping prevention. 
-* Add a new `Include` control to your `config.txt` file then navigate to the `E-APO_Configs` folder and select a BRIR convolution configuration file for room simulation.
-* Add a new convolution command to your `config.txt` file then navigate to the `HpCFs` folder and select the desired HpCF WAV file for headphone correction. Alternatively, include the HpCF convolution template and modify it by selecting the desired HpCF WAV file. 
-* Set your sound device's default format to 44100Hz under the properties of your playback device. In Windows 10 this setting can be found in `Settings -> System -> Sound -> Sound control panel` or `Settings -> System -> Sound -> Device properties`.
+1. In the configuration editor, add a `Preamp` to your `config.txt` file to reduce any clipping that may result from the convolution. The dB value required varies depending on the speaker configuration and HpCF selected. The analysis panel may be used to identify potential clipping. Alternatively, the [Peace interface](https://sourceforge.net/projects/peace-equalizer-apo-extension/) may be used to adjust pre-amplification as it offers automatic clipping prevention. 
+2. Add a new `Include` control to your `config.txt` file, then navigate to the `E-APO_Configs` folder and select a BRIR convolution configuration file for room simulation. For convenience, a set of BRIR convolution configuration files have been included in the dataset for each room and for a range of speaker configurations.
+3. Add a new convolution command to your `config.txt` file, then navigate to the `HpCFs` folder and select the desired HpCF WAV file for headphone correction. Refer to the [HpCF page](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Headphone-Compensation-Filters) for more information. 
+4. A compatibility filter may also be required if you are using in-ear or on-ear headphones. In this case, add a new convolution command, then navigate to the `Compatibility_Filters` folder and select the WAV file for your headphone type. Note that a compatibility filter is not required for circumaural (over-ear) headphones. 
+5. Alternatively for steps 3 and 4, include a HpCF convolution template and modify it by selecting the desired HpCF WAV file. 
+6. Set your sound device's default format to 44100Hz under the properties of your playback device. In Windows 10 this setting can be found in `Settings -> System -> Sound -> Sound control panel` or `Settings -> System -> Sound -> Device properties`.
 
 Example config.txt in the configuration editor:
 ![Example config.txt in the configuration editor](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/E-APO%20Example.PNG)
@@ -26,4 +27,4 @@ Example config.txt in the configuration editor:
 
 * The provided configuration files must be located within the `C:\Program Files\EqualizerAPO` directory for the files to be read by the configuration editor. Ensure that the impulse responses are at the correct relative path.
 
-* The convolution and pre-amplification commands can be placed in any order as the order is not important.
+* The convolution and pre-amplification commands can be placed in any order.
