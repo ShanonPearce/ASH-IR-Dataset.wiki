@@ -7,7 +7,7 @@ R02 | Control Room 1 | WDR Broadcast Studios | Control room | 6.85 x 5.48 X 2.47
 R03 | Listening Room | University of Salford | Listening room | 5.80 x 6.60 X 2.70 | 0.261 | 
 R04 | Control Room 7 | WDR Broadcast Studios | Control room | 7.26 x 8.26 X 2.90 | 0.266 | 
 R05A | Audio Lab | University of Rostock  | Listening room / audio lab (with absorbers) | 5.00 x 5.75 x 3.00 | 0.369 | 
-R05B | Audio Lab | University of Rostock  | Listening room / audio lab (without absorbers) | 5.00 x 5.75 x 3.00 | 1.107 | 
+R05B | Audio Lab | University of Rostock  | Listening room / audio lab (without absorbers) | 5.00 x 5.75 x 3.00 | 0.949 | 
 R06 | Seminar Room | TU Ilmenau | Seminar room | 5.00 x 5.00 | 0.474 | 
 R07 | Conference Room | TU Ilmenau | Small conference room | 10.31 x 5.76 x 3.10 | 0.575 
 R08 | Room Spirit | TU Berlin | Small meeting room | 5.50 x 4.50 | 0.791 
