@@ -15,7 +15,7 @@ The HpCFs are minimum-phase FIRs with a filter length of 1024.
 The HpCFs are provided as single channel WAV files with a sampling rate of 44100Hz and a bit depth of 24 bits per sample.
 
 ### Usage
-The HpCFs can be used to correct the frequency response of headphones through HpCF convolution. This requires IR Convolution software such as Equalizer APO. 
+The HpCFs can be used to correct the frequency response of headphones by convolving an audio stream with a HpCF. This requires IR Convolution software such as Equalizer APO. 
 
 An example Equalizer APO configuration is provided below:
 
