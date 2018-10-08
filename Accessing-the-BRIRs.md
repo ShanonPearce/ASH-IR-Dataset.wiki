@@ -1,4 +1,4 @@
-The information provided on this page can be used to access the BRIRs in the dataset.
+This page includes information that can be used to access the BRIRs in the dataset.
 
 ### Format
 The BRIRs are provided as 2 channel WAV files with a sampling rate of 44100Hz and a bit depth of 24 bits per sample.
