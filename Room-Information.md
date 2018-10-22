@@ -26,7 +26,7 @@ R20 | Seminar Room | RWTH Aachen | Seminar room | N/A | 1.308
 R21 | Chamber Music Hall | Konzerthaus, Berlin | Medium-sized chamber music hall | N/A | 1.199
 R22 | Large Room | N/A | Large-sized virtual room | N/A | 0.930
 R23 | Small Room A | N/A | Small-sized virtual room | N/A | 0.623
-R24 | Seminar Room | Room HFT616, TU Berlin | Seminar Room (virtual) | N/A | 0.692
+R24 | Seminar Room | Room HFT616, TU Berlin | virtual seminar room | N/A | 0.692
 R25 | TV Studio | TU Ilmenau | TV Studio | 19.50 x 11.50 x 5.50 | 0.700
 R26 | Small Room B | N/A | Small-sized virtual room | N/A | 0.641
 R27 | Lecture Room | N/A | Virtual lecture room | N/A | 0.754
