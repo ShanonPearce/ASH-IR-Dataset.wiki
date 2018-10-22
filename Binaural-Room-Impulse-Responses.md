@@ -2,7 +2,7 @@ Binaural room impulse responses (BRIRs) are measurements that capture the spectr
 
 ![Listening Room, University of Salford](https://github.com/ShanonPearce/ASH-IR-Dataset/blob/master/Images/Rooms/Listening_Room_University_of_Salford.jpg)
 
-Example BRIR measurement setup.
+Example BRIR measurement setup
 
 ### Audio Spatialisation for Headphones - BRIRs
 
