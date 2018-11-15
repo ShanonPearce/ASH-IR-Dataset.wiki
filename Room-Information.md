@@ -30,4 +30,4 @@ R24 | Seminar Room | Room HFT616, TU Berlin | Virtual seminar room | N/A | 0.692
 R25 | TV Studio | TU Ilmenau | TV Studio | 19.50 x 11.50 x 5.50 | 0.700
 R26 | Small Room B | N/A | Small-sized virtual room | N/A | 0.641
 R27 | Lecture Room | N/A | Virtual lecture room | N/A | 0.754
-R28 | Small Room C | N/A | Small-sized virtual room | N/A | 0.719
+R28 | Small Room C | N/A | Small-sized virtual room | N/A | 0.676
