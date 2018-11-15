@@ -25,8 +25,9 @@ R19 | Coupled Rooms | FABIAN HATS |  3.97 (L), 3.01 (R) | ±45° | 0° | 1
 R20 | Seminar Room, RWTH Aachen | FABIAN HATS | 5.25 (P1), 4.00 (P2) | ±45° | 0° | 2
 R21 | Chamber Music Hall | FABIAN HATS | 10.00 | ±45° | 0° | 1
 R22 | Large Room | KEMAR DB-4004 with normal ears | 5.08 (P1), 9.67 (P2)  | ±180° | 0° | 2
-R23 | Small Room A | Neumann KU100 | N/A | ±180° | 0° | 1
+R23 | Small Room A | Neumann KU100 | 5.00 | ±180° | 0° | 1
 R24 | Seminar Room, TU Berlin | KEMAR DB-4004 with normal ears | 3.07 | ±180° | 0° | 1
 R25 | TV Studio | KEMAR | 6.25 | ±180° | 0° | 1
 R26 | Small Room B | KEMAR DB-4004 with normal ears | 4.12 | ±180° | 0° | 1
 R27 | Lecture Room | Neumann KU100 | 6.08 | ±120° | 0° | 1
+R28 | Small Room C | Neumann KU100 | N/A | ±180° | 0° | 1
