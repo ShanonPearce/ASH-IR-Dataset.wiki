@@ -13,7 +13,7 @@ The file names follow the name coding described below:
 
 Field  | Range | Description
 ------------- | ------------- | -------------
-Room_ID  | From R01 to R28 | Room ID number sorted by date added to the dataset. Refer to the [Room Information page](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Room-Information) for room names and room IDs.
+Room_ID  | From R01 to R29 | Room ID number sorted by date added to the dataset. Refer to the [Room Information page](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Room-Information) for room names and room IDs.
 Position_ID  | From P1 to P2 | The ID number of each set of source and listener positions. Some rooms include multiple positional configurations. Refer to the [Measurement Setups page](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Measurement-Setups) for more information.
 Elevation | E0 | Elevation angle between source and listener in degrees. 0 corresponds to a point at the same level as the listener.
 Azimuth | From A-180 to A180 | Azimuth angle between the source and listener in degrees. Refer to the coordinate system below.
