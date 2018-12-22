@@ -30,5 +30,6 @@ R24 | Seminar Room, TU Berlin | KEMAR DB-4004 with normal ears | 3.07 | ±180° 
 R25 | TV Studio | KEMAR | 6.25 | ±180° | 0° | 1
 R26 | Small Room B | KEMAR DB-4004 with normal ears | 4.12 | ±180° | 0° | 1
 R27 | Lecture Room | Neumann KU100 | 6.08 | ±120° | 0° | 1
-R28 | Small Room C | Neumann KU100 | N/A | ±180° | 0° | 1
+R28 | Small Room C | Neumann KU100 | 5.07 | ±180° | 0° | 1
 R29 | Studio A | Neumann KU100 | 7.55 | ±180° | 0° | 1
+R30 | Small Room D | B&K HATS Type 4100 | N/A | ±180° | 0° | 1
