@@ -32,17 +32,17 @@ HpCF convolution templates for Equalizer APO are also provided in the dataset.
 
 The HpCF file names follow the name coding described below: 
 
-`ASH_HpCF_<manufacturer>_<headphone_model>_<alternative>.WAV`	
+`HpCF_<manufacturer>_<headphone_model>_<alternative>.WAV`	
 
 Alternative HpCFs are included for headphones that were measured in multiple datasets, as measurements from multiple headphone datasets were used to create the set of HpCFs. Alternative HpCFs are indicated by a letter from A to Z in the `alternative` field. Averaged HpCFs are provided for each applicable headphone and are indicated by `Avg` in the `alternative` field. Magnitude response plots are also provided for each HpCF to allow for easy comparison of different alternatives.
 
 
 
 ### Compatibility Filters
-Filters for compatibility with in-ear and on-ear headphones are provided in the `Compatibility_Filters` folder. The filter labelled `ASH_Compatibility_In-Ear_Headphones` should be used with in-ear headphones and the filter labelled `ASH_Compatibility_On-Ear_Headphones` should be used with on-ear headphones to provide compatibility with the BRIRs. Note that a compatibility filter is not required for circumaural (over-ear) headphones as the BRIRs in this dataset are already compatible with circumaural headphones.
+Filters for compatibility with in-ear and on-ear headphones are provided in the `Compatibility_Filters` folder. The filter labelled `Compatibility_In-Ear_Headphones` should be used with in-ear headphones and the filter labelled `Compatibility_On-Ear_Headphones` should be used with on-ear headphones to provide compatibility with the BRIRs. Note that a compatibility filter is not required for circumaural (over-ear) headphones as the BRIRs in this dataset are already compatible with circumaural headphones.
 
 ### Additional Filters
-The filter labelled `ASH_HpCF_Improved_Diffuse-Field_EQ` is provided for all headphones as an optional improvement to the diffuse-field equalisation provided by the individual HpCFs. The filter is located in the `HpCFs\Additional_Filters` folder.  
+The filter labelled `Improved_Diffuse-Field_EQ` is provided for all headphones as an optional improvement to the diffuse-field equalisation provided by the individual HpCFs. The filter is located in the `HpCFs\Additional_Filters` folder.  
 
 ### Measurements
 The HpCFs in this dataset above were created using headphone impulse responses and frequency response plots from multiple headphone datasets including:
