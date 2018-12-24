@@ -27,4 +27,4 @@ Example config.txt in the configuration editor:
 
 * The provided configuration files must be located within the `C:\Program Files\EqualizerAPO` directory for the files to be read by the configuration editor. Ensure that the impulse responses are at the correct relative path.
 
-* The convolution and pre-amplification commands can be placed in any order.
+* The convolution, pre-amplification and include commands can be placed in any order.
