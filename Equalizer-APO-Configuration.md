@@ -5,7 +5,7 @@ This impulse response dataset can be used with Equalizer APO, an Audio Processin
 1. Download [Equalizer APO](http://sourceforge.net/projects/equalizerapo). 
 2. Follow the Equalizer APO [installation tutorial](https://sourceforge.net/p/equalizerapo/wiki/Documentation/#installation-tutorial).
 3. Download the latest release of the [ASH Impulse Response Dataset](https://github.com/ShanonPearce/ASH-IR-Dataset/releases/latest).
-4. Extract the `ASH_IR_Dataset` folder to the Equalizer APO installation path. The default location is: `C:\Program Files\EqualizerAPO`.
+4. Extract the `ASH-IR-Dataset` folder to the Equalizer APO installation path. The default location is: `C:\Program Files\EqualizerAPO`.
   
 
 ## Configuration steps
@@ -27,4 +27,4 @@ Example config.txt in the configuration editor:
 
 * The provided configuration files must be located within the `C:\Program Files\EqualizerAPO` directory for the files to be read by the configuration editor. Ensure that the impulse responses are at the correct relative path.
 
-* The convolution, pre-amplification and include commands can be placed in any order.
+* The convolution, pre-amplification, and include commands can be placed in any order.
