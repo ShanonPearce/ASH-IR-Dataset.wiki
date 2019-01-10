@@ -34,3 +34,4 @@ R28 | Small Room C | Neumann KU100 | 5.07 | ±180° | 0° | 1
 R29 | Studio A | FABIAN HATS | 7.55 | ±180° | 0° | 1
 R30 | Small Room D | B&K HATS Type 4100 | N/A | ±180° | 0° | 1
 R31 | Studio B | Neumann KU100 | 5.93 | ±180° | 0° | 1
+R32 | Concert Hall | Neumann KU100 | N/A | ±135° | 0° | 1
