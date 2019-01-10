@@ -148,3 +148,13 @@ S. Werner, M. Voigt, and F. Klein, “Dataset of measured binaural room impulse 
 [https://zenodo.org/record/1321996](https://zenodo.org/record/1321996)
 #### License
 Creative Commons (CC BY-NC 4.0)
+
+## Promenadikeskus Concert Hall - Pori, Finland
+#### Room 
+Concert Hall.
+#### Dataset
+J. Merimaa, T. Peltonen, and T. Lokki, “Concert Hall Impulse Responses — Pori, Finland”. Helsinki University of Technology (TKK), 2005.
+#### URL
+[http://legacy.spa.aalto.fi/projects/poririrs/](http://legacy.spa.aalto.fi/projects/poririrs/)
+#### License
+Copyright ©2005 by Helsinki University of Technology (TKK)
