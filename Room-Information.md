@@ -1,4 +1,4 @@
-Information about the rooms included in the dataset is provided in the table below. The rooms have been sorted by room ID in ascending order. 
+Information about the rooms included in the dataset is provided in the table below. The rooms have been sorted by room ID. 
 
 Room ID | Room name | Room location | Room type  | Room dimensions (m) (l x w x h)  | RT60 (s)
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
@@ -7,7 +7,7 @@ R02 | Control Room 1 | WDR Broadcast Studios | Control room | 6.85 x 5.48 X 2.47
 R03 | Listening Room | University of Salford | Listening room | 5.80 x 6.60 X 2.70 | 0.261 | 
 R04 | Control Room 7 | WDR Broadcast Studios | Control room | 7.26 x 8.26 X 2.90 | 0.266 | 
 R05A | Audio Lab | University of Rostock  | Listening room / audio lab (with absorbers) | 5.00 x 5.75 x 3.00 | 0.369 | 
-R05B | Audio Lab | University of Rostock  | Listening room / audio lab (without absorbers) | 5.00 x 5.75 x 3.00 | 0.824 | 
+R05B | Audio Lab | University of Rostock  | Listening room / audio lab (without absorbers) | 5.00 x 5.75 x 3.00 | 0.825 | 
 R06 | Seminar Room | TU Ilmenau | Seminar room | 5.00 x 5.00 | 0.474 | 
 R07 | Conference Room | TU Ilmenau | Small conference room | 10.31 x 5.76 x 3.10 | 0.575 
 R08 | Room Spirit | TU Berlin | Small meeting room | 5.50 x 4.50 | 0.791 
@@ -19,7 +19,7 @@ R13 | Office | University of Surrey | Medium-sized office | 5.72 x 6.64 x 2.30 |
 R14 | Classroom | University of Surrey | Medium–small classroom | 4.65 x 4.65 X 2.68 | 0.528 
 R15 | Seminar Room | University of Surrey | Medium–large sized seminar/presentation space | 8.02 x 8.72 X 4.25 | 0.953 
 R16 | Large Broadcast Studio | WDR Broadcast Studios | Large studio | 30.28 x 16.52 x 11.16 | 1.179 
-R17 | Room HU201 | TU Ilmenau | Seminar/presentation room | N/A | 1.052 
+R17 | Room HU201 | TU Ilmenau | Seminar/presentation room | N/A | 0.726
 R18 | Rehabilitation Room | TU Ilmenau | Room for rehabilitation of hearing diseases | N/A | 0.460 
 R19 | Coupled Rooms | RWTH Aachen | Laboratory & reverberation chamber | N/A | 1.593 
 R20 | Seminar Room | RWTH Aachen | Seminar room | N/A | 1.308 
