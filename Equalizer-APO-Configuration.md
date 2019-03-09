@@ -1,5 +1,5 @@
 
-This impulse response dataset can be used with Equalizer APO, an Audio Processing Object (APO) for Windows featuring convolution capabilities. On this page, instructions on how to configure Equalizer APO to use the impulse responses for headphone correction and room simulation are provided. 
+This impulse response dataset can be used with Equalizer APO, an Audio Processing Object (APO) for Windows featuring convolution capabilities. Instructions on how to configure Equalizer APO to use the impulse responses for headphone correction and room simulation are provided below. 
 
 ## Installation steps
 1. Download [Equalizer APO](http://sourceforge.net/projects/equalizerapo). 
@@ -23,7 +23,7 @@ Example config.txt in the configuration editor:
 ## Troubleshooting
 * The BRIRs and HpCFs have been sampled at 44100Hz so the sample rate of the playback device must be set to 44100Hz. The sample rate of the device must match the sample rate of the file.
 
-* If your audio device does not support a 7.1 surround channel configuration, a virtual audio device such as [VB-Audio Virtual Cable](https://www.vb-audio.com/Cable/index.htm) or [Voicemeeter](https://www.vb-audio.com/Voicemeeter/index.htm) can be used for audio processing in place of your regular audio playback device. Equalizer APO can be installed on the virtual audio device which can be configured for 7.1 audio and the output can be sent to your regular audio playback device.
+* If your audio device does not support a 7.1 surround channel configuration, a virtual audio device such as [VB-Audio Virtual Cable](https://www.vb-audio.com/Cable/index.htm) or [Voicemeeter](https://www.vb-audio.com/Voicemeeter/index.htm) can be used for audio processing in place of your regular audio playback device. Equalizer APO can be installed on the virtual audio device which can be configured for 7.1 audio, and the output of the virtual audio device can be sent to your regular audio playback device.
 
 * The provided configuration files must be located within the `C:\Program Files\EqualizerAPO` directory for the files to be read by the configuration editor. Ensure that the impulse responses are at the correct relative path.
 
