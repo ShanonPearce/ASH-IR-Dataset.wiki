@@ -31,8 +31,9 @@ R25 | TV Studio | TU Ilmenau | TV Studio | 19.50 x 11.50 x 5.50 | 0.700
 R26 | Small Room B | N/A | Small-sized virtual room | N/A | 0.641
 R27 | Lecture Room | N/A | Virtual lecture room | N/A | 0.754
 R28 | Small Room C | N/A | Small-sized virtual room | N/A | 0.676
-R29 | Studio A | N/A | Virtual studio | N/A | 0.694
+R29 | Studio A | N/A | Small-sized virtual studio | N/A | 0.694
 R30 | Small Room D | N/A | Small-sized virtual room | N/A | 0.665
-R31 | Studio B | N/A | Virtual studio | N/A | 0.680
+R31 | Studio B | N/A | Small-sized virtual studio | N/A | 0.680
 R32 | Concert Hall | Promenadikeskus, Pori | Concert Hall (with reduced reverberation) | 33.00 x 23.00 x 15.00 | 0.764
-R33 | Studio C | N/A | Virtual studio | N/A | 0.682
+R33 | Studio C | N/A | Small-sized virtual studio | N/A | 0.682
+R34 | Studio D | N/A | Small-sized virtual studio | N/A | 0.707
