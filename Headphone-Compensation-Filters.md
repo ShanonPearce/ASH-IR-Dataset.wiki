@@ -22,7 +22,7 @@ An example Equalizer APO configuration is provided below:
 ```
 Channel: all
 
-Convolution: ..\HpCFs\ASH_HpCF_<selected_headphone>.wav
+Convolution: ..\HpCFs\HpCF_<selected_headphone>.wav
 ```
 
 
@@ -48,8 +48,8 @@ The filter labelled `Improved_Diffuse-Field_EQ` in the `HpCFs\Additional_Filters
 The HpCFs in this dataset above were created using headphone impulse responses and frequency response plots from multiple headphone datasets including:
 * [The FABIAN head-related transfer function database](http://dx.doi.org/10.14279/depositonce-5718)
 * [Spherical Far-Field HRIR Compilation of the Neumann KU100](http://audiogroup.web.th-koeln.de/ku100hrir.html)
-* Various online headphone measurement databases
-* Personal measurements
+* Various online headphone measurement databases including: [InnerFidelity.com](https://www.innerfidelity.com/headphone-measurements), [headphone.com](https://www.headphone.com/), and [diyaudioheaven](https://diyaudioheaven.wordpress.com/headphones/measurements/).
+* Personal headphone measurements
 
 ### References
 
