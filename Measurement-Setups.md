@@ -38,3 +38,4 @@ R32 | Concert Hall | B&K HATS Type 4053 | N/A | ±135° | 0° | 1
 R33 | Studio C | Neumann KU100 | 6.48 | ±180° | 0° | 1
 R34 | Studio D | Neumann KU100 | 5.69 | ±180° | 0° | 1
 R35 | Small Room E | Neumann KU100 | 2.97 | ±180° | 0° | 1
+R36 | Studio E | Neumann KU100 | 3.82 | ±180° | 0° | 1
