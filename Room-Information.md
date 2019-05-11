@@ -1,4 +1,4 @@
-Information about the rooms included in the dataset is provided in the table below. The rooms have been sorted by room ID. 
+A summary of the rooms included in the dataset is provided in the table below. The rooms have been sorted by room ID. 
 
 Room ID | Room name | Room location | Room type  | Room dimensions (m) (l x w x h)  | RT60 (s)
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
@@ -26,7 +26,7 @@ R20 | Seminar Room | RWTH Aachen | Seminar room | N/A | 1.308
 R21 | Chamber Music Hall | Konzerthaus, Berlin | Medium-sized chamber music hall | N/A | 1.199
 R22 | Large Room | N/A | Large-sized virtual room | N/A | 0.930
 R23 | Small Room A | N/A | Small-sized virtual room | N/A | 0.623
-R24 | Seminar Room | Room HFT616, TU Berlin | Virtual seminar room | N/A | 0.692
+R24 | Seminar Room | Room HFT616, TU Berlin | Virtual seminar room | N/A | 0.475
 R25 | TV Studio | TU Ilmenau | TV Studio | 19.50 x 11.50 x 5.50 | 0.700
 R26 | Small Room B | N/A | Small-sized virtual room | N/A | 0.641
 R27 | Lecture Room | N/A | Virtual lecture room | N/A | 0.754
@@ -38,3 +38,4 @@ R32 | Concert Hall | Promenadikeskus, Pori | Concert Hall (with reduced reverber
 R33 | Studio C | N/A | Small-sized virtual studio | N/A | 0.682
 R34 | Studio D | N/A | Small-sized virtual studio | N/A | 0.707
 R35 | Small Room E | N/A | Small-sized virtual room | N/A | 0.668
+R36 | Studio E | N/A | Small-sized virtual studio | N/A | 0.667 
