@@ -28,3 +28,13 @@ Example config.txt in the configuration editor:
 * The provided configuration files must be located within the `C:\Program Files\EqualizerAPO` directory for the files to be read by the configuration editor. Ensure that the impulse responses are at the correct relative path.
 
 * The convolution, pre-amplification, and include commands can be placed in any order.
+
+* To assist with pre-amplification, the table below lists the approximate gains that the various IRs in the dataset apply to the low frequencies:
+
+IR | Approximate gain
+------------- | -------------
+BRIRs (2.0 configuration) | 18dB
+BRIRs (5.1 configuration) | 27dB
+HpCFs | -6dB
+In-ear headphones compatibility filter | -4dB
+On-ear headphones compatibility filter | -2dB
