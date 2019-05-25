@@ -9,7 +9,7 @@ R04 | Control Room 7 | Neumann KU100 | 3.00 | ±180°| 0° | 1
 R05A | Audio Lab (with absorbers) | KEMAR 45BA with large ears | 2.50 | ±180°| 0° | 1
 R05B | Audio Lab (without absorbers) | KEMAR 45BA with large ears | 2.50 | ±180°| 0° | 1
 R06 | Seminar Room, TU Ilmenau | KEMAR | 3.35 (P1), 3.00 (P2) | ±180° | 0° | 2
-R07 | Conference Room | KEMAR 45BA with large ears | 2.50 | ±180° | 0° | 2
+R07 | Conference Room | KEMAR 45BA with large ears (P1,P2) and small ears (P3) | 2.50 | ±180° | 0° | 3
 R08 | Room Spirit | KEMAR 45BA with large ears  | 2.00 | ±120° | 0° | 1
 R09 | Adream Laboratory | KEMAR 45BB-4 | 5.30 (P1), 4.80 (P2) | ±180° | 0° | 2
 R10 | Room Auditorium 3 | KEMAR 45BA with large ears | 4.00 | ±180° | 0° | 1
@@ -29,7 +29,7 @@ R23 | Small Room A | Neumann KU100 | 5.00 | ±180° | 0° | 1
 R24 | Seminar Room, TU Berlin | KEMAR DB-4004 with normal ears | 3.07 | ±180° | 0° | 1
 R25 | TV Studio | KEMAR | 6.25 | ±180° | 0° | 1
 R26 | Small Room B | KEMAR DB-4004 with normal ears | 4.12 | ±180° | 0° | 1
-R27 | Lecture Room | Neumann KU100 | 6.08 | ±120° | 0° | 1
+R27 | Lecture Room A | Neumann KU100 | 6.08 | ±120° | 0° | 1
 R28 | Small Room C | Neumann KU100 | 5.07 | ±180° | 0° | 1
 R29 | Studio A | FABIAN HATS | 7.55 | ±180° | 0° | 1
 R30 | Small Room D | B&K HATS Type 4100 | N/A | ±180° | 0° | 1
@@ -39,3 +39,4 @@ R33 | Studio C | Neumann KU100 | 6.48 | ±180° | 0° | 1
 R34 | Studio D | Neumann KU100 | 5.69 | ±180° | 0° | 1
 R35 | Small Room E | Neumann KU100 | 2.97 | ±180° | 0° | 1
 R36 | Studio E | Neumann KU100 | 3.82 | ±180° | 0° | 1
+R37 | Lecture Room B | Neumann KU100 | 3.99 | ±180° | 0° | 1
