@@ -42,7 +42,9 @@ Alternative HpCFs are included for headphones that were measured in multiple dat
 Filters for compatibility with in-ear and on-ear headphones are provided in the `Compatibility_Filters` folder. The filter labelled `Compatibility_In-Ear_Headphones` should be used with in-ear headphones and the filter labelled `Compatibility_On-Ear_Headphones` should be used with on-ear headphones to provide compatibility with the BRIRs. Note that a compatibility filter is not required for circumaural (over-ear) headphones as the BRIRs in this dataset have already been made compatible with circumaural headphones.
 
 ### Additional Filters
-The filter labelled `Improved_Diffuse-Field_EQ` in the `HpCFs\Additional_Filters` folder is provided for all headphones as an optional improvement to the diffuse-field equalisation target. The filter can be used together with any of the individual HpCFs by adding an additional 'convolution' command in Equalizer APO and navigating to the filter.   
+The filter labelled `Improved_Diffuse-Field_EQ` in the `HpCFs\Additional_Filters` folder is provided for all headphones as an optional improvement to the diffuse-field equalisation target. The filter can be used together with any of the individual HpCFs by adding an additional 'convolution' command in Equalizer APO and navigating to the filter.  
+
+The filter labelled `Diffue-Field_EQ_for_In-Ear_Headphones` is a generalised equalisation filter that is suitable for use with in-ear headphones that are not diffuse-field calibrated. 
 
 ### Measurements
 The HpCFs in this dataset above were created using headphone impulse responses and frequency response plots from multiple headphone datasets including:
