@@ -34,7 +34,7 @@ The HpCF file names follow the name coding described below:
 
 `HpCF_<manufacturer>_<headphone_model>_<alternative>.WAV`	
 
-Alternative HpCFs are included for headphones that were measured in multiple datasets, as measurements from multiple headphone datasets were used to create the set of HpCFs. Alternative HpCFs are indicated by a letter from A to Z in the `alternative` field. Averaged HpCFs are provided for each applicable headphone and are indicated by `Avg` in the `alternative` field. Magnitude response plots are also provided for each HpCF to allow for easy comparison of different alternatives.
+Alternative HpCFs are included for many headphones that were measured in multiple datasets and are indicated by a letter from A to Z in the `alternative` field. Averaged HpCFs are provided for each applicable headphone and are indicated by `Avg` in the `alternative` field. Magnitude response plots are also provided for each HpCF to allow for easy comparison of different alternatives.
 
 
 
@@ -47,7 +47,7 @@ The filter labelled `Improved_Diffuse-Field_EQ` in the `HpCFs\Additional_Filters
 The filter labelled `Diffue-Field_EQ_for_In-Ear_Headphones` is a generalised equalisation filter that is suitable for use with in-ear headphones that are not diffuse-field calibrated. 
 
 ### Measurements
-The HpCFs in this dataset above were created using headphone impulse responses and frequency response plots from multiple headphone datasets including:
+The HpCFs in this dataset were created using headphone impulse responses and frequency response plots from multiple headphone datasets including:
 * [The FABIAN head-related transfer function database](http://dx.doi.org/10.14279/depositonce-5718)
 * [Spherical Far-Field HRIR Compilation of the Neumann KU100](http://audiogroup.web.th-koeln.de/ku100hrir.html)
 * Various online headphone measurement databases including: [InnerFidelity.com](https://www.innerfidelity.com/headphone-measurements), [headphone.com](https://www.headphone.com/), and [diyaudioheaven](https://diyaudioheaven.wordpress.com/headphones/measurements/).
