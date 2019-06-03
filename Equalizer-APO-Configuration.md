@@ -29,7 +29,7 @@ Example config.txt in the configuration editor:
 
 * The convolution, pre-amplification, and include commands can be placed in any order.
 
-* To assist with pre-amplification, the table below lists the approximate gains that the various IRs in the dataset apply to the low frequencies:
+* To assist with pre-amplification, the table below lists the approximate gains that the various IRs in the dataset apply to the low frequencies, which is the region where clipping is most likely to occur.
 
 IR | Approximate gain
 ------------- | -------------
@@ -38,3 +38,4 @@ BRIRs (5.1 configuration) | 27dB
 HpCFs | -6dB
 In-ear headphones compatibility filter | -4dB
 On-ear headphones compatibility filter | -2dB
+Improved Diffuse-Field EQ filter | 0dB
