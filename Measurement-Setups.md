@@ -32,7 +32,7 @@ R26 | Small Room B | KEMAR DB-4004 with normal ears | 4.12 | ±180° | 0° | 1
 R27 | Lecture Room A | Neumann KU100 | 6.08 | ±120° | 0° | 1
 R28 | Small Room C | Neumann KU100 | 5.07 | ±180° | 0° | 1
 R29 | Studio A | FABIAN HATS | 7.55 | ±180° | 0° | 1
-R30 | Small Room D | B&K HATS Type 4100 | N/A | ±180° | 0° | 1
+R30 | Small Room D | B&K HATS Type 4100 | 3.00 | ±180° | 0° | 1
 R31 | Studio B | Neumann KU100 | 5.93 | ±180° | 0° | 1
 R32 | Concert Hall | B&K HATS Type 4053 | N/A | ±135° | 0° | 1
 R33 | Studio C | Neumann KU100 | 6.48 | ±180° | 0° | 1
@@ -40,4 +40,4 @@ R34 | Studio D | Neumann KU100 | 5.69 | ±180° | 0° | 1
 R35 | Small Room E | Neumann KU100 | 2.97 | ±180° | 0° | 1
 R36 | Studio E | Neumann KU100 | 3.82 | ±180° | 0° | 1
 R37 | Lecture Room B | Neumann KU100 | 3.99 | ±180° | 0° | 1
-R38 | Small Room F | FABIAN HATS | 3.74 | ±180° | 0° | 1
+R38 | Small Room F | FABIAN HATS | 3.55 | ±180° | 0° | 1
