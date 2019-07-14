@@ -21,9 +21,9 @@ R15 | Seminar Room, University of Surrey | Neutrik Cortex mk.2 HATS | 1.50 | ±9
 R16 | Large Broadcast Studio | Neumann KU100 | 15.80 | ±180° | 0° | 1
 R17 | Room HU201 | Individual listener | 2.20 | ±180°| 0° | 1
 R18 | Rehabilitation Room | KEMAR 45BA with large ears | 2.00 | ±180°| 0° | 1
-R19 | Coupled Rooms | FABIAN HATS |  3.97 (L), 3.01 (R) | ±45° | 0° | 1
-R20 | Seminar Room, RWTH Aachen | FABIAN HATS | 5.25 (P1), 4.00 (P2) | ±45° | 0° | 2
-R21 | Chamber Music Hall | FABIAN HATS | 10.00 | ±45° | 0° | 1
+R19 | Coupled Rooms | Fabian HATS |  3.97 (L), 3.01 (R) | ±45° | 0° | 1
+R20 | Seminar Room, RWTH Aachen | Fabian HATS | 5.25 (P1), 4.00 (P2) | ±45° | 0° | 2
+R21 | Chamber Music Hall | Fabian HATS | 10.00 | ±45° | 0° | 1
 R22 | Large Room | KEMAR DB-4004 with normal ears | 5.08 (P1), 9.67 (P2)  | ±180° | 0° | 2
 R23 | Small Room A | Neumann KU100 | 5.00 | ±180° | 0° | 1
 R24 | Seminar Room, TU Berlin | KEMAR DB-4004 with normal ears | 3.07 | ±180° | 0° | 1
@@ -31,7 +31,7 @@ R25 | TV Studio | KEMAR | 6.25 | ±180° | 0° | 1
 R26 | Small Room B | KEMAR DB-4004 with normal ears | 4.12 | ±180° | 0° | 1
 R27 | Lecture Room A | Neumann KU100 | 6.08 | ±120° | 0° | 1
 R28 | Small Room C | Neumann KU100 | 5.07 | ±180° | 0° | 1
-R29 | Studio A | FABIAN HATS | 7.55 | ±180° | 0° | 1
+R29 | Studio A | Fabian HATS | 7.55 | ±180° | 0° | 1
 R30 | Small Room D | B&K HATS Type 4100 | 3.00 | ±180° | 0° | 1
 R31 | Studio B | Neumann KU100 | 5.93 | ±180° | 0° | 1
 R32 | Concert Hall | B&K HATS Type 4053 | N/A | ±135° | 0° | 1
@@ -40,4 +40,5 @@ R34 | Studio D | Neumann KU100 | 5.69 | ±180° | 0° | 1
 R35 | Small Room E | Neumann KU100 | 2.97 | ±180° | 0° | 1
 R36 | Studio E | Neumann KU100 | 3.82 | ±180° | 0° | 1
 R37 | Lecture Room B | Neumann KU100 | 3.99 | ±180° | 0° | 1
-R38 | Small Room F | FABIAN HATS | 3.55 | ±180° | 0° | 1
+R38 | Small Room F | Fabian HATS | 3.55 | ±180° | 0° | 1
+R39 | Small Room G | Fabian HATS | 3.25 | ±180° | 0° | 1
