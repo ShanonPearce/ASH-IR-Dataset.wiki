@@ -33,8 +33,10 @@ Example config.txt in the configuration editor:
 
 IR | Approximate gain
 ------------- | -------------
-BRIRs (2.0 configuration) | 18dB
-BRIRs (5.1 configuration) | 27dB
+BRIRs (2.0 configuration) | +18dB
+BRIRs (5.1 configuration) | +27dB
+BRIRs (7.1 configuration with 2.0 audio stream) | +18dB
+BRIRs (7.1 configuration with 7.1 audio stream) | +31dB
 HpCFs | -6dB
 In-ear headphones compatibility filter | -4dB
 On-ear headphones compatibility filter | -2dB
