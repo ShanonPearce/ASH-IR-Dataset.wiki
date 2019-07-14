@@ -1,4 +1,4 @@
-A summary of the rooms included in the dataset is provided in the table below. The rooms have been sorted by room ID. 
+A summary of the rooms that are included in the dataset is provided in the table below. The rooms have been sorted by room ID. 
 
 Room ID | Room name | Room location | Room type  | Room dimensions (m) (l x w x h)  | RT60 (s)
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
