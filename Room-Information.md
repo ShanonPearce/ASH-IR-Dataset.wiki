@@ -41,3 +41,4 @@ R35 | Small Room E | N/A | Small-sized virtual room | N/A | 0.668
 R36 | Studio E | N/A | Small-sized virtual studio | N/A | 0.667 
 R37 | Lecture Room B | N/A | Virtual lecture room | N/A | 0.567
 R38 | Small Room F | N/A | Small-sized virtual room | N/A | 0.427
+R38 | Small Room G | N/A | Small-sized virtual room | N/A | 0.418
