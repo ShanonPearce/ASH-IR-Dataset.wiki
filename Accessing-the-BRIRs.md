@@ -13,12 +13,12 @@ The file names follow the name coding described below:
 
 Field  | Range | Description
 ------------- | ------------- | -------------
-Room_ID  | From R01 to R38 | Room ID number sorted by date added to the dataset. Refer to the [Room Information page](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Room-Information) for room names and room IDs.
+Room_ID  | From R01 to R39 | Room ID number sorted by date added to the dataset. Refer to the [Room Information page](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Room-Information) for room names and room IDs.
 Position_ID  | From P1 to P3 | The ID number of each set of source and listener positions. Some rooms include multiple positional configurations. Refer to the [Measurement Setups page](https://github.com/ShanonPearce/ASH-IR-Dataset/wiki/Measurement-Setups) for more information.
 Elevation | E0 | Elevation angle between source and listener in degrees. 0 corresponds to a point at the same level as the listener.
 Azimuth | From A-179 to A180 | Azimuth angle between the source and listener in degrees. Refer to the coordinate system below.
 
-A set of alternative BRIRs with reduced reverberation is available for a selection of rooms from the dataset including: R08 (room spirit), R14 (classroom), R17 (room HU201), R19 (coupled rooms), R22P1 (large room), R23, R26, R28, R30, and R35 (small rooms). The approximate RT60 reverberation time for this set of BRIRs is 350ms.
+A set of alternative BRIRs with reduced reverberation is available for a selection of rooms from the dataset including: R08 (room spirit), R14 (classroom), R17 (room HU201), R19 (coupled rooms), R22P1 (large room), R05B (Audio Lab), and R21(Chamber Music Hall). The approximate RT60 reverberation times for this set of BRIRs range from 350ms to 400ms.
 
 The alternative BRIRs can be identified by the modified name coding:
 
