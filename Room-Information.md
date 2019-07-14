@@ -9,7 +9,7 @@ R04 | Control Room 7 | WDR Broadcast Studios | Control room | 7.26 x 8.26 X 2.90
 R05A | Audio Lab | University of Rostock  | Listening room / audio lab (with absorbers) | 5.00 x 5.75 x 3.00 | 0.369 | 
 R05B | Audio Lab | University of Rostock  | Listening room / audio lab (without absorbers) | 5.00 x 5.75 x 3.00 | 0.825 | 
 R06 | Seminar Room | TU Ilmenau | Seminar room | 5.00 x 5.00 | 0.474 | 
-R07 | Conference Room | TU Ilmenau | Small conference room | 10.31 x 5.76 x 3.10 | 0.575 
+R07 | Conference Room | TU Ilmenau | Small conference room | 10.31 x 5.76 x 3.10 | 0.411 
 R08 | Room Spirit | TU Berlin | Small meeting room | 5.50 x 4.50 | 0.791 
 R09 | Adream Laboratory | LAAS-CNRS Toulouse | Apartment-like environment / laboratory | N/A | 0.815 
 R10 | Room Auditorium 3 | TU Berlin | Lecture room / auditorium | 10.00 x 9.00 | 0.823 
