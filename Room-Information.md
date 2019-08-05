@@ -39,6 +39,6 @@ R33 | Studio C | N/A | Small-sized virtual studio | N/A | 0.682
 R34 | Studio D | N/A | Small-sized virtual studio | N/A | 0.707
 R35 | Small Room E | N/A | Small-sized virtual room | N/A | 0.350
 R36 | Studio E | N/A | Small-sized virtual studio | N/A | 0.667 
-R37 | Lecture Room B | N/A | Virtual lecture room | N/A | 0.567
+R37 | Lecture Room B | N/A | Virtual lecture room | N/A | 0.476
 R38 | Small Room F | N/A | Small-sized virtual room | N/A | 0.427
 R39 | Small Room G | N/A | Small-sized virtual room | N/A | 0.418
