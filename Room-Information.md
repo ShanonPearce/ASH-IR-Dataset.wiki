@@ -16,7 +16,7 @@ R10 | Room Auditorium 3 | TU Berlin | Lecture room / auditorium | 10.00 x 9.00 |
 R11 | Small Broadcast Studio | WDR Broadcast Studios | Small studio | 17.33 x 11.07 x 6.20 | 0.969 
 R12 | Stairway | RWTH Aachen University | Stairway & corridor | N/A | 1.119 
 R13 | Office | University of Surrey | Medium-sized office | 5.72 x 6.64 x 2.30 | 0.298 
-R14 | Classroom | University of Surrey | Medium–small classroom | 4.65 x 4.65 X 2.68 | 0.528 
+R14 | Classroom | University of Surrey | Medium–small classroom | 4.65 x 4.65 X 2.68 | 0.350 
 R15 | Seminar Room | University of Surrey | Medium–large sized seminar/presentation space | 8.02 x 8.72 X 4.25 | 0.953 
 R16 | Large Broadcast Studio | WDR Broadcast Studios | Large studio | 30.28 x 16.52 x 11.16 | 1.179 
 R17 | Room HU201 | TU Ilmenau | Seminar/presentation room | N/A | 0.726
