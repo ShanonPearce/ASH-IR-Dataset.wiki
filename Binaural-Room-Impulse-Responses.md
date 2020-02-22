@@ -15,13 +15,13 @@ This dataset includes a set of BRIRs that were derived from a range of freely av
 ### Frequency Response Compensation
 One of the main features of this dataset is that the BRIRs have been equalised with compensation filters to compensate for undesired spectral colouration in the binaural signal transmission chain and to improve the externalisation and localisation of sounds within the acoustic environments reconstructed by the BRIRs. The main sources of colouration in the binaural signal chain include the loudspeakers, microphones, dummy heads, and low frequency room acoustics during binaural measurement; and the listener's headphones and ears during binaural reproduction. Each of these sources of colouration were taken into consideration during equalisation. 
 
-Additionally, as the frequency ranges of the source BRIRs were limited by the loudspeakers used during measurement, subwoofer room impulse responses (RIRs) from the SUBRIR database [2] were integrated into the BRIRs to extend the frequency ranges and allow for reproduction of low frequencies within the rooms. 
+Additionally, as the frequency ranges of the source BRIRs were limited by the loudspeakers used during measurement, subwoofer room impulse responses (RIRs) from the SUBRIR database [2] were combined with sets of BRIRs to create generalised low frequency BRIRs which were integrated back into the BRIRs to extend the frequency ranges and allow for reproduction of low frequencies within the rooms. 
 
 A brief summary of the frequency response compensation process is provided below:
 
 1.  Spectral colouration introduced by the loudspeakers and microphones was compensated.
 2.  The dummy heads were equalised to a flat diffuse-field frequency response to provide compatibility with diffuse-field equalised headphones. 
-3.  Subwoofer RIRs were integrated into the BRIRs to extend the frequency ranges and allow for reproduction of low frequencies within the rooms.
+3.  Low frequency BRIRs were integrated into the (frequency-limited) BRIRs to extend the frequency ranges and allow for reproduction of low frequencies within the rooms.
 4.  Room correction was applied to compensate for low frequency room acoustics. 
 5.  Spectral colouration introduced by the pinna during binaural reproduction on headphones was compensated.
 
