@@ -17,6 +17,8 @@ One of the main features of this dataset is that the BRIRs have been equalised w
 
 Additionally, as the frequency ranges of the source BRIRs were limited by the loudspeakers used during measurement, subwoofer room impulse responses (RIRs) from the SUBRIR database [2] were combined with sets of BRIRs to create generalised low frequency BRIRs which were integrated back into the BRIRs to extend the frequency ranges and allow for high quality reproduction of low frequencies within the rooms. 
 
+Reverberation times and group delays have also been reduced through windowing and filtering methods in some rooms containing excessive reverberation in an effort to improve the acoustics of the rooms. 
+
 A brief summary of the frequency response compensation process is provided below:
 
 1.  Spectral colouration introduced by the loudspeakers and microphones was compensated.
@@ -24,6 +26,7 @@ A brief summary of the frequency response compensation process is provided below
 3.  Low frequency BRIRs were integrated into the (frequency-limited) BRIRs to extend the frequency ranges and allow for high quality reproduction of low frequencies within the rooms.
 4.  Room correction was applied to compensate for low frequency room acoustics. 
 5.  Spectral colouration introduced by the pinna during binaural reproduction on headphones was compensated.
+6.  Reverberation times and group delays have been reduced in some rooms containing excessive reverberation.
 
 The types of headphones used for binaural reproduction were taken into consideration during step 5 to ensure compatibility with different headphone types. Circumaural (over-ear), Supra-aural (on-ear), and in-ear headphones were all considered. As circumaural headphones were expected to be used more frequently for binaural reproduction, the BRIRs were equalised for circumaural headphones. Separate filters are required to provide compatibility with in-ear and on-ear headphones due to differences in pinna interaction. Filters for compatibility with in-ear and on-ear headphones can be found in the `Compatibility_Filters` folder.
 
