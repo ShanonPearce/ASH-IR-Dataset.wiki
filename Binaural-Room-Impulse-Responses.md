@@ -23,7 +23,7 @@ A brief summary of the frequency response compensation process is provided below
 
 1.  Spectral colouration introduced by the loudspeakers and microphones was compensated.
 2.  The dummy heads were equalised to a flat diffuse-field frequency response to provide compatibility with diffuse-field equalised headphones. 
-3.  Low frequency BRIRs were integrated into the (frequency-limited) BRIRs to extend the frequency ranges and allow for high quality reproduction of low frequencies within the rooms.
+3.  Low frequency BRIRs were integrated into the frequency-limited BRIRs to extend the frequency ranges and allow for high quality reproduction of low frequencies within the rooms.
 4.  Room correction was applied to compensate for low frequency room acoustics. 
 5.  Spectral colouration introduced by the pinna during binaural reproduction on headphones was compensated.
 6.  Reverberation times and group delays have been reduced in some rooms containing excessive reverberation.
