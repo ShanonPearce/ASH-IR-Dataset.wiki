@@ -25,7 +25,7 @@ Example config.txt in the configuration editor:
 
 * If your audio device does not support a 7.1 surround channel configuration, a virtual audio device such as [VB-Audio Virtual Cable](https://www.vb-audio.com/Cable/index.htm) or [Voicemeeter](https://www.vb-audio.com/Voicemeeter/index.htm) can be used for audio processing in place of your regular audio playback device. Equalizer APO can be installed on the virtual audio device which can be configured for 7.1 audio, and the output of the virtual audio device can be sent to your regular audio playback device.
 
-* The 'E-APO_Configs' folder and the 'BRIRs' folder should be located within the same folder to ensure that the BRIRs are at the correct relative path for the files to be read by the E-APO configurations.
+* Ensure that the BRIRs are at the correct relative path. The 'E-APO_Configs' folder and the 'BRIRs' folder must be located within the same folder for the files to be read by the E-APO configurations.
 
 * The convolution, pre-amplification, and include commands can be placed in any order.
 
