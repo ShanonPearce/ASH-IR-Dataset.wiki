@@ -34,7 +34,7 @@ R28 | Small Room C | N/A | Small-sized virtual room | N/A | 0.350
 R29 | Studio A | N/A | Small-sized virtual studio | N/A | 0.694
 R30 | Small Room D | N/A | Small-sized virtual room | N/A | 0.350
 R31 | Studio B | N/A | Small-sized virtual studio | N/A | 0.680
-R32 | Concert Hall | Promenadikeskus, Pori | Concert Hall (with reduced reverberation) | 33.00 x 23.00 x 15.00 | 0.764
+R32 | Concert Hall | Promenadikeskus, Pori | Concert Hall (with reduced reverberation) | 33.00 x 23.00 x 15.00 | 0.407
 R33 | Studio C | N/A | Small-sized virtual studio | N/A | 0.682
 R34 | Studio D | N/A | Small-sized virtual studio | N/A | 0.707
 R35 | Small Room E | N/A | Small-sized virtual room | N/A | 0.350
