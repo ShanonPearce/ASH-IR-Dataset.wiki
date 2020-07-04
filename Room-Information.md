@@ -12,7 +12,7 @@ R06 | Seminar Room | TU Ilmenau | Seminar room | 5.00 x 5.00 | 0.474 |
 R07 | Conference Room | TU Ilmenau | Small conference room | 10.31 x 5.76 x 3.10 | 0.411 
 R08 | Room Spirit | TU Berlin | Small meeting room | 5.50 x 4.50 | 0.791 
 R09 | Adream Laboratory | LAAS-CNRS Toulouse | Apartment-like environment / laboratory | N/A | 0.815 
-R10 | Room Auditorium 3 | TU Berlin | Lecture room / auditorium | 10.00 x 9.00 | 0.823 
+R10 | Room Auditorium 3 | TU Berlin | Lecture room / auditorium | 10.00 x 9.00 | 0.464
 R11 | Small Broadcast Studio | WDR Broadcast Studios | Small studio | 17.33 x 11.07 x 6.20 | 0.969 
 R12 | Stairway | RWTH Aachen University | Stairway & corridor | N/A | 1.119 
 R13 | Office | University of Surrey | Medium-sized office | 5.72 x 6.64 x 2.30 | 0.298 
