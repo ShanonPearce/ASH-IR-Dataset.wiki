@@ -23,16 +23,6 @@ Thirdly, room correction was applied to compensate for poor room acoustics. The 
 
 Finally, as the frequency ranges of the source BRIRs were limited by the loudspeakers used during measurement, subwoofer room impulse responses (RIRs) from the SUBRIR database [2] were combined with sets of BRIRs to create generalised low frequency BRIRs which were integrated back into the BRIRs to extend the frequency ranges and allow for high quality reproduction of low frequencies within the rooms. 
 
-A brief summary of the frequency response compensation process is provided below:
-
-1.  Spectral colouration introduced by the loudspeakers and microphones was compensated.
-2.  The dummy heads were equalised to a flat diffuse-field frequency response to provide compatibility with diffuse-field equalised headphones. 
-3.  Spectral colouration introduced by the pinna during binaural reproduction on headphones was compensated.
-4.  Room correction was applied to compensate for low frequency room acoustics. 
-5.  Reverberation times have been reduced in some rooms containing excessive reverberation.
-6.  Low frequency BRIRs were integrated into the frequency-limited BRIRs to extend the frequency ranges and allow for high quality reproduction of low frequencies within the rooms.
-
-
 
 
 
