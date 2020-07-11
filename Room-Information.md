@@ -19,7 +19,7 @@ R13 | Office | University of Surrey | Medium-sized office | 5.72 x 6.64 x 2.30 |
 R14 | Classroom | University of Surrey | Medium–small classroom | 4.65 x 4.65 X 2.68 | 0.350 
 R15 | Seminar Room | University of Surrey | Medium–large sized seminar/presentation space | 8.02 x 8.72 X 4.25 | 0.953 
 R16 | Large Broadcast Studio | WDR Broadcast Studios | Large studio | 30.28 x 16.52 x 11.16 | 1.179 
-R17 | Room HU201 | TU Ilmenau | Seminar/presentation room | N/A | 0.726
+R17 | Room HU201 | TU Ilmenau | Seminar/presentation room (with reduced reverberation) | N/A | 0.393
 R18 | Rehabilitation Room | TU Ilmenau | Room for rehabilitation of hearing diseases | N/A | 0.460 
 R19 | Coupled Rooms | RWTH Aachen | Laboratory & reverberation chamber | N/A | 1.593 
 R20 | Seminar Room | RWTH Aachen | Seminar room | N/A | 1.308 
