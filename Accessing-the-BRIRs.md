@@ -18,7 +18,7 @@ Position_ID  | From P1 to P3 | The ID number of each set of source and listener 
 Elevation | E0 | Elevation angle between source and listener in degrees. 0 corresponds to a point at the same level as the listener.
 Azimuth | From A-179 to A180 | Azimuth angle between the source and listener in degrees. Refer to the coordinate system below.
 
-A set of alternative BRIRs with reduced reverberation times are provided for a selection of rooms from the dataset including: R05B (Audio Lab), R08 (room spirit), R17 (room HU201), R19 (coupled rooms), R20 (Seminar Room RWTH Aachen), R21(Chamber Music Hall), and R22P1 (large room). The approximate RT60 reverberation times for this set of BRIRs range from 350ms to 400ms.
+A set of alternative BRIRs with reduced reverberation times are provided for a selection of rooms from the dataset including: R05B (Audio Lab), R08 (room spirit), R19 (coupled rooms), R20 (Seminar Room RWTH Aachen), R21(Chamber Music Hall), and R22P1 (large room). The approximate RT60 reverberation times for this set of BRIRs range from 350ms to 400ms.
 
 The alternative BRIRs can be identified by the modified name coding:
 
