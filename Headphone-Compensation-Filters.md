@@ -48,6 +48,8 @@ The filter labelled `Improved_Diffuse-Field_EQ` in the `HpCFs\Additional_Filters
 
 The filter labelled `Diffuse-Field_EQ_for_In-Ear_Headphones` is a generalised equalisation filter that is suitable for use with in-ear headphones that are not diffuse-field calibrated. 
 
+The filter labelled `Room_Target_Inverse` is an inverse filter that can be used to remove the smooth downward slope that was applied to the rooms. This filter is recommended for headphones that are calibrated to the Harman target curve or for users intending to apply their own preferred room target curve.
+
 ### Measurements
 The HpCFs in this dataset were created using headphone impulse responses and frequency response plots from multiple headphone datasets including:
 * [The FABIAN head-related transfer function database](http://dx.doi.org/10.14279/depositonce-5718)
