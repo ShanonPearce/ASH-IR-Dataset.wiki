@@ -4,7 +4,7 @@ Binaural room impulse responses (BRIRs) are measurements that capture the spectr
 
 Figure 1: BRIR measurements taken at the University of Salford’s ITU-R BS.1116-1 compliant listening room [1]
 
-One key application of BRIRs is the synthesis of spatial audio over headphones; convolution of an audio signal with a BRIR converts the audio to that which would be heard by the listener if it had been played at the source location. This process can be repeated for all channels in the audio signal and their respective source locations in the room to create spatial surround sound on headphones.
+One key application of BRIRs is the synthesis of spatial audio over headphones. Convolution of an audio signal with a BRIR converts the audio to that which would be heard by the listener if it had been played at the source location. This process can be repeated for all channels in the audio signal and their respective source locations in the room to create spatial surround sound on headphones.
 
 ### Audio Spatialisation for Headphones - BRIRs
 
