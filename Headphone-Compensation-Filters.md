@@ -28,9 +28,7 @@ Convolution: ..\HpCFs\HpCF_<selected_headphone>.wav
 
 HpCF convolution templates for Equalizer APO are also provided in the dataset.
 
-### Name Coding
-
-The HpCF file names follow the name coding described below: 
+### Naming Convention
 
 `HpCF_<manufacturer>_<headphone_model>_<alternative>.WAV`	
 
