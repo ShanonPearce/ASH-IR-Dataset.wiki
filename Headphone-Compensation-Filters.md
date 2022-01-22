@@ -50,7 +50,7 @@ The filter labelled `Room_Target_Inverse` is an inverse filter that can be used 
 The HpCFs in this dataset were created using headphone impulse responses and frequency response plots sourced from multiple headphone datasets including:
 * [The FABIAN head-related transfer function database](http://dx.doi.org/10.14279/depositonce-5718)
 * [Spherical Far-Field HRIR Compilation of the Neumann KU100](http://audiogroup.web.th-koeln.de/ku100hrir.html)
-* Various online headphone measurement databases including: [InnerFidelity.com](https://www.innerfidelity.com/headphone-measurements), [headphone.com](https://www.headphone.com/), and [diyaudioheaven](https://diyaudioheaven.wordpress.com/headphones/measurements/).
+* Online headphone measurement databases including: [InnerFidelity.com](https://www.innerfidelity.com/headphone-measurements), [headphone.com](https://www.headphone.com/), and [diyaudioheaven](https://diyaudioheaven.wordpress.com/headphones/measurements/).
 * Personal headphone measurements
 
 ### References
