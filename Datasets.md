@@ -9,7 +9,7 @@ H. Wierstorf,  “Binaural room impulse responses of a 5.0 surround setup for di
 #### License
 Creative Commons (CC BY 4.0)
 
-## Multiple Rooms, WDR Broadcast Studios 
+## WDR Broadcast Studios 
 #### Rooms
 Control Room 1, Control Room 7, Small Broadcast Studio, and Large Broadcast Studio.
 #### Dataset
@@ -91,7 +91,7 @@ Creative Commons  (CC BY 4.0)
 #### License
 © 2009 RWTH Aachen University
 
-## Multiple Rooms, University of Surrey
+## University of Surrey
 #### Rooms
 Office, Classroom, and Seminar Room.
 #### Dataset
@@ -121,7 +121,7 @@ Impulse used for Spatial Listening with Hearing Implants", 142nd AES Convention 
 #### License
 Creative Commons (CC BY-NC 4.0)
 
-## Multiple Rooms, RWTH Aachen and TU Berlin
+## RWTH Aachen and TU Berlin
 #### Rooms
 Coupled Rooms, Seminar Room, and Chamber Music Hall.
 #### Dataset
