@@ -2,6 +2,10 @@
 The BRIRs provided in this dataset were derived from a range of publicly available BRIR datasets. Details of each of the datasets can be found by clicking the links provided below. 
 
 ## Room Calypso, TU Berlin
+
+![Room Calypso, TU Berlin](https://github.com/ShanonPearce/ASH-IR-Dataset/blob/master/Images/Rooms/Room_Calypso_TU_Berlin.jpg)
+
+
 #### Dataset
 H. Wierstorf,  “Binaural room impulse responses of a 5.0 surround setup for different listening positions”. Zenodo, 14-Oct-2016.
 #### Digital Object Identifier
@@ -12,6 +16,7 @@ Creative Commons (CC BY 4.0)
 ## WDR Broadcast Studios 
 #### Rooms
 Control Room 1, Control Room 7, Small Broadcast Studio, and Large Broadcast Studio.
+
 #### Dataset
 P. Stade, B. Bernschütz and M. Rühl, "A Spatial Audio Impulse Response Compilation Captured at the WDR Broadcast Studios", in 27th Tonmeistertagung – VDT International Convention, Cologne, 2012.
 #### URL
@@ -20,6 +25,9 @@ P. Stade, B. Bernschütz and M. Rühl, "A Spatial Audio Impulse Response Compila
 Creative Commons  (CC BY-SA 3.0)
 
 ## Listening Room, University of Salford
+
+![Listening Room, University of Salford](https://github.com/ShanonPearce/ASH-IR-Dataset/blob/master/Images/Rooms/Listening_Room_University_of_Salford.jpg)
+
 #### Dataset
 F. Melchior, D. Marston, C. Pike, D. Satongar and Y. Lam,  “The Salford BBC Spatially-sampled Binaural Room Impulse Response dataset“. University of Salford, 26 Feb 2014.
 #### URI
@@ -29,6 +37,9 @@ Creative Commons (CC BY-NC-SA 4.0)
 
 
 ## Audio Lab, University of Rostock
+
+![Audio Lab, University of Rostock](https://github.com/ShanonPearce/ASH-IR-Dataset/blob/master/Images/Rooms/Audio_Lab_University_of_Rostock.jpg)
+
 #### Dataset
 V. Erbes, M. Geier, S. Weinzierl, and S. Spors, "Single-channel and binaural room impulse responses of a 64-channel loudspeaker array for different room conﬁgurations". depositonce, 21-Apr-2015
 #### Digital Object Identifier
@@ -48,6 +59,9 @@ Creative Commons  (CC BY-NC 4.0)
 
 
 ## Conference Room, TU Ilmenau
+
+![Conference Room, TU Ilmenau](https://github.com/ShanonPearce/ASH-IR-Dataset/blob/master/Images/Rooms/Conference_Room_TU_Ilmenau.jpg) 
+
 #### Dataset
 A. Neidhardt, “Binaural room impulse responses: Same listener-source-setup at different positions in the room”. Zenodo, 28-Oct-2016.
 #### Digital Object Identifier
@@ -57,6 +71,10 @@ Creative Commons  (CC BY 4.0)
 
 
 ## Room Spirit, TU Berlin
+
+![Room Spirit, TU Berlin](https://github.com/ShanonPearce/ASH-IR-Dataset/blob/master/Images/Rooms/Room_Spirit_TU_Berlin.jpg)
+Room Auditorium 3, TU Berlin
+
 #### Dataset
 H. Wierstorf, and M. Geier, “Binaural room impulse responses recorded with KEMAR in a small meeting room”. Zenodo, 14-Oct-2016.
 #### Digital Object Identifier
@@ -65,6 +83,9 @@ H. Wierstorf, and M. Geier, “Binaural room impulse responses recorded with KEM
 Creative Commons  (CC BY 4.0)
 
 ## Adream Laboratory, LAAS-CNRS Toulouse
+
+![Adream Laboratory](https://github.com/ShanonPearce/ASH-IR-Dataset/blob/master/Images/Rooms/Adream_Laboratory_LAAS-CNRS_Toulouse.jpg)
+
 #### Dataset
 F. Winter, W. Hagen, A. Podlubne, T. Forgue, J. Manhès, M. Herrb, S. Spors, A. Raake, and P. Danès, “Binaural room impulse responses of an apartment-like environment”. Zenodo, 08-Apr-2016.
 #### Digital Object Identifier
@@ -74,6 +95,9 @@ Creative Commons  (CC BY 4.0)
 
 
 ## Room Auditorium 3, TU Berlin
+
+![Room Auditorium 3, TU Berlin](https://github.com/ShanonPearce/ASH-IR-Dataset/blob/master/Images/Rooms/Room_Auditorium_3_TU_Berlin.jpg)
+
 #### Dataset
 H. Wierstorf, and M. Geier, “Binaural room impulse responses recorded with KEMAR in a mid-size lecture hall”. Zenodo, 14-Oct-2016.
 #### Digital Object Identifier
@@ -84,6 +108,9 @@ Creative Commons  (CC BY 4.0)
 
 
 ## Stairway, RWTH Aachen University
+
+![Stairway, RWTH Aachen](https://github.com/ShanonPearce/ASH-IR-Dataset/blob/master/Images/Rooms/Stairway_RWTH_Aachen_University.jpg)
+
 #### Dataset
 “Aachen Impulse Response (AIR) Database”. RWTH Aachen University
 #### URL
@@ -142,6 +169,9 @@ D. Ackermann, M. Ilse, D. Grigoriev, S. Lepa, S. Pelzer, M. Vorländer, and S. W
 Creative Commons (CC BY-NC-SA 4.0)
 
 ## TV Studio, TU Ilmenau
+
+![TV Studio, TU Ilmenau](https://github.com/ShanonPearce/ASH-IR-Dataset/blob/master/Images/Rooms/TV_Studio_TU_Ilmenau.jpg)
+
 #### Dataset
 S. Werner, M. Voigt, and F. Klein, “Dataset of measured binaural room impulse responses for use in an position-dynamic auditory augmented reality application”. Zenodo, 26-Jul-2018.
 #### URL
