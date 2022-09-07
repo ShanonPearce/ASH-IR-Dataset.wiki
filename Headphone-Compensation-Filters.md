@@ -47,7 +47,7 @@ The filter labelled `Diffuse-Field_EQ_for_In-Ear_Headphones` is a generalised eq
 The filter labelled `Room_Target_Inverse` is an inverse filter that can be used to remove the smooth downward slope that was applied to the rooms. This filter is recommended for headphones that are equalised to the Harman target curve or for users intending to apply their own preferred room target curve.
 
 ### Measurements
-The HpCFs in this dataset were created using headphone impulse responses and frequency response plots from multiple sources including HRIR datasets [5], [6], headphone measurement databases [7], and personal headphone measurements.
+The HpCFs in this dataset were created using headphone impulse responses and frequency response plots from multiple data sources including HRIR datasets [5], [6], headphone measurement databases [7], and personal headphone measurements.
 
 ### References
 
