@@ -1,6 +1,6 @@
 Research into binaural simulations has shown that spectral colouration has the largest impact on the plausibility of binaural simulations [1]. One source of spectral colouration is the headphones used for binaural reproduction. A common design goal for headphone calibration is the diffuse-field target which minimises spectral colouration of stereo signals on headphones. Binaural measurements that have been diffuse-field equalised will be compatible with these types of headphones. 
 
-Although diffuse-field calibrated headphones are common, differences in frequency responses of different headphones are considerably large [2][3][4]. Individual headphone equalisation is therefore recommended to compensate for undesired spectral colouration introduced by the headphones and to remove the differences in frequency responses. As the binaural measurements in this dataset are diffuse-field equalised, headphones should be equalised to the diffuse-field target for compatibility in terms of timbral quality.
+Although diffuse-field calibrated headphones are common, differences in frequency responses of different headphones are considerably large [2], [3], [4]. Individual headphone equalisation is therefore recommended to compensate for undesired spectral colouration introduced by the headphones and to remove the differences in frequency responses. As the binaural measurements in this dataset are diffuse-field equalised, headphones should be equalised to the diffuse-field target for compatibility in terms of timbral quality.
 
 This dataset includes headphone compensation filters (HpCFs) for a wide range of commonly used headphones. The filters can be used to equalise individual headphones to the diffuse-field target response and compensate for undesired spectral colouration introduced by the headphones. 
 
@@ -47,11 +47,7 @@ The filter labelled `Diffuse-Field_EQ_for_In-Ear_Headphones` is a generalised eq
 The filter labelled `Room_Target_Inverse` is an inverse filter that can be used to remove the smooth downward slope that was applied to the rooms. This filter is recommended for headphones that are equalised to the Harman target curve or for users intending to apply their own preferred room target curve.
 
 ### Measurements
-The HpCFs in this dataset were created using headphone impulse responses and frequency response plots sourced from multiple headphone datasets including:
-* [The FABIAN head-related transfer function database](http://dx.doi.org/10.14279/depositonce-5718)
-* [Spherical Far-Field HRIR Compilation of the Neumann KU100](http://audiogroup.web.th-koeln.de/ku100hrir.html)
-* Online headphone measurement databases including: [InnerFidelity.com](https://www.innerfidelity.com/headphone-measurements), [headphone.com](https://www.headphone.com/), and [diyaudioheaven](https://diyaudioheaven.wordpress.com/headphones/measurements/).
-* Personal headphone measurements
+The HpCFs in this dataset were created using headphone impulse responses and frequency response plots from multiple sources including HRIR datasets [5], [6], headphone measurement databases [7], and personal headphone measurements.
 
 ### References
 
@@ -64,3 +60,8 @@ The HpCFs in this dataset were created using headphone impulse responses and fre
 
 [4] Møller, H. et al.: "Design Criteria for Headphones.", J. Audio Eng. Soc., 43(4), pp. 218-232, 1995 
 
+[5] B. Fabian, “The FABIAN head-related transfer function data base,” depositonce, 2017 [Dataset]. Available: https://doi.org/10.14279/depositonce-5718
+
+[6] B. Bernschutz, "Spherical Far-Field HRIR Compilation of the Neumann KU100," th-koeln, 2015 [Online]. Available: http://audiogroup.web.th-koeln.de/ku100hrir.html
+
+[7] "measurements", DIY-Audio-Heaven, 2020. [Online]. Available: https://diyaudioheaven.wordpress.com/headphones/measurements.
