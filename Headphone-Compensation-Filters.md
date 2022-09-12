@@ -17,7 +17,7 @@ The HpCFs are provided as single channel WAV files with a sampling rate of 44100
 ### Usage
 The HpCFs can be used to correct the frequency response of the listener's headphones by convolving an audio stream with a HpCF. This requires IR Convolution software such as Equalizer APO. 
 
-An example Equalizer APO configuration is provided below:
+A sample Equalizer APO configuration is provided below. A set of HpCF convolution templates for Equalizer APO are also provided in the `E-APO_Configs` folder.
 
 ```
 Channel: all
@@ -26,18 +26,20 @@ Convolution: ..\HpCFs\HpCF_<selected_headphone>.wav
 ```
 
 
-HpCF convolution templates for Equalizer APO are also provided in the dataset.
+
 
 ### Naming Convention
 
+The HpCF file names follow the naming convention below.
+
 `HpCF_<manufacturer>_<headphone_model>_<alternative>.WAV`	
 
-Alternative HpCFs are included for many headphones that were measured in multiple datasets and are indicated by a letter from A to Z in the `alternative` field. Averaged HpCFs are provided for each applicable headphone and are indicated by `Avg` in the `alternative` field. Magnitude response plots are also provided for each HpCF to allow for easy comparison of different alternatives.
+Alternative HpCFs are included for headphones that were measured in multiple datasets and are indicated by a letter from A to Z in the `alternative` field. Averaged HpCFs are provided for each applicable headphone and are indicated by `Avg` in the `alternative` field. Magnitude response plots are also provided for each HpCF to allow for easy comparison of different alternatives.
 
 
 
 ### Compatibility Filters
-Filters for compatibility with in-ear and on-ear headphones are provided in the `Compatibility_Filters` folder. The filter labelled `Compatibility_In-Ear_Headphones` should be used with in-ear headphones and the filter labelled `Compatibility_On-Ear_Headphones` should be used with on-ear headphones to provide compatibility with the BRIRs. A compatibility filter is not required for circumaural (over-ear) headphones as the BRIRs in this dataset have already been made compatible with circumaural headphones.
+Filters for compatibility with in-ear and on-ear headphones are provided in the `Compatibility_Filters` folder. The filter labelled `Compatibility_In-Ear_Headphones` should be used with in-ear headphones and the filter labelled `Compatibility_On-Ear_Headphones` should be used with on-ear headphones to provide compatibility with the BRIRs. A compatibility filter is not required for circumaural (over-ear) headphones as the BRIRs in this dataset have already been made compatible with circumaural headphones through equalisation.
 
 ### Additional Filters
 The filter labelled `Improved_Diffuse-Field_EQ` in the `HpCFs\Additional_Filters` folder is provided for all headphones as an optional improvement to the diffuse-field equalisation target. The filter can be used together with any of the individual HpCFs by adding an additional 'convolution' command in Equalizer APO and navigating to the filter.  
