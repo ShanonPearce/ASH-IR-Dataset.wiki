@@ -2,6 +2,8 @@ The BRIRs in this dataset can be used to create virtual surround sound on headph
 
 ### Naming convention
 
+The BRIR file names follow the naming convention below.
+
 `BRIR_<Room_ID>_<Position_ID>_<Elevation>_<Azimuth>.WAV`	
 
 Field  | Range | Description
