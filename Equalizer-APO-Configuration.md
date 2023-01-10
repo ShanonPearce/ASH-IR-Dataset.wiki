@@ -16,8 +16,8 @@ This impulse response dataset can be used with Equalizer APO, an Audio Processin
 5. Alternatively for steps 3 and 4, include a HpCF convolution template and modify it by selecting the desired HpCF WAV file. 
 6. Set your sound device's default format to 44100Hz under the properties of your playback device. In Windows 10 this setting can be found in `Settings -> System -> Sound -> Sound control panel` or `Settings -> System -> Sound -> Device properties`.
 
-Example config.txt in the configuration editor:
-![Example config.txt in the configuration editor](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/E-APO%20Example.PNG)
+Sample config.txt in the configuration editor:
+![Sample config.txt in the configuration editor](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/E-APO%20Example.PNG)
 
 
 ## Troubleshooting
