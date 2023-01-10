@@ -21,7 +21,7 @@ One of the main features of this dataset is the improved frequency responses of 
 
 3. Due to the limited frequency ranges of the source BRIRs, subwoofer room impulse responses (RIRs) from the SUBRIR database [2] were combined with sets of BRIRs to create generalised low frequency BRIRs which were integrated back into the BRIRs to extend the frequency ranges and allow for high quality reproduction of low frequencies within the rooms. 
 
-4. Room correction was applied to compensate for poor room acoustics. The rooms were equalised to a smooth room target curve resulting in a downward slope of approximately 8dB from 20Hz-20kHz. In some rooms containing excessive reverberation, reverberation times have also been reduced through windowing and filtering methods in an effort to improve the acoustics of the rooms. Frequencies containing strong group delays have also been compensated through equalisation. 
+4. Room correction was applied to compensate for poor room acoustics. The rooms were equalised to a smooth room target curve resulting in a downward slope of approximately 8dB from 20Hz-20kHz. In some rooms containing excessive reverberation, reverberation times have also been reduced through windowing and filtering methods in an effort to improve the acoustics of the rooms.
 
 
 
